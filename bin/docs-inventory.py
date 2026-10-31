@@ -60,7 +60,7 @@ def inventory(root):
     readme=root/'README.md'
     if readme.exists():
         text=readme.read_text(encoding='utf-8')
-        text=re.sub(r'<!-- inventory-summary:start -->.*?<!-- inventory-summary:end -->',f'<!-- inventory-summary:start -->\n**Файлы: {len(files)} · Каталоги: {len(directories)}.** Корень учтён отдельно; границы подсчёта и SHA-256 приведены в реестре.\n<!-- inventory-summary:end -->',text,flags=re.S)
+        text=re.sub(r'<!-- inventory-summary:start -->.*?<!-- inventory-summary:end -->',f'<!-- inventory-summary:start -->\n<p><strong>Файлы: {len(files)} · Каталоги: {len(directories)}.</strong> Корень учтён отдельно; границы подсчёта и SHA-256 приведены в реестре.</p>\n<!-- inventory-summary:end -->',text,flags=re.S)
         readme.write_bytes(text.encode('utf-8'))
     graphic=root/'assets/docs/structure.svg'
     if graphic.exists():

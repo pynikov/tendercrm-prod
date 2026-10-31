@@ -97,8 +97,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 41399,
-      "sha256": "eea1c7b8662d6229e30c7b090b7a4aef142ad119645907ed600763e6548adb7a"
+      "bytes": 41419,
+      "sha256": "81b9133f6355c814767acb52ff7e2ce263266489f2cd489c74d0f4a773d9a1fb"
     },
     {
       "path": "RELEASE-MANIFEST.json",
@@ -447,8 +447,8 @@
     },
     {
       "path": "bin/docs-inventory.py",
-      "bytes": 7811,
-      "sha256": "df025210cf972f003d52a19a5d0921e50caf318171324ac94290a78fd1a8bf1b"
+      "bytes": 7831,
+      "sha256": "66c339989e299366c93e9dd60fcc0ddc28987921476ed8701a6e1e5d3eed7107"
     },
     {
       "path": "bin/install.php",
