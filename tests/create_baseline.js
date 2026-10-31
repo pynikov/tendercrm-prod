@@ -1,0 +1,2 @@
+const {request}=require('@playwright/test');const {session}=require('./e2e/helpers');const {baseline}=require('./e2e/fixtures');const fs=require('fs');const path=require('path');
+(async()=>{const {api,csrf}=await session({request});const refs=await baseline(api,csrf);fs.writeFileSync(path.join(__dirname,'.qa-records.json'),JSON.stringify(refs));console.log(JSON.stringify({baseline_created:true,refs}));await api.dispose();})().catch(e=>{console.error(e.message);process.exit(1)});

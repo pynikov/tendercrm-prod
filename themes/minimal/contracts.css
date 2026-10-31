@@ -1,0 +1,1120 @@
+/***********************************************
+ * СТИЛИ СТРАНИЦ ДОГОВОРОВ
+ * Базовые стили (body, a, header) берутся из main.css
+ ***********************************************/
+
+/***********************************************
+ * ОБЁРТКА СТРАНИЦЫ (contracts-page, tenders-page)
+ ***********************************************/
+.contracts-page,
+.tenders-page {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.contracts-page h1,
+.tenders-page h1 {
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    letter-spacing: -0.02em;
+}
+
+/***********************************************
+ * 3) КНОПКА "Добавить договор" - ПРЕМИУМ
+ ***********************************************/
+.contracts-btn {
+    display: inline-block;
+    padding: 0.5rem 1.2rem;
+    background: #1a1a1a;
+    color: #ffffff !important;
+    border: 2px solid #1a1a1a;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.85rem;
+    transition: all 0.2s ease;
+    margin-bottom: 1rem;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.contracts-btn:hover {
+    background: #000000;
+    border-color: #000000;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/***********************************************
+ * 4) ФОРМА ФИЛЬТРОВ - ПРЕМИУМ СТИЛЬ (как у customers)
+ ***********************************************/
+.contracts-filters-form {
+    width: 100%;
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    border: 2px solid #dee2e6;
+    border-radius: 12px;
+    padding: 1.2rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.5rem;
+    align-items: end;
+    box-sizing: border-box;
+}
+
+.contracts-filter-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.contracts-filter-label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #212529;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    margin: 0;
+}
+
+.contracts-filter-input {
+    width: 100%;
+    padding: 0.5rem 0.8rem;
+    border: 2px solid #ced4da;
+    border-radius: 8px;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    font-size: 0.8rem;
+    background: #ffffff;
+    color: #212529;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.contracts-filter-input:focus {
+    outline: none;
+    border-color: #0d6efd;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(13, 110, 253, 0.15);
+    transform: translateY(-1px);
+}
+
+.contracts-filter-input:hover {
+    border-color: #6c757d;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.contracts-filter-actions {
+    grid-column: span 1;
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+    align-items: flex-end;
+}
+
+.contracts-filter-button {
+    padding: 0.5rem 1.2rem !important;
+    border: 2px solid #0d6efd !important;
+    border-radius: 8px !important;
+    font-weight: 700;
+    font-size: 0.8rem !important;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    white-space: nowrap;
+    width: auto;
+    line-height: 1.4 !important;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    display: inline-block;
+    min-height: auto;
+}
+
+.contracts-filter-button.apply {
+    background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+    color: #ffffff;
+    border-color: #0d6efd !important;
+    box-shadow: 0 2px 6px rgba(13, 110, 253, 0.3);
+}
+
+.contracts-filter-button.apply:hover {
+    background: linear-gradient(135deg, #0a58ca 0%, #084298 100%);
+    border-color: #084298 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(13, 110, 253, 0.5);
+}
+
+.contracts-filter-button.reset {
+    background: #ffffff;
+    color: #6c757d;
+    border: 2px solid #dee2e6 !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.contracts-filter-button.reset:hover {
+    background: #f8f9fa;
+    border-color: #6c757d !important;
+    transform: translateY(-2px);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/***********************************************
+ * 5) ТАБЛИЦА ДОГОВОРОВ - ПРЕМИУМ СТИЛИ
+ ***********************************************/
+.contracts-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    box-sizing: border-box;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    border: 1px solid #000000;
+}
+
+.contracts-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    font-size: 0.6rem;
+}
+
+.contracts-table th {
+    background: #1a1a1a;
+    color: #ffffff;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.6rem;
+    letter-spacing: 0.5px;
+    padding: 1rem 0.8rem;
+    text-align: center;
+    border: 1px solid #ffffff;
+    white-space: normal;
+    word-wrap: break-word;
+    max-width: 150px;
+}
+
+.contracts-table th:first-child {
+    border-left: 1px solid #ffffff;
+}
+
+.contracts-table th:last-child {
+    border-right: 1px solid #ffffff;
+}
+
+.contracts-table td {
+    padding: 0.8rem;
+    text-align: center;
+    vertical-align: middle;
+    border: 1px solid #000000;
+    color: #333;
+    font-size: 0.6rem;
+    white-space: normal;
+    word-wrap: break-word;
+    word-break: break-word;
+    max-width: 150px;
+}
+
+.contracts-table td:first-child {
+    border-left: 1px solid #000000;
+}
+
+.contracts-table td:last-child {
+    border-right: 1px solid #000000;
+}
+
+.contracts-table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.contracts-table tbody tr:hover {
+    background-color: #f0f8ff;
+}
+
+.contracts-table tbody tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+.contracts-table tbody tr:nth-child(even):hover {
+    background-color: #f0f8ff;
+}
+
+/* Узкие столбцы */
+.contracts-table td:nth-child(1), /* № п/п */
+.contracts-table th:nth-child(1) {
+    width: 50px;
+    max-width: 50px;
+}
+
+.contracts-table td:nth-child(2) { /* Номер */
+    max-width: 120px;
+}
+
+.contracts-table td:nth-child(4) { /* Дата начала - расширена */
+    max-width: 100px;
+}
+
+.contracts-table td:nth-child(5), /* Дата окончания */
+.contracts-table td:nth-child(6) { /* Автопродление */
+    max-width: 40px;
+}
+
+.contracts-table td:nth-child(7) { /* Стоимость - расширена */
+    max-width: 150px;
+}
+
+/* Средние столбцы */
+.contracts-table td:nth-child(3) { /* Предмет - расширен */
+    max-width: 220px;
+}
+
+.contracts-table td:nth-child(9), /* Примечание */
+.contracts-table td:nth-child(10) { /* Заказчик */
+    max-width: 180px;
+}
+
+.contracts-table td:nth-child(8) { /* Документы - сужена */
+    max-width: 450px;
+}
+
+/* Столбец действий */
+.contracts-table td:nth-child(11) { /* Действия */
+    max-width: 160px;
+}
+
+/***********************************************
+ * 6) КОМПАКТНЫЕ КНОПКИ ДЕЙСТВИЙ С ИКОНКАМИ
+ ***********************************************/
+.actions-cell {
+    padding: 0.5rem !important;
+    white-space: nowrap;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 0.4rem;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.action-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: all 0.2s ease;
+    background: #f5f5f5;
+    border: 1px solid #e0e0e0;
+}
+
+.action-btn:hover {
+    transform: translateY(-2px) scale(1.1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Редактировать - оранжевый */
+.action-edit {
+    background: #fff3e0;
+    border-color: #ffcc80;
+}
+
+.action-edit:hover {
+    background: #ff9800;
+    border-color: #ff9800;
+    box-shadow: 0 4px 12px rgba(255, 152, 0, 0.3);
+}
+
+/* Удалить - красный */
+.action-delete {
+    background: #ffebee;
+    border-color: #ef9a9a;
+}
+
+.action-delete:hover {
+    background: #f44336;
+    border-color: #f44336;
+    box-shadow: 0 4px 12px rgba(244, 67, 54, 0.3);
+}
+
+/* Ссылка на заказчика - легкий стиль */
+.contracts-table td a {
+    display: inline-block;
+    padding: 0.3rem 0.5rem;
+    background: #e3f2fd;
+    color: #2196f3;
+    font-weight: 500;
+    font-size: 0.6rem;
+    border-radius: 4px;
+    border: 1px solid #bbdefb;
+    transition: all 0.2s ease;
+    text-decoration: none;
+}
+
+.contracts-table td a:hover {
+    background: #2196f3;
+    color: #ffffff;
+    border-color: #2196f3;
+    text-decoration: none;
+    transform: translateX(2px);
+}
+
+.contracts-edit {
+    color: #ff9800;
+    font-weight: 600;
+}
+
+.contracts-delete {
+    color: #f44336;
+    font-weight: 600;
+}
+
+/***********************************************
+ * BADGES ДЛЯ ДАТ, СТОИМОСТИ И СТАТУСОВ
+ ***********************************************/
+
+/* Дата badge - серо-голубой */
+.date-badge {
+    display: inline-block;
+    padding: 0.3rem 0.5rem;
+    background: #f1f5f9;
+    color: #475569;
+    font-weight: 500;
+    font-size: 0.6rem;
+    border-radius: 4px;
+    border: 1px solid #cbd5e1;
+    transition: all 0.2s ease;
+    font-family: 'Courier New', monospace;
+}
+
+.date-badge:hover {
+    background: #e2e8f0;
+    border-color: #94a3b8;
+}
+
+/* Стоимость badge - зеленый */
+.price-badge {
+    display: inline-block;
+    padding: 0.3rem 0.5rem;
+    background: #f0fdf4;
+    color: #15803d;
+    font-weight: 600;
+    font-size: 0.6rem;
+    border-radius: 4px;
+    border: 1px solid #86efac;
+    transition: all 0.2s ease;
+    font-family: 'Arial', sans-serif;
+}
+
+.price-badge:hover {
+    background: #dcfce7;
+    border-color: #4ade80;
+}
+
+/* Статус badge (автопродление) - голубой */
+.status-badge {
+    display: inline-block;
+    padding: 0.3rem 0.5rem;
+    background: #eff6ff;
+    color: #1e40af;
+    font-weight: 500;
+    font-size: 0.6rem;
+    border-radius: 4px;
+    border: 1px solid #93c5fd;
+    transition: all 0.2s ease;
+    text-transform: uppercase;
+}
+
+.status-badge:hover {
+    background: #dbeafe;
+    border-color: #60a5fa;
+}
+
+/* Примечание badge - розовый */
+.note-badge {
+    display: inline-block;
+    padding: 0.3rem 0.6rem;
+    background: #f8d7da;
+    color: #721c24;
+    font-weight: 600;
+    font-size: 0.6rem;
+    border-radius: 4px;
+    border: 1px solid #f5c6cb;
+    transition: all 0.2s ease;
+    white-space: normal;
+    word-wrap: break-word;
+}
+
+.note-badge:hover {
+    background: #f1b0b7;
+    border-color: #ea868f;
+}
+
+/* Номер договора badge - голубой */
+.contract-number-badge {
+    display: inline-block;
+    padding: 0.3rem 0.6rem;
+    background: #d1ecf1;
+    color: #0c5460;
+    font-weight: 600;
+    font-size: 0.6rem;
+    border-radius: 4px;
+    border: 1px solid #bee5eb;
+    transition: all 0.2s ease;
+    white-space: normal;
+    word-wrap: break-word;
+}
+
+.contract-number-badge:hover {
+    background: #abdde5;
+    border-color: #7fc6d4;
+}
+
+/* Предмет договора badge - желтый */
+.contract-subject-badge {
+    display: inline-block;
+    padding: 0.3rem 0.6rem;
+    background: #fff3cd;
+    color: #856404;
+    font-weight: 600;
+    font-size: 0.6rem;
+    border-radius: 4px;
+    border: 1px solid #ffeaa7;
+    transition: all 0.2s ease;
+    white-space: normal;
+    word-wrap: break-word;
+}
+
+.contract-subject-badge:hover {
+    background: #ffe8a1;
+    border-color: #ffd93d;
+}
+
+/***********************************************
+ * 7) ФОРМЫ (create/edit)
+ ***********************************************/
+.contracts-form-container {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    max-width: 800px;
+    padding: 20px;
+    margin: 20px auto;
+    box-sizing: border-box;
+}
+
+.contracts-form-row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+.contracts-form-label {
+    width: 180px;
+    font-weight: bold;
+    padding-right: 10px;
+    align-self: center;
+    color: #333;
+}
+.contracts-form-field {
+    flex: 1;
+}
+
+/* Поля ввода */
+.contracts-form-field input[type="text"],
+.contracts-form-field input[type="date"],
+.contracts-form-field input[type="number"],
+.contracts-form-field input[type="file"],
+.contracts-form-field textarea,
+.contracts-form-field select {
+    width: 100%;
+    padding: 6px;
+    font-family: inherit;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/***********************************************
+ * 8) КНОПКИ В ФОРМАХ
+ ***********************************************/
+.contracts-page button {
+    padding: 8px 16px;
+    background: #28a745;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+.contracts-page button:hover {
+    background: #218838;
+}
+
+/* Ссылка &laquo;Вернуться…&raquo; */
+.back-link {
+    margin-left: 15px;
+    color: #333;
+}
+.back-link:hover {
+    text-decoration: underline;
+}
+.doc-wrap {
+    max-width: 200px;      /* Вы можете изменить ширину */
+    word-wrap: break-word;
+    overflow-wrap: anywhere;
+    white-space: normal;
+}
+/***********************************************
+ * ПРЕМИУМ СТИЛИ ДЛЯ ФОРМ CREATE/EDIT
+ ***********************************************/
+.form-container {
+    background: #ffffff;
+    padding: 2.5rem;
+    border: 1px solid #e5e5e5;
+    max-width: 1000px;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.form-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+/* Заголовок секции */
+.form-section-header {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    padding: 1.2rem 1.5rem;
+    margin-top: 2rem;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 50%, #1a1a1a 100%);
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.2),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.form-section-header:first-child {
+    margin-top: 0;
+}
+
+.form-section-header:hover {
+    transform: translateX(5px);
+    box-shadow:
+        0 6px 20px rgba(0, 0, 0, 0.3),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.form-section-header::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: linear-gradient(180deg, #ffffff 0%, #888888 100%);
+}
+
+/* Элементы формы */
+.form-row {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.form-row.full-width {
+    width: 100%;
+}
+
+.form-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #1a1a1a;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    position: relative;
+    display: inline-block;
+}
+
+/* Красная звездочка */
+.form-row:has(input[required]) .form-label::after,
+.form-row:has(textarea[required]) .form-label::after,
+.form-row:has(select[required]) .form-label::after {
+    content: ' *';
+    color: #dc3545;
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-left: 3px;
+    animation: pulse-required 2s ease-in-out infinite;
+}
+
+@keyframes pulse-required {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.6;
+        transform: scale(1.1);
+    }
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.form-field input[type="text"],
+.form-field input[type="date"],
+.form-field input[type="number"],
+.form-field textarea,
+.form-field select,
+#customer_search {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    font-size: 0.95rem;
+    border: 2px solid #e5e5e5;
+    border-radius: 8px;
+    background: #fafafa;
+    color: #1a1a1a;
+    box-sizing: border-box;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    transition: all 0.2s ease;
+}
+
+/* Подсветка обязательных полей */
+.form-field input[required],
+.form-field textarea[required],
+.form-field select[required],
+#customer_search[required] {
+    border-left: 5px solid #dc3545;
+    background: linear-gradient(90deg, rgba(220, 53, 69, 0.05) 0%, #fafafa 30px);
+}
+
+.form-field input:focus,
+.form-field textarea:focus,
+.form-field select:focus,
+#customer_search:focus {
+    outline: none;
+    border-color: #1a1a1a;
+    background: #ffffff;
+    box-shadow:
+        0 0 0 3px rgba(26, 26, 26, 0.1),
+        0 4px 12px rgba(0, 0, 0, 0.15);
+    transform: translateY(-1px);
+}
+
+.form-field input[required]:focus,
+.form-field textarea[required]:focus,
+.form-field select[required]:focus,
+#customer_search[required]:focus {
+    border-color: #dc3545;
+    box-shadow:
+        0 0 0 3px rgba(220, 53, 69, 0.15),
+        0 4px 12px rgba(220, 53, 69, 0.2);
+}
+
+.form-field textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* Кнопка загрузки файлов */
+.file-upload-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.8rem 1.5rem;
+    background: linear-gradient(135deg, #1a1a1a 0%, #3a3a3a 50%, #1a1a1a 100%);
+    color: #ffffff;
+    border: 2px solid #1a1a1a;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    position: relative;
+    overflow: hidden;
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.2),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.file-upload-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.6s ease;
+}
+
+.file-upload-button:hover::before {
+    left: 100%;
+}
+
+.file-upload-button:hover {
+    background: linear-gradient(135deg, #000000 0%, #2a2a2a 50%, #000000 100%);
+    transform: translateY(-3px) scale(1.02);
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2),
+        0 0 20px rgba(255, 255, 255, 0.1);
+    border-color: #333333;
+}
+
+.file-upload-button:active {
+    transform: translateY(-1px) scale(0.98);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.file-icon {
+    font-size: 1.3rem;
+    animation: float-icon 3s ease-in-out infinite;
+}
+
+@keyframes float-icon {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-3px);
+    }
+}
+
+/* Примечания к полям */
+.form-note {
+    font-size: 0.85rem;
+    color: #555555;
+    margin-top: 0.8rem;
+    padding: 0.8rem 1rem 0.8rem 3rem;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-left: 4px solid #6c757d;
+    border-radius: 6px;
+    font-style: normal;
+    position: relative;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+/* Иконка информации */
+.form-note::before {
+    content: 'ℹ️';
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.2rem;
+}
+
+.form-note:hover {
+    background: linear-gradient(135deg, #e9ecef 0%, #dee2e6 100%);
+    border-left-color: #495057;
+    transform: translateX(3px);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Легенда */
+.form-required-legend {
+    text-align: center;
+    padding: 1rem;
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: #666;
+    font-style: italic;
+    background: #f8f9fa;
+    border-radius: 6px;
+    border: 1px dashed #dee2e6;
+}
+
+.required-star {
+    color: #dc3545;
+    font-size: 1.2rem;
+    font-weight: bold;
+    font-style: normal;
+}
+
+/* Кнопки формы */
+.form-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    padding-top: 1.5rem;
+    margin-top: 1rem;
+    border-top: 2px solid #e5e5e5;
+}
+
+.contracts-page button[type="submit"],
+.tenders-page button[type="submit"],
+.submit-button {
+    padding: 0.8rem 2.5rem;
+    background: #1a1a1a;
+    color: #ffffff;
+    border: 2px solid #1a1a1a;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.contracts-page button[type="submit"]:hover,
+.tenders-page button[type="submit"]:hover,
+.submit-button:hover {
+    background: #000000;
+    border-color: #000000;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.form-actions .back-link {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    background: #ffffff;
+    color: #1a1a1a !important;
+    text-decoration: none !important;
+    border: 2px solid #e5e5e5;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    margin-left: 0;
+}
+
+.form-actions .back-link:hover {
+    background: #f8f9fa;
+    border-color: #1a1a1a;
+    transform: translateY(-2px);
+    text-decoration: none !important;
+}
+
+.footer-date {
+    font-style: italic;
+}
+
+/***********************************************
+ * КРАСИВЫЙ СПИСОК ПРИКРЕПЛЕННЫХ ФАЙЛОВ
+ ***********************************************/
+
+/* Контейнер для списка файлов */
+.attached-files-list {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0;
+    display: grid;
+    gap: 0.75rem;
+}
+
+/* Карточка файла */
+.file-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1.25rem;
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    border: 2px solid #e9ecef;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.file-item:hover {
+    border-color: #dee2e6;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Когда файл выбран для удаления */
+.file-item.marked-for-deletion {
+    background: linear-gradient(135deg, #fff5f5 0%, #ffe0e0 100%);
+    border-color: #ff4444;
+    opacity: 0.7;
+}
+
+.file-item.marked-for-deletion .file-info {
+    text-decoration: line-through;
+}
+
+/* Левая часть - иконка и информация о файле */
+.file-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex: 1;
+    min-width: 0;
+}
+
+/* Иконка типа файла */
+.file-type-icon {
+    font-size: 2rem;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+}
+
+.file-item:hover .file-type-icon {
+    transform: scale(1.1);
+}
+
+/* Детали файла */
+.file-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    min-width: 0;
+    flex: 1;
+}
+
+.file-name {
+    font-weight: 600;
+    color: #1a1a1a;
+    font-size: 0.95rem;
+    word-break: break-word;
+    transition: color 0.2s ease;
+}
+
+.file-item:hover .file-name {
+    color: #000000;
+}
+
+.file-name-link {
+    color: inherit;
+    text-decoration: none;
+}
+
+.file-name-link:hover {
+    text-decoration: underline;
+}
+
+/* Правая часть - чекбокс удаления */
+.file-delete-control {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-shrink: 0;
+}
+
+/* Стилизованный чекбокс */
+.custom-checkbox {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    gap: 0.5rem;
+}
+
+.custom-checkbox input[type="checkbox"] {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+
+.checkbox-box {
+    width: 22px;
+    height: 22px;
+    border: 2px solid #ced4da;
+    border-radius: 6px;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    flex-shrink: 0;
+}
+
+.custom-checkbox:hover .checkbox-box {
+    border-color: #ff4444;
+    background: #fff5f5;
+}
+
+.custom-checkbox input[type="checkbox"]:checked ~ .checkbox-box {
+    background: linear-gradient(135deg, #ff4444 0%, #cc0000 100%);
+    border-color: #ff4444;
+}
+
+.checkbox-box::after {
+    content: "✓";
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    display: none;
+}
+
+.custom-checkbox input[type="checkbox"]:checked ~ .checkbox-box::after {
+    display: block;
+}
+
+.checkbox-label {
+    font-size: 0.9rem;
+    color: #495057;
+    font-weight: 500;
+}
+
+.custom-checkbox:hover .checkbox-label {
+    color: #ff4444;
+}
+
+.custom-checkbox input[type="checkbox"]:checked ~ .checkbox-label {
+    color: #ff4444;
+    font-weight: 600;
+}
+
+/* Анимация появления файлов */
+@keyframes fileAppear {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.file-item {
+    animation: fileAppear 0.3s ease backwards;
+}
+
+.file-item:nth-child(1) { animation-delay: 0.05s; }
+.file-item:nth-child(2) { animation-delay: 0.1s; }
+.file-item:nth-child(3) { animation-delay: 0.15s; }
+.file-item:nth-child(4) { animation-delay: 0.2s; }
+.file-item:nth-child(5) { animation-delay: 0.25s; }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .file-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .file-delete-control {
+        width: 100%;
+        justify-content: flex-end;
+    }
+}

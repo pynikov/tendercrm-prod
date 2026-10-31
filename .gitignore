@@ -1,0 +1,58 @@
+# =============================================================================
+# TenderCRM - Git Ignore Configuration
+# =============================================================================
+
+# Временные файлы редакторов
+*.swp
+*.swo
+*~
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS файлы
+.DS_Store
+Thumbs.db
+
+# Never publish secrets, business data or runtime files
+.env
+.env.*
+!.env.example
+*.sql
+!database/schema.sql
+!database/migrations/*.sql
+backups/
+security/*.json
+**/*.log
+tenders/uploads/
+contracts/dogovora/
+bank_guarantees/guarantees/
+commercial_offers/docs/
+var/
+node_modules/
+test-results/
+playwright-report/
+tests/.qa-*.json
+tests/.auth/
+tests/.*-result.json
+tests/.business-*.json
+__pycache__/
+*.pyc
+outputs/
+
+# Browser-installer state and private release/signing material are never source.
+resources/installed.json
+resources/install.lock
+resources/install-state.json
+**/app.env
+*.key
+*.pem
+!resources/attribution-public.pem
+*.p12
+*.pfx
+dist/
+build/
+release-build/

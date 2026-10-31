@@ -1,0 +1,48 @@
+name: Documentation and release distributions
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  documentation-and-packages:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
+        with:
+          php-version: '8.3'
+          extensions: openssl, dom
+          coverage: none
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12'
+      - name: Local documentation, routes, complete schema and113 checklist items
+        run: python tests/documentation-consistency.py
+      - name: Install native Nginx configuration validator
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends nginx-core
+      - name: Validate the complete shipped Nginx example with the native parser
+        run: python tests/nginx-config.py --nginx /usr/sbin/nginx --fastcgi-params /etc/nginx/fastcgi_params
+      - name: Distribution exclusion and deterministic ZIP unit tests
+        run: python tests/release-build.py
+      - name: Signed source and browser-installer package contract
+        run: python bin/build-release.py --check --verify-repository-manifest --verify-git-index
+      - name: Build twice and compare the two public distribution hashes
+        shell: bash
+        run: |
+          set -euo pipefail
+          python bin/build-release.py --output "$RUNNER_TEMP/tendercrm-build-one"
+          python bin/build-release.py --output "$RUNNER_TEMP/tendercrm-build-two"
+          cmp "$RUNNER_TEMP/tendercrm-build-one/TenderCRM-$(cat VERSION)-SHA256SUMS.txt" "$RUNNER_TEMP/tendercrm-build-two/TenderCRM-$(cat VERSION)-SHA256SUMS.txt"
+          python tests/distribution-privacy.py --archive "$RUNNER_TEMP/tendercrm-build-one/TenderCRM-$(cat VERSION)-source.zip"
+          python tests/distribution-privacy.py --archive "$RUNNER_TEMP/tendercrm-build-one/TenderCRM-$(cat VERSION)-hosting.zip"
+      # Release publication and uploads are explicit owner actions; this workflow has no write permission.

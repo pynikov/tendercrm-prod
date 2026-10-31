@@ -1,0 +1,234 @@
+/* ========================================
+   FILTERS.CSS - Default Theme
+   Компактные фильтры в 2-3 колонки (желтая палитра)
+   Поддержка всех страниц
+   ======================================== */
+
+/* Контейнеры фильтров для всех страниц */
+.filters-form,
+.executors-filters-form,
+.contracts-filters-form,
+.bankg-filters-form {
+    width: 100%;
+    background: linear-gradient(135deg, #FFFBF0 0%, #FFF9E6 100%);
+    border: 2px solid #D4CFC3;
+    border-radius: 3px;
+    padding: 1.2rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 8px rgba(255, 152, 0, 0.1);
+    box-sizing: border-box;
+}
+
+/* Grid для тендеров */
+.filters-form-inner {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.9rem;
+    align-items: end;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* Grid для других страниц */
+.executors-filters-form,
+.contracts-filters-form,
+.bankg-filters-form {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.9rem;
+    align-items: end;
+}
+
+/* Элемент фильтра */
+.filter-item,
+.executors-filter-item,
+.contracts-filter-item,
+.bankg-filter-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    align-items: flex-start;
+}
+
+/* Labels */
+.filter-label,
+.executors-filter-label,
+.contracts-filter-label,
+.bankg-filter-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #6D5A3F;
+    margin: 0;
+    font-family: Tahoma, sans-serif;
+    min-height: 16px;
+    line-height: 16px;
+}
+
+/* Inputs и Selects */
+.filter-input,
+.filter-select,
+.executors-filter-input,
+.executors-filter-select,
+.contracts-filter-input,
+.contracts-filter-select,
+.bankg-filter-input,
+.bankg-filter-select {
+    width: 100%;
+    padding: 0.4rem 0.6rem;
+    font-size: 11px;
+    font-family: Tahoma, sans-serif;
+    border: 1px solid #D4CFC3;
+    border-radius: 2px;
+    background: #FFFFFF;
+    color: #1a1a1a;
+    transition: all 0.2s ease;
+}
+
+.filter-input:focus,
+.filter-select:focus,
+.executors-filter-input:focus,
+.executors-filter-select:focus,
+.contracts-filter-input:focus,
+.contracts-filter-select:focus,
+.bankg-filter-input:focus,
+.bankg-filter-select:focus {
+    outline: none;
+    border-color: #FF9800;
+    box-shadow: 0 0 0 2px rgba(255, 152, 0, 0.2);
+    background: #FFFEF8;
+}
+
+.filter-input::placeholder,
+.executors-filter-input::placeholder,
+.contracts-filter-input::placeholder,
+.bankg-filter-input::placeholder {
+    color: #A89E8C;
+}
+
+/* Кнопки фильтра */
+.filter-actions,
+.executors-filter-actions,
+.contracts-filter-actions,
+.bankg-filter-actions {
+    grid-column: span 3;
+    display: flex;
+    gap: 0.6rem;
+    justify-content: flex-start;
+    padding-top: 0.5rem;
+}
+
+.filter-button,
+.executors-filter-button,
+.contracts-filter-button,
+.bankg-filter-button,
+button[type="submit"] {
+    padding: 0.5rem 1.2rem;
+    font-size: 11px;
+    font-weight: 700;
+    font-family: Tahoma, sans-serif;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+.filter-button.apply,
+.executors-filter-button.apply,
+.contracts-filter-button.apply,
+.bankg-filter-button.apply,
+.executors-filters-form button[type="submit"],
+.contracts-filters-form button[type="submit"],
+.bankg-filters-form button[type="submit"] {
+    background: linear-gradient(180deg, #FFD54F 0%, #FFB300 100%);
+    color: #4A3400;
+    border: 1px solid #D4A300;
+    box-shadow: 0 2px 4px rgba(255, 152, 0, 0.2);
+}
+
+.filter-button.apply:hover,
+.executors-filter-button.apply:hover,
+.contracts-filter-button.apply:hover,
+.bankg-filter-button.apply:hover,
+.executors-filters-form button[type="submit"]:hover,
+.contracts-filters-form button[type="submit"]:hover,
+.bankg-filters-form button[type="submit"]:hover {
+    background: linear-gradient(180deg, #FFE082 0%, #FFC107 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(255, 152, 0, 0.3);
+}
+
+.filter-button.reset,
+.executors-filter-button.reset,
+.contracts-filter-button.reset,
+.bankg-filter-button.reset,
+.executors-filters-form a[href*="index.php"],
+.contracts-filters-form a[href*="index.php"],
+.bankg-filters-form a[href*="index.php"] {
+    background: #FFFFFF;
+    color: #6D5A3F;
+    border: 1px solid #D4CFC3;
+}
+
+.filter-button.reset:hover,
+.executors-filter-button.reset:hover,
+.contracts-filter-button.reset:hover,
+.bankg-filter-button.reset:hover,
+.executors-filters-form a[href*="index.php"]:hover,
+.contracts-filters-form a[href*="index.php"]:hover,
+.bankg-filters-form a[href*="index.php"]:hover {
+    background: #FFF9E6;
+    border-color: #B0A79A;
+}
+
+/* Адаптивность */
+@media (max-width: 1200px) {
+    .filters-form-inner,
+    .executors-filters-form,
+    .contracts-filters-form,
+    .bankg-filters-form {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .filter-actions,
+    .executors-filter-actions,
+    .contracts-filter-actions,
+    .bankg-filter-actions {
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 768px) {
+    .filters-form,
+    .executors-filters-form,
+    .contracts-filters-form,
+    .bankg-filters-form {
+        padding: 1rem;
+    }
+    
+    .filters-form-inner,
+    .executors-filters-form,
+    .contracts-filters-form,
+    .bankg-filters-form {
+        grid-template-columns: 1fr;
+        gap: 0.6rem;
+    }
+    
+    .filter-actions,
+    .executors-filter-actions,
+    .contracts-filter-actions,
+    .bankg-filter-actions {
+        grid-column: span 1;
+        flex-direction: column;
+    }
+    
+    .filter-button,
+    .executors-filter-button,
+    .contracts-filter-button,
+    .bankg-filter-button {
+        width: 100%;
+    }
+}

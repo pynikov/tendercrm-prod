@@ -1,0 +1,1274 @@
+{
+  "routes": [
+    {
+      "url": "/",
+      "method": "GET",
+      "purpose": "Канонический вход для гостя; переход в рабочее пространство после входа",
+      "file": "index.php",
+      "kind": "page",
+      "access": "Гость"
+    },
+    {
+      "url": "/login.php",
+      "method": "GET",
+      "purpose": "Совместимый адрес входа; нормализация на канонический URL",
+      "file": "login.php",
+      "kind": "page",
+      "access": "Гость"
+    },
+    {
+      "url": "/index.php",
+      "method": "GET",
+      "purpose": "Показатели, сроки, последние изменения, шесть месячных графиков",
+      "file": "index.php",
+      "kind": "page",
+      "access": "По доступным разделам"
+    },
+    {
+      "url": "/profile.php",
+      "method": "GET",
+      "purpose": "Собственный аккаунт и штатная смена пароля",
+      "file": "profile.php",
+      "kind": "page",
+      "access": "Авторизованный пользователь"
+    },
+    {
+      "url": "/instruction.php",
+      "method": "GET",
+      "purpose": "Руководство по работе с CRM",
+      "file": "instruction.php",
+      "kind": "page",
+      "access": "Авторизованный пользователь"
+    },
+    {
+      "url": "/settings.php",
+      "method": "GET",
+      "purpose": "Рабочее пространство настроек, восемь вкладок",
+      "file": "settings.php",
+      "kind": "page",
+      "access": "Администратор"
+    },
+    {
+      "url": "/history.php?section=…&id=…",
+      "method": "GET",
+      "purpose": "Версии записи, изменения, исторические документы",
+      "file": "history.php",
+      "kind": "page",
+      "access": "Чтение соответствующего раздела"
+    },
+    {
+      "url": "/tenders/index.php",
+      "method": "GET",
+      "purpose": "Тендеры: Список, поиск, фильтры, сортировка, архив; по 10 или 25 записей",
+      "file": "tenders/index.php",
+      "kind": "page",
+      "access": "Право чтения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/tenders/create.php",
+      "method": "GET",
+      "purpose": "Тендеры: Новая запись или черновик; необязательное создание из связанной карточки",
+      "file": "tenders/create.php",
+      "kind": "page",
+      "access": "Право изменения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/tenders/edit.php?id=…",
+      "method": "GET",
+      "purpose": "Тендеры: Изменение доступной записи с проверкой версии",
+      "file": "tenders/edit.php",
+      "kind": "page",
+      "access": "Право изменения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/tenders/card.php?id=…",
+      "method": "GET",
+      "purpose": "Тендеры: Полная карточка, связи, документы, история и действия",
+      "file": "tenders/card.php",
+      "kind": "page",
+      "access": "Право чтения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/tenders/card_print.php?id=…",
+      "method": "GET",
+      "purpose": "Тендеры: Печатная версия всех сведений",
+      "file": "tenders/card_print.php",
+      "kind": "page",
+      "access": "Право чтения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/tenders/create.php",
+      "method": "POST",
+      "purpose": "Тендеры: Сохранить новую запись/черновик",
+      "file": "tenders/create.php",
+      "kind": "mutation",
+      "access": "Право изменения или архива; CSRF; readonly запрещает"
+    },
+    {
+      "url": "/tenders/edit.php",
+      "method": "POST",
+      "purpose": "Тендеры: Сохранить правку с _revision; конфликт 409",
+      "file": "tenders/edit.php",
+      "kind": "mutation",
+      "access": "Право изменения или архива; CSRF; readonly запрещает"
+    },
+    {
+      "url": "/tenders/delete.php",
+      "method": "POST",
+      "purpose": "Тендеры: Перенести запись в архив, сохранить ID/документы/связи",
+      "file": "tenders/delete.php",
+      "kind": "mutation",
+      "access": "Право изменения или архива; CSRF; readonly запрещает"
+    },
+    {
+      "url": "/customers/index.php",
+      "method": "GET",
+      "purpose": "Заказчики: Список, поиск, фильтры, сортировка, архив; по 10 или 25 записей",
+      "file": "customers/index.php",
+      "kind": "page",
+      "access": "Право чтения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/customers/create.php",
+      "method": "GET",
+      "purpose": "Заказчики: Новая запись или черновик; необязательное создание из связанной карточки",
+      "file": "customers/create.php",
+      "kind": "page",
+      "access": "Право изменения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/customers/edit.php?id=…",
+      "method": "GET",
+      "purpose": "Заказчики: Изменение доступной записи с проверкой версии",
+      "file": "customers/edit.php",
+      "kind": "page",
+      "access": "Право изменения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/customers/card.php?id=…",
+      "method": "GET",
+      "purpose": "Заказчики: Полная карточка, связи, документы, история и действия",
+      "file": "customers/card.php",
+      "kind": "page",
+      "access": "Право чтения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/customers/card_print.php?id=…",
+      "method": "GET",
+      "purpose": "Заказчики: Печатная версия всех сведений",
+      "file": "customers/card_print.php",
+      "kind": "page",
+      "access": "Право чтения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/customers/create.php",
+      "method": "POST",
+      "purpose": "Заказчики: Сохранить новую запись/черновик",
+      "file": "customers/create.php",
+      "kind": "mutation",
+      "access": "Право изменения или архива; CSRF; readonly запрещает"
+    },
+    {
+      "url": "/customers/edit.php",
+      "method": "POST",
+      "purpose": "Заказчики: Сохранить правку с _revision; конфликт 409",
+      "file": "customers/edit.php",
+      "kind": "mutation",
+      "access": "Право изменения или архива; CSRF; readonly запрещает"
+    },
+    {
+      "url": "/customers/delete.php",
+      "method": "POST",
+      "purpose": "Заказчики: Перенести запись в архив, сохранить ID/документы/связи",
+      "file": "customers/delete.php",
+      "kind": "mutation",
+      "access": "Право изменения или архива; CSRF; readonly запрещает"
+    },
+    {
+      "url": "/responsible_persons/index.php",
+      "method": "GET",
+      "purpose": "Ответственные: Список, поиск, фильтры, сортировка, архив; по 10 или 25 записей",
+      "file": "responsible_persons/index.php",
+      "kind": "page",
+      "access": "Право чтения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/responsible_persons/create.php",
+      "method": "GET",
+      "purpose": "Ответственные: Новая запись или черновик; необязательное создание из связанной карточки",
+      "file": "responsible_persons/create.php",
+      "kind": "page",
+      "access": "Право изменения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/responsible_persons/edit.php?id=…",
+      "method": "GET",
+      "purpose": "Ответственные: Изменение доступной записи с проверкой версии",
+      "file": "responsible_persons/edit.php",
+      "kind": "page",
+      "access": "Право изменения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/responsible_persons/card.php?id=…",
+      "method": "GET",
+      "purpose": "Ответственные: Полная карточка, связи, документы, история и действия",
+      "file": "responsible_persons/card.php",
+      "kind": "page",
+      "access": "Право чтения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/responsible_persons/card_print.php?id=…",
+      "method": "GET",
+      "purpose": "Ответственные: Печатная версия всех сведений",
+      "file": "responsible_persons/card_print.php",
+      "kind": "page",
+      "access": "Право чтения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/responsible_persons/create.php",
+      "method": "POST",
+      "purpose": "Ответственные: Сохранить новую запись/черновик",
+      "file": "responsible_persons/create.php",
+      "kind": "mutation",
+      "access": "Право изменения или архива; CSRF; readonly запрещает"
+    },
+    {
+      "url": "/responsible_persons/edit.php",
+      "method": "POST",
+      "purpose": "Ответственные: Сохранить правку с _revision; конфликт 409",
+      "file": "responsible_persons/edit.php",
+      "kind": "mutation",
+      "access": "Право изменения или архива; CSRF; readonly запрещает"
+    },
+    {
+      "url": "/responsible_persons/delete.php",
+      "method": "POST",
+      "purpose": "Ответственные: Перенести запись в архив, сохранить ID/документы/связи",
+      "file": "responsible_persons/delete.php",
+      "kind": "mutation",
+      "access": "Право изменения или архива; CSRF; readonly запрещает"
+    },
+    {
+      "url": "/executors/index.php",
+      "method": "GET",
+      "purpose": "Сотрудники: Список, поиск, фильтры, сортировка, архив; по 10 или 25 записей",
+      "file": "executors/index.php",
+      "kind": "page",
+      "access": "Право чтения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/executors/create.php",
+      "method": "GET",
+      "purpose": "Сотрудники: Новая запись или черновик; необязательное создание из связанной карточки",
+      "file": "executors/create.php",
+      "kind": "page",
+      "access": "Право изменения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/executors/edit.php?id=…",
+      "method": "GET",
+      "purpose": "Сотрудники: Изменение доступной записи с проверкой версии",
+      "file": "executors/edit.php",
+      "kind": "page",
+      "access": "Право изменения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/executors/card.php?id=…",
+      "method": "GET",
+      "purpose": "Сотрудники: Полная карточка, связи, документы, история и действия",
+      "file": "executors/card.php",
+      "kind": "page",
+      "access": "Право чтения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/executors/card_print.php?id=…",
+      "method": "GET",
+      "purpose": "Сотрудники: Печатная версия всех сведений",
+      "file": "executors/card_print.php",
+      "kind": "page",
+      "access": "Право чтения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/executors/create.php",
+      "method": "POST",
+      "purpose": "Сотрудники: Сохранить новую запись/черновик",
+      "file": "executors/create.php",
+      "kind": "mutation",
+      "access": "Право изменения или архива; CSRF; readonly запрещает"
+    },
+    {
+      "url": "/executors/edit.php",
+      "method": "POST",
+      "purpose": "Сотрудники: Сохранить правку с _revision; конфликт 409",
+      "file": "executors/edit.php",
+      "kind": "mutation",
+      "access": "Право изменения или архива; CSRF; readonly запрещает"
+    },
+    {
+      "url": "/executors/delete.php",
+      "method": "POST",
+      "purpose": "Сотрудники: Перенести запись в архив, сохранить ID/документы/связи",
+      "file": "executors/delete.php",
+      "kind": "mutation",
+      "access": "Право изменения или архива; CSRF; readonly запрещает"
+    },
+    {
+      "url": "/contracts/index.php",
+      "method": "GET",
+      "purpose": "Договоры: Список, поиск, фильтры, сортировка, архив; по 10 или 25 записей",
+      "file": "contracts/index.php",
+      "kind": "page",
+      "access": "Право чтения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/contracts/create.php",
+      "method": "GET",
+      "purpose": "Договоры: Новая запись или черновик; необязательное создание из связанной карточки",
+      "file": "contracts/create.php",
+      "kind": "page",
+      "access": "Право изменения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/contracts/edit.php?id=…",
+      "method": "GET",
+      "purpose": "Договоры: Изменение доступной записи с проверкой версии",
+      "file": "contracts/edit.php",
+      "kind": "page",
+      "access": "Право изменения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/contracts/card.php?id=…",
+      "method": "GET",
+      "purpose": "Договоры: Полная карточка, связи, документы, история и действия",
+      "file": "contracts/card.php",
+      "kind": "page",
+      "access": "Право чтения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/contracts/card_print.php?id=…",
+      "method": "GET",
+      "purpose": "Договоры: Печатная версия всех сведений",
+      "file": "contracts/card_print.php",
+      "kind": "page",
+      "access": "Право чтения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/contracts/create.php",
+      "method": "POST",
+      "purpose": "Договоры: Сохранить новую запись/черновик",
+      "file": "contracts/create.php",
+      "kind": "mutation",
+      "access": "Право изменения или архива; CSRF; readonly запрещает"
+    },
+    {
+      "url": "/contracts/edit.php",
+      "method": "POST",
+      "purpose": "Договоры: Сохранить правку с _revision; конфликт 409",
+      "file": "contracts/edit.php",
+      "kind": "mutation",
+      "access": "Право изменения или архива; CSRF; readonly запрещает"
+    },
+    {
+      "url": "/contracts/delete.php",
+      "method": "POST",
+      "purpose": "Договоры: Перенести запись в архив, сохранить ID/документы/связи",
+      "file": "contracts/delete.php",
+      "kind": "mutation",
+      "access": "Право изменения или архива; CSRF; readonly запрещает"
+    },
+    {
+      "url": "/bank_guarantees/index.php",
+      "method": "GET",
+      "purpose": "Банковские гарантии: Список, поиск, фильтры, сортировка, архив; по 10 или 25 записей",
+      "file": "bank_guarantees/index.php",
+      "kind": "page",
+      "access": "Право чтения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/bank_guarantees/create.php",
+      "method": "GET",
+      "purpose": "Банковские гарантии: Новая запись или черновик; необязательное создание из связанной карточки",
+      "file": "bank_guarantees/create.php",
+      "kind": "page",
+      "access": "Право изменения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/bank_guarantees/edit.php?id=…",
+      "method": "GET",
+      "purpose": "Банковские гарантии: Изменение доступной записи с проверкой версии",
+      "file": "bank_guarantees/edit.php",
+      "kind": "page",
+      "access": "Право изменения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/bank_guarantees/card.php?id=…",
+      "method": "GET",
+      "purpose": "Банковские гарантии: Полная карточка, связи, документы, история и действия",
+      "file": "bank_guarantees/card.php",
+      "kind": "page",
+      "access": "Право чтения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/bank_guarantees/card_print.php?id=…",
+      "method": "GET",
+      "purpose": "Банковские гарантии: Печатная версия всех сведений",
+      "file": "bank_guarantees/card_print.php",
+      "kind": "page",
+      "access": "Право чтения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/bank_guarantees/create.php",
+      "method": "POST",
+      "purpose": "Банковские гарантии: Сохранить новую запись/черновик",
+      "file": "bank_guarantees/create.php",
+      "kind": "mutation",
+      "access": "Право изменения или архива; CSRF; readonly запрещает"
+    },
+    {
+      "url": "/bank_guarantees/edit.php",
+      "method": "POST",
+      "purpose": "Банковские гарантии: Сохранить правку с _revision; конфликт 409",
+      "file": "bank_guarantees/edit.php",
+      "kind": "mutation",
+      "access": "Право изменения или архива; CSRF; readonly запрещает"
+    },
+    {
+      "url": "/bank_guarantees/delete.php",
+      "method": "POST",
+      "purpose": "Банковские гарантии: Перенести запись в архив, сохранить ID/документы/связи",
+      "file": "bank_guarantees/delete.php",
+      "kind": "mutation",
+      "access": "Право изменения или архива; CSRF; readonly запрещает"
+    },
+    {
+      "url": "/commercial_offers/index.php",
+      "method": "GET",
+      "purpose": "Коммерческие предложения: Список, поиск, фильтры, сортировка, архив; по 10 или 25 записей",
+      "file": "commercial_offers/index.php",
+      "kind": "page",
+      "access": "Право чтения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/commercial_offers/create.php",
+      "method": "GET",
+      "purpose": "Коммерческие предложения: Новая запись или черновик; необязательное создание из связанной карточки",
+      "file": "commercial_offers/create.php",
+      "kind": "page",
+      "access": "Право изменения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/commercial_offers/edit.php?id=…",
+      "method": "GET",
+      "purpose": "Коммерческие предложения: Изменение доступной записи с проверкой версии",
+      "file": "commercial_offers/edit.php",
+      "kind": "page",
+      "access": "Право изменения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/commercial_offers/card.php?id=…",
+      "method": "GET",
+      "purpose": "Коммерческие предложения: Полная карточка, связи, документы, история и действия",
+      "file": "commercial_offers/card.php",
+      "kind": "page",
+      "access": "Право чтения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/commercial_offers/card_print.php?id=…",
+      "method": "GET",
+      "purpose": "Коммерческие предложения: Печатная версия всех сведений",
+      "file": "commercial_offers/card_print.php",
+      "kind": "page",
+      "access": "Право чтения раздела; публичное демо — только просмотр"
+    },
+    {
+      "url": "/commercial_offers/create.php",
+      "method": "POST",
+      "purpose": "Коммерческие предложения: Сохранить новую запись/черновик",
+      "file": "commercial_offers/create.php",
+      "kind": "mutation",
+      "access": "Право изменения или архива; CSRF; readonly запрещает"
+    },
+    {
+      "url": "/commercial_offers/edit.php",
+      "method": "POST",
+      "purpose": "Коммерческие предложения: Сохранить правку с _revision; конфликт 409",
+      "file": "commercial_offers/edit.php",
+      "kind": "mutation",
+      "access": "Право изменения или архива; CSRF; readonly запрещает"
+    },
+    {
+      "url": "/commercial_offers/delete.php",
+      "method": "POST",
+      "purpose": "Коммерческие предложения: Перенести запись в архив, сохранить ID/документы/связи",
+      "file": "commercial_offers/delete.php",
+      "kind": "mutation",
+      "access": "Право изменения или архива; CSRF; readonly запрещает"
+    },
+    {
+      "url": "/users/add.php",
+      "method": "GET",
+      "purpose": "Добавление учётной записи",
+      "file": "users/add.php",
+      "kind": "page",
+      "access": "Администратор; в demo только просмотр"
+    },
+    {
+      "url": "/users/add.php",
+      "method": "POST",
+      "purpose": "Сохранить учётную запись и права; не создавать профиль автоматически",
+      "file": "users/add.php",
+      "kind": "mutation",
+      "access": "Администратор с правом записи; CSRF"
+    },
+    {
+      "url": "/users/edit.php?id=…",
+      "method": "GET",
+      "purpose": "Редактирование учётной записи",
+      "file": "users/edit.php",
+      "kind": "page",
+      "access": "Администратор; в demo только просмотр"
+    },
+    {
+      "url": "/users/edit.php",
+      "method": "POST",
+      "purpose": "Сохранить учётную запись и права; не создавать профиль автоматически",
+      "file": "users/edit.php",
+      "kind": "mutation",
+      "access": "Администратор с правом записи; CSRF"
+    },
+    {
+      "url": "/",
+      "method": "POST",
+      "purpose": "Войти по логину и паролю",
+      "file": "index.php",
+      "kind": "mutation",
+      "access": "Сессия/право действия/CSRF; вход — публичный, demo запрещает изменения"
+    },
+    {
+      "url": "/login.php",
+      "method": "POST",
+      "purpose": "Совместимый обработчик входа",
+      "file": "login.php",
+      "kind": "mutation",
+      "access": "Сессия/право действия/CSRF; вход — публичный, demo запрещает изменения"
+    },
+    {
+      "url": "/logout.php",
+      "method": "POST",
+      "purpose": "Завершить текущую сессию",
+      "file": "logout.php",
+      "kind": "mutation",
+      "access": "Сессия/право действия/CSRF; вход — публичный, demo запрещает изменения"
+    },
+    {
+      "url": "/profile.php",
+      "method": "POST",
+      "purpose": "Сменить собственный пароль, отозвать старые сессии",
+      "file": "profile.php",
+      "kind": "mutation",
+      "access": "Сессия/право действия/CSRF; вход — публичный, demo запрещает изменения"
+    },
+    {
+      "url": "/archive.php",
+      "method": "POST",
+      "purpose": "Восстановить запись из архива с тем же ID",
+      "file": "archive.php",
+      "kind": "mutation",
+      "access": "Сессия/право действия/CSRF; вход — публичный, demo запрещает изменения"
+    },
+    {
+      "url": "/history.php",
+      "method": "POST",
+      "purpose": "Восстановить допустимую историческую версию как новую revision",
+      "file": "history.php",
+      "kind": "mutation",
+      "access": "Сессия/право действия/CSRF; вход — публичный, demo запрещает изменения"
+    },
+    {
+      "url": "/users/toggle.php",
+      "method": "POST",
+      "purpose": "Активировать/заморозить доступ",
+      "file": "users/toggle.php",
+      "kind": "mutation",
+      "access": "Сессия/право действия/CSRF; вход — публичный, demo запрещает изменения"
+    },
+    {
+      "url": "/users/delete.php",
+      "method": "POST",
+      "purpose": "Удалить учётную запись; профиль сотрудника сохранить",
+      "file": "users/delete.php",
+      "kind": "mutation",
+      "access": "Сессия/право действия/CSRF; вход — публичный, demo запрещает изменения"
+    },
+    {
+      "url": "/sync_executors.php",
+      "method": "POST",
+      "purpose": "Совместимый POST: сообщает об отдельной выдаче доступа и перенаправляет303на users/add.php; не создаёт аккаунты.",
+      "file": "sync_executors.php",
+      "kind": "mutation",
+      "access": "Сессия/право действия/CSRF; вход — публичный, demo запрещает изменения"
+    },
+    {
+      "url": "/settings.php",
+      "method": "POST",
+      "purpose": "Действия вкладок настроек",
+      "file": "settings.php",
+      "kind": "mutation",
+      "access": "Сессия/право действия/CSRF; вход — публичный, demo запрещает изменения"
+    },
+    {
+      "url": "/tenders/search_customers.php",
+      "method": "GET",
+      "purpose": "Поиск организаций для формы тендера",
+      "file": "tenders/search_customers.php",
+      "kind": "json",
+      "access": "Сессия и право раздела; health — общий служебный статус"
+    },
+    {
+      "url": "/tenders/search_platforms.php",
+      "method": "GET",
+      "purpose": "Поиск активной торговой площадки",
+      "file": "tenders/search_platforms.php",
+      "kind": "json",
+      "access": "Сессия и право раздела; health — общий служебный статус"
+    },
+    {
+      "url": "/contracts/customer_search.php",
+      "method": "GET",
+      "purpose": "Поиск заказчика договора",
+      "file": "contracts/customer_search.php",
+      "kind": "json",
+      "access": "Сессия и право раздела; health — общий служебный статус"
+    },
+    {
+      "url": "/bank_guarantees/customer_search.php",
+      "method": "GET",
+      "purpose": "Поиск заказчика/тендера гарантии",
+      "file": "bank_guarantees/customer_search.php",
+      "kind": "json",
+      "access": "Сессия и право раздела; health — общий служебный статус"
+    },
+    {
+      "url": "/commercial_offers/customer_search.php",
+      "method": "GET",
+      "purpose": "Поиск заказчика предложения",
+      "file": "commercial_offers/customer_search.php",
+      "kind": "json",
+      "access": "Сессия и право раздела; health — общий служебный статус"
+    },
+    {
+      "url": "/settings/check_orphaned_files.php",
+      "method": "GET",
+      "purpose": "Диагностика файлов, не связанных с текущими и историческими записями",
+      "file": "settings/check_orphaned_files.php",
+      "kind": "json",
+      "access": "Сессия и право раздела; health — общий служебный статус"
+    },
+    {
+      "url": "/health.php",
+      "method": "GET",
+      "purpose": "Минимальный общий статус работоспособности, без секретов",
+      "file": "health.php",
+      "kind": "json",
+      "access": "Сессия и право раздела; health — общий служебный статус"
+    },
+    {
+      "url": "/settings/dict_handler.php",
+      "method": "POST",
+      "purpose": "JSON add/update/toggle/delete для пяти разрешённых справочников",
+      "file": "settings/dict_handler.php",
+      "kind": "json",
+      "access": "Администратор; CSRF; readonly запрещает"
+    },
+    {
+      "url": "/settings/clean_orphaned_files.php",
+      "method": "POST",
+      "purpose": "Очистка подтверждённых ненужных файлов; повторная серверная проверка",
+      "file": "settings/clean_orphaned_files.php",
+      "kind": "json",
+      "access": "Администратор; CSRF; readonly запрещает"
+    },
+    {
+      "url": "/download.php",
+      "method": "GET/HEAD",
+      "purpose": "Скачать текущий либо точно связанный исторический документ",
+      "file": "download.php",
+      "kind": "stream",
+      "access": "Чтение раздела + принадлежность записи/событию"
+    },
+    {
+      "url": "/download_backup.php",
+      "method": "GET/HEAD",
+      "purpose": "Скачать приватную SQL-копию",
+      "file": "download_backup.php",
+      "kind": "stream",
+      "access": "Администратор"
+    },
+    {
+      "url": "/favicon.php",
+      "method": "GET/HEAD",
+      "purpose": "Получить разрешённую иконку сайта",
+      "file": "favicon.php",
+      "kind": "stream",
+      "access": "Публично"
+    },
+    {
+      "url": "/install.php",
+      "method": "GET/POST",
+      "purpose": "Шестишаговый браузерный мастер новой пустой установки",
+      "file": "install.php",
+      "kind": "installer",
+      "access": "До завершения установки; после успеха 410"
+    },
+    {
+      "url": "/setup.php",
+      "method": "WEB",
+      "purpose": "Устаревшая установка: через веб недоступна",
+      "file": "setup.php",
+      "kind": "legacy",
+      "access": "CLI-установка — bin/install.php"
+    },
+    {
+      "url": "/fix-permissions.php",
+      "method": "WEB",
+      "purpose": "Устаревшая утилита: через веб недоступна",
+      "file": "fix-permissions.php",
+      "kind": "legacy",
+      "access": "Администратор сервера настраивает права отдельно"
+    }
+  ],
+  "php_files": [
+    {
+      "file": "app/accounts.php",
+      "classification": "include"
+    },
+    {
+      "file": "app/attribution.php",
+      "classification": "include"
+    },
+    {
+      "file": "app/audit.php",
+      "classification": "include"
+    },
+    {
+      "file": "app/bootstrap.php",
+      "classification": "include"
+    },
+    {
+      "file": "app/business_helpers.php",
+      "classification": "include"
+    },
+    {
+      "file": "app/business_mutations.php",
+      "classification": "include"
+    },
+    {
+      "file": "app/business_ui.php",
+      "classification": "include"
+    },
+    {
+      "file": "app/business_workflow.php",
+      "classification": "include"
+    },
+    {
+      "file": "app/dashboard.php",
+      "classification": "include"
+    },
+    {
+      "file": "app/demo_seed.php",
+      "classification": "include"
+    },
+    {
+      "file": "app/install_storage.php",
+      "classification": "include"
+    },
+    {
+      "file": "app/installer.php",
+      "classification": "include"
+    },
+    {
+      "file": "app/installer_view.php",
+      "classification": "include"
+    },
+    {
+      "file": "app/maintenance.php",
+      "classification": "include"
+    },
+    {
+      "file": "app/security.php",
+      "classification": "include"
+    },
+    {
+      "file": "app/settings_services.php",
+      "classification": "include"
+    },
+    {
+      "file": "app/ui_helpers.php",
+      "classification": "include"
+    },
+    {
+      "file": "app/view_helpers.php",
+      "classification": "include"
+    },
+    {
+      "file": "archive.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "bank_guarantees/card.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "bank_guarantees/card_print.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "bank_guarantees/config.php",
+      "classification": "include"
+    },
+    {
+      "file": "bank_guarantees/create.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "bank_guarantees/customer_search.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "bank_guarantees/delete.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "bank_guarantees/edit.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "bank_guarantees/index.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "bin/install.php",
+      "classification": "CLI"
+    },
+    {
+      "file": "bin/migrate.php",
+      "classification": "CLI"
+    },
+    {
+      "file": "commercial_offers/card.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "commercial_offers/card_print.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "commercial_offers/config.php",
+      "classification": "include"
+    },
+    {
+      "file": "commercial_offers/create.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "commercial_offers/customer_search.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "commercial_offers/delete.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "commercial_offers/edit.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "commercial_offers/index.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "config.php",
+      "classification": "include"
+    },
+    {
+      "file": "contracts/card.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "contracts/card_print.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "contracts/config.php",
+      "classification": "include"
+    },
+    {
+      "file": "contracts/create.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "contracts/customer_search.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "contracts/delete.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "contracts/edit.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "contracts/index.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "customers/card.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "customers/card_print.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "customers/config.php",
+      "classification": "include"
+    },
+    {
+      "file": "customers/create.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "customers/delete.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "customers/edit.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "customers/index.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "database/migrations/20261031_workflow.php",
+      "classification": "include"
+    },
+    {
+      "file": "deploy/router.php",
+      "classification": "include"
+    },
+    {
+      "file": "download.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "download_backup.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "executors/card.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "executors/card_print.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "executors/config.php",
+      "classification": "include"
+    },
+    {
+      "file": "executors/create.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "executors/delete.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "executors/edit.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "executors/index.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "favicon.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "fix-permissions.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "footer.php",
+      "classification": "include"
+    },
+    {
+      "file": "header.php",
+      "classification": "include"
+    },
+    {
+      "file": "health.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "history.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "index.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "install.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "instruction.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "login.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "logout.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "pagination.php",
+      "classification": "include"
+    },
+    {
+      "file": "profile.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "responsible_persons/card.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "responsible_persons/card_print.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "responsible_persons/config.php",
+      "classification": "include"
+    },
+    {
+      "file": "responsible_persons/create.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "responsible_persons/delete.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "responsible_persons/edit.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "responsible_persons/index.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "settings.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "settings/check_orphaned_files.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "settings/clean_orphaned_files.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "settings/data_loader.php",
+      "classification": "include"
+    },
+    {
+      "file": "settings/dict_handler.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "settings/handlers.php",
+      "classification": "include"
+    },
+    {
+      "file": "settings/tab_backup.php",
+      "classification": "include"
+    },
+    {
+      "file": "settings/tab_dictionaries.php",
+      "classification": "include"
+    },
+    {
+      "file": "settings/tab_history.php",
+      "classification": "include"
+    },
+    {
+      "file": "settings/tab_permissions.php",
+      "classification": "include"
+    },
+    {
+      "file": "settings/tab_platform.php",
+      "classification": "include"
+    },
+    {
+      "file": "settings/tab_seo.php",
+      "classification": "include"
+    },
+    {
+      "file": "settings/tab_support.php",
+      "classification": "include"
+    },
+    {
+      "file": "settings/tab_templates.php",
+      "classification": "include"
+    },
+    {
+      "file": "settings/tab_users.php",
+      "classification": "include"
+    },
+    {
+      "file": "setup.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "sync_executors.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "tenders/card.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "tenders/card_print.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "tenders/config.php",
+      "classification": "include"
+    },
+    {
+      "file": "tenders/create.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "tenders/delete.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "tenders/edit.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "tenders/index.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "tenders/search_customers.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "tenders/search_platforms.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "tests/business_validation.php",
+      "classification": "test"
+    },
+    {
+      "file": "tests/business_workflow.php",
+      "classification": "test"
+    },
+    {
+      "file": "tests/dashboard_state.php",
+      "classification": "test"
+    },
+    {
+      "file": "tests/db.php",
+      "classification": "test"
+    },
+    {
+      "file": "tests/foundation_security.php",
+      "classification": "test"
+    },
+    {
+      "file": "tests/foundation_transactions.php",
+      "classification": "test"
+    },
+    {
+      "file": "tests/installer-db.php",
+      "classification": "test"
+    },
+    {
+      "file": "tests/installer-router.php",
+      "classification": "test"
+    },
+    {
+      "file": "tests/installer.php",
+      "classification": "test"
+    },
+    {
+      "file": "tests/pagination.php",
+      "classification": "test"
+    },
+    {
+      "file": "tests/public-demo.php",
+      "classification": "test"
+    },
+    {
+      "file": "tests/qa-environment.php",
+      "classification": "test"
+    },
+    {
+      "file": "tests/qa_guard.php",
+      "classification": "test"
+    },
+    {
+      "file": "tests/restore.php",
+      "classification": "test"
+    },
+    {
+      "file": "tests/security_helpers.php",
+      "classification": "test"
+    },
+    {
+      "file": "tests/seed.php",
+      "classification": "test"
+    },
+    {
+      "file": "tests/seo-visual-fixture.php",
+      "classification": "test"
+    },
+    {
+      "file": "tests/ui_assets.php",
+      "classification": "test"
+    },
+    {
+      "file": "theme_config.php",
+      "classification": "include"
+    },
+    {
+      "file": "users/add.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "users/delete.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "users/edit.php",
+      "classification": "endpoint"
+    },
+    {
+      "file": "users/toggle.php",
+      "classification": "endpoint"
+    }
+  ]
+}

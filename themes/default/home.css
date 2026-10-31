@@ -1,0 +1,351 @@
+/* ========================================
+   1C STYLE THEME - home.css
+   Стили главной страницы с желтой палитрой 1С
+   ======================================== */
+
+/* Основной фон страницы */
+.home-page {
+    background: #FFFBF0;
+}
+
+/* Заголовок главной страницы */
+main h1 {
+    color: #F57C00;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 3px solid #FFD54F;
+    text-align: center;
+}
+
+/* ========================================
+   СТАТИСТИЧЕСКИЕ БЛОКИ - Желтые кубики
+   ======================================== */
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.stats-box {
+    background: linear-gradient(135deg, #FFF9E6 0%, #FFE082 100%);
+    border: 2px solid #FFD54F;
+    border-radius: 3px;
+    padding: 1.2rem;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(255, 152, 0, 0.15);
+    transition: all 0.2s ease;
+}
+
+.stats-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(255, 152, 0, 0.25);
+    border-color: #FFB300;
+}
+
+.stats-box h2 {
+    font-size: 12px;
+    font-weight: 700;
+    color: #6D5A3F;
+    margin: 0 0 0.5rem 0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.stats-box p {
+    font-size: 32px;
+    font-weight: 700;
+    color: #F57C00;
+    margin: 0;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* ========================================
+   СЕКЦИЯ ВВЕДЕНИЯ
+   ======================================== */
+.section-intro {
+    background: linear-gradient(180deg, #FFFFFF 0%, #FFF9E6 100%);
+    border: 1px solid #D4CFC3;
+    border-left: 4px solid #FF9800;
+    padding: 1.2rem;
+    margin: 2rem 0;
+    border-radius: 3px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+.section-intro p {
+    margin: 0;
+    color: #4A4A4A;
+    line-height: 1.6;
+    font-size: 12px;
+}
+
+/* ========================================
+   РАЗДЕЛИТЕЛЬ
+   ======================================== */
+hr {
+    border: none;
+    border-top: 2px solid #FFD54F;
+    margin: 2.5rem 0;
+}
+
+/* ========================================
+   СЕКЦИЯ ГРАФИКОВ
+   ======================================== */
+.charts-section {
+    margin-top: 2rem;
+}
+
+/* Контейнер выбора года */
+.year-selector-container {
+    background: linear-gradient(135deg, #FFFBF0 0%, #FFF9E6 50%, #FFE082 100%);
+    border: 2px solid #FFD54F;
+    border-radius: 12px;
+    padding: 2rem 2.5rem;
+    margin-bottom: 2.5rem;
+    box-shadow: 0 4px 20px rgba(255, 152, 0, 0.15);
+    position: relative;
+    overflow: hidden;
+}
+
+.year-selector-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #FF9800, #FFB300, #FFD54F, #FFB300, #FF9800);
+    background-size: 200% 100%;
+    animation: shimmer 3s linear infinite;
+}
+
+@keyframes shimmer {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+/* Селектор года */
+.year-selector {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Отображение года */
+.year-display {
+    text-align: center;
+    background: #FFFFFF;
+    border: 2px solid #FFD54F;
+    border-radius: 8px;
+    padding: 1rem 3rem;
+    box-shadow: 0 3px 12px rgba(255, 152, 0, 0.2);
+}
+
+.year-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #6D5A3F;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0.3rem;
+}
+
+.year-value {
+    font-size: 36px;
+    font-weight: 700;
+    color: #F57C00;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Описание */
+.year-description {
+    text-align: center;
+    color: #4A4A4A;
+    font-size: 13px;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* Кнопки навигации по годам */
+.year-nav-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #FFFFFF 0%, #FFF9E6 100%);
+    border: 3px solid #FFD54F;
+    border-radius: 50%;
+    color: #F57C00;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    box-shadow: 0 3px 10px rgba(255, 152, 0, 0.2);
+}
+
+.year-nav-btn:hover {
+    background: linear-gradient(135deg, #FFD54F 0%, #FFB300 100%);
+    border-color: #FF9800;
+    transform: scale(1.15);
+    box-shadow: 0 5px 20px rgba(255, 152, 0, 0.4);
+}
+
+.year-nav-btn:active {
+    transform: scale(1.05);
+}
+
+.year-nav-btn.disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+    background: #F5F5F5;
+    border-color: #D4CFC3;
+}
+
+.year-nav-btn.disabled:hover {
+    transform: none;
+    box-shadow: 0 3px 10px rgba(255, 152, 0, 0.2);
+}
+
+.charts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.chart-container {
+    background: #FFFFFF;
+    border: 1px solid #D4CFC3;
+    border-radius: 3px;
+    padding: 1.2rem;
+    transition: all 0.2s ease;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+.chart-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #FFD54F, #FFB300, #FF8F00);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.chart-container:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 152, 0, 0.2);
+    border-color: #FF9800;
+}
+
+.chart-container:hover::before {
+    transform: scaleX(1);
+}
+
+.chart-container h3 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #6D5A3F;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #FFF9E6;
+}
+
+/* ========================================
+   АДАПТИВНОСТЬ
+   ======================================== */
+@media (max-width: 1024px) {
+    .charts-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .stats-container {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .year-selector-container {
+        padding: 1.5rem 1rem;
+    }
+    
+    .year-selector {
+        gap: 1rem;
+    }
+    
+    .year-display {
+        padding: 0.8rem 2rem;
+    }
+    
+    .year-label {
+        font-size: 10px;
+    }
+    
+    .year-value {
+        font-size: 28px;
+    }
+    
+    .year-nav-btn {
+        width: 44px;
+        height: 44px;
+    }
+    
+    .year-description {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 640px) {
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .stats-box h2 {
+        font-size: 11px;
+    }
+    
+    .stats-box p {
+        font-size: 24px;
+    }
+    
+    main h1 {
+        font-size: 18px;
+    }
+    
+    .year-selector-container {
+        padding: 1rem 0.8rem;
+    }
+    
+    .year-selector {
+        gap: 0.8rem;
+    }
+    
+    .year-display {
+        padding: 0.6rem 1.5rem;
+    }
+    
+    .year-value {
+        font-size: 24px;
+    }
+    
+    .year-nav-btn {
+        width: 38px;
+        height: 38px;
+    }
+    
+    .year-nav-btn svg {
+        width: 18px;
+        height: 18px;
+    }
+}

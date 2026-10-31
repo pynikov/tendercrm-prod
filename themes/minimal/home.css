@@ -1,0 +1,233 @@
+/* Стили главной страницы - Minimal Style */
+
+/* Статистические блоки */
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.stats-box {
+    background: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.stats-box:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    border-color: #000000;
+}
+
+.stats-box h2 {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #666666;
+    margin: 0 0 0.5rem 0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.stats-box p {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #000000;
+    margin: 0;
+}
+
+/* Контейнер выбора года */
+.year-selector-container {
+    background: linear-gradient(135deg, #ffffff 0%, #f8f8f8 100%);
+    border: 2px solid #e5e5e5;
+    border-radius: 16px;
+    padding: 2.5rem 3rem;
+    margin-bottom: 3rem;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+    position: relative;
+    overflow: hidden;
+}
+
+.year-selector-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #000000, transparent);
+    background-size: 200% 100%;
+    animation: shimmer 4s linear infinite;
+}
+
+@keyframes shimmer {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+/* Селектор года */
+.year-selector {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Отображение года */
+.year-display {
+    text-align: center;
+    background: #ffffff;
+    border: 2px solid #000000;
+    border-radius: 12px;
+    padding: 1.2rem 4rem;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.year-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: #666666;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 0.4rem;
+}
+
+.year-value {
+    font-size: 42px;
+    font-weight: 700;
+    color: #000000;
+    letter-spacing: -1px;
+}
+
+/* Описание */
+.year-description {
+    text-align: center;
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* Кнопки навигации по годам */
+.year-nav-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    background: #ffffff;
+    border: 2px solid #e5e5e5;
+    border-radius: 50%;
+    color: #000000;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.year-nav-btn:hover {
+    background: #000000;
+    border-color: #000000;
+    color: #ffffff;
+    transform: scale(1.15);
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.2);
+}
+
+.year-nav-btn:active {
+    transform: scale(1.05);
+}
+
+.year-nav-btn.disabled {
+    opacity: 0.2;
+    cursor: not-allowed;
+    background: #f5f5f5;
+    border-color: #e5e5e5;
+    color: #cccccc;
+}
+
+.year-nav-btn.disabled:hover {
+    transform: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    background: #f5f5f5;
+    color: #cccccc;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+    
+    .stats-box h2 {
+        font-size: 0.75rem;
+    }
+    
+    .stats-box p {
+        font-size: 1.5rem;
+    }
+    
+    .year-selector-container {
+        padding: 2rem 1.5rem;
+    }
+    
+    .year-selector {
+        gap: 2rem;
+    }
+    
+    .year-display {
+        padding: 1rem 3rem;
+    }
+    
+    .year-label {
+        font-size: 10px;
+    }
+    
+    .year-value {
+        font-size: 32px;
+    }
+    
+    .year-nav-btn {
+        width: 48px;
+        height: 48px;
+    }
+    
+    .year-description {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    .year-selector-container {
+        padding: 1.5rem 1rem;
+    }
+    
+    .year-selector {
+        gap: 1rem;
+    }
+    
+    .year-display {
+        padding: 0.8rem 2rem;
+    }
+    
+    .year-value {
+        font-size: 28px;
+    }
+    
+    .year-nav-btn {
+        width: 42px;
+        height: 42px;
+    }
+    
+    .year-nav-btn svg {
+        width: 18px;
+        height: 18px;
+    }
+}

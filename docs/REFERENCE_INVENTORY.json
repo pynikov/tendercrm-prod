@@ -1,0 +1,292 @@
+[
+  {
+    "file": "README.md",
+    "bytes": 95565,
+    "sha256": "0aa8f60720146977b7f048eaa29dc0b11dea64314bde14283abd8a457a49b69e",
+    "headings": [
+      "Разделы",
+      "📌 Описание приложения",
+      "🔑 Демонстрация и доступы",
+      "Учебные данные в собственной установке",
+      "🛠️ Установка",
+      "Установка через браузер на обычный хостинг",
+      "Где хранить файлы",
+      "💻 Основные экраны",
+      "🧭 Архитектура комплекса",
+      "📂 Структура проекта",
+      "🌐 Публичная часть",
+      "👥 Кабинеты компаний и пользователей",
+      "🔐 Административный раздел",
+      "🔧 Серверная часть",
+      "🧰 Технологии разработки",
+      "💾 ER-диаграмма проекта",
+      "🕘 История изменений"
+    ]
+  },
+  {
+    "file": "docs/assets/readme-er.svg",
+    "bytes": 5775,
+    "sha256": "84e21b95a21c2ed383434137d2ce2dca19907772f4669a60f4ed27d989169eac",
+    "headings": []
+  },
+  {
+    "file": "docs/assets/readme-platform-architecture.svg",
+    "bytes": 5253,
+    "sha256": "b451a7e0d88e1fce8025f8b53319f7be0aeff6664fc99407b631f0c2a3c8182c",
+    "headings": []
+  },
+  {
+    "file": "docs/assets/readme-server-architecture.svg",
+    "bytes": 4724,
+    "sha256": "57c642e7ba7d4c755024f5b114356f20dc46d9a929d5914a17c15d4ff4bf660f",
+    "headings": []
+  },
+  {
+    "file": "docs/assets/readme-structure.svg",
+    "bytes": 6669,
+    "sha256": "104b6f889f67f1afdc8af8011d59824c18e0e25c3ad590158c5d2d5aa2659d59",
+    "headings": []
+  },
+  {
+    "file": "docs/assets/readme-technologies.svg",
+    "bytes": 234773,
+    "sha256": "8c6e456848354d1ac588d9cdd3912a689033fc4d468f25f027ce3d64b102641f",
+    "headings": []
+  },
+  {
+    "file": "docs/assets/technology-logos/apache.svg",
+    "bytes": 8424,
+    "sha256": "843d8cb7cf9a54eb70e09669d2fadf0b1b59419f92526e94b4359d9366b40ece",
+    "headings": []
+  },
+  {
+    "file": "docs/assets/technology-logos/bootstrap.svg",
+    "bytes": 2075,
+    "sha256": "016c324b3743e9be8dc2ca3a89bb5bd169d417f4f29fe5e731b16644abeb12cf",
+    "headings": []
+  },
+  {
+    "file": "docs/assets/technology-logos/css3.svg",
+    "bytes": 778,
+    "sha256": "36b7d94b657d571d3f94042acbf6a4c86a5301a222f83f4b4583ad2acf6e297d",
+    "headings": []
+  },
+  {
+    "file": "docs/assets/technology-logos/git.svg",
+    "bytes": 778,
+    "sha256": "717a57ea97bf7e86de721dab3e68afac66332a10676d5c9abce4ae6a5a9c9983",
+    "headings": []
+  },
+  {
+    "file": "docs/assets/technology-logos/github.svg",
+    "bytes": 1866,
+    "sha256": "45262793de6292206a895ed63593cdb1eaed82074173f7f4b5bdb3e427ca805a",
+    "headings": []
+  },
+  {
+    "file": "docs/assets/technology-logos/githubactions.svg",
+    "bytes": 2854,
+    "sha256": "3a2524052ccf301d1a239f20cfef98d655e060c51cc29c5e94c867913899a47e",
+    "headings": []
+  },
+  {
+    "file": "docs/assets/technology-logos/html5.svg",
+    "bytes": 607,
+    "sha256": "34826e5b3315daadf4fa15f723a3c1d5ba4a89277bfd94e22ac4d7d3d54338c5",
+    "headings": []
+  },
+  {
+    "file": "docs/assets/technology-logos/javascript.svg",
+    "bytes": 1144,
+    "sha256": "0656ff65fc8eeacda5c78d7f9ffe91ec1eb919db64f56e0b7dcd460af4bbd36c",
+    "headings": []
+  },
+  {
+    "file": "docs/assets/technology-logos/LICENSE",
+    "bytes": 1072,
+    "sha256": "121194741d4a915b9f5890fdd6dd95121f9b1f816517c792358d72d7c838d664",
+    "headings": []
+  },
+  {
+    "file": "docs/assets/technology-logos/linux.svg",
+    "bytes": 193922,
+    "sha256": "cf50ae4a263c6142963fad3561f7cb0311d0d41cc6189eadfb34f81a8a36acb0",
+    "headings": []
+  },
+  {
+    "file": "docs/assets/technology-logos/mysql.svg",
+    "bytes": 2765,
+    "sha256": "f73fa5d6b9da33fbf540ff96f5360c24b6d29d883ecfe6fcaecf89a8d3456067",
+    "headings": []
+  },
+  {
+    "file": "docs/assets/technology-logos/nginx.svg",
+    "bytes": 1094,
+    "sha256": "a28c7002fda6748bb018fa5f89ba3d38c622db720d65aa88668208a3cc839900",
+    "headings": []
+  },
+  {
+    "file": "docs/assets/technology-logos/nodejs.svg",
+    "bytes": 1806,
+    "sha256": "3218687c5ea24a4d4c0a33dc5c287da38c33a72dcfe9382469d7ce4e0bf661fb",
+    "headings": []
+  },
+  {
+    "file": "docs/assets/technology-logos/php.svg",
+    "bytes": 4623,
+    "sha256": "e111a2310eea247e8091065ed748e21886582a3e44d8dc2c2bbf3b413b1d88be",
+    "headings": []
+  },
+  {
+    "file": "docs/assets/technology-logos/python.svg",
+    "bytes": 2300,
+    "sha256": "71493b4a732f0532b3a03a7a95da3ee11a65766367c8303b901ffbe7bf91a3a2",
+    "headings": []
+  },
+  {
+    "file": "docs/assets/technology-logos/SOURCE.json",
+    "bytes": 4201,
+    "sha256": "db3a5f51a2d054478cd88ee9ced9e5060c75c16fe1ebd41195a8203ca8bb6cc7",
+    "headings": []
+  },
+  {
+    "file": "docs/ATTRIBUTION.md",
+    "bytes": 5211,
+    "sha256": "7e0e6bbd890d37f620a8ef445c33fde2290fef7ccc0f2b9372a09b38d0d2191c",
+    "headings": [
+      "Обязательная атрибуция и целостность сборки",
+      "Как проверяется",
+      "Восстановление",
+      "Граница технической защиты",
+      "Регрессия"
+    ]
+  },
+  {
+    "file": "docs/BRANDING.md",
+    "bytes": 1920,
+    "sha256": "b6a06a0e103d271dac4acf3a80466cd43cfdf6ace041ec7bfd5412db9fa05d6d",
+    "headings": [
+      "Оформление Пропуск.CRM"
+    ]
+  },
+  {
+    "file": "docs/DATABASE.md",
+    "bytes": 52761,
+    "sha256": "ea7e48f4337f77d79bb3ddbbef9c1a4c51f9662b031aabcc7a33a23c45d1eb53",
+    "headings": [
+      "База данных Пропуск.CRM 1.4.2"
+    ]
+  },
+  {
+    "file": "docs/DEMO.md",
+    "bytes": 7582,
+    "sha256": "813275d871f5c351f46f755a6a2fe485ea57c19f613a3fce20eb4c7424c8e87b",
+    "headings": [
+      "Публичная демонстрация",
+      "Состав и роли",
+      "Создание",
+      "Реальный запрет изменений"
+    ]
+  },
+  {
+    "file": "docs/DOCUMENT_REGISTER.json",
+    "bytes": 16626,
+    "sha256": "863863a7797a00e4920028c3c4bd12e3e573f890c98d3fdf41c74d2f7645b9ff",
+    "headings": []
+  },
+  {
+    "file": "docs/INDEX.md",
+    "bytes": 3489,
+    "sha256": "48235487afcfce88a1e2f6da4e446250276ea9dc58d773637ceb601e812b2c4a",
+    "headings": [
+      "Документация Пропуск.CRM"
+    ]
+  },
+  {
+    "file": "docs/INSTALL.md",
+    "bytes": 14406,
+    "sha256": "d0532b4c5d3e75c4124dd910a5866919a0f125c76d90b78a32294d484bc5b148",
+    "headings": [
+      "Установка Пропуск.CRM 1.4.2",
+      "1. Код и сервер",
+      "2. Пустая БД и внешний environment-файл",
+      "3. CLI-установка",
+      "4. После установки",
+      "5. Эксплуатация"
+    ]
+  },
+  {
+    "file": "docs/RELEASE-1.4.1.md",
+    "bytes": 940,
+    "sha256": "22cb9ec330c8c2fc7f3714ec02e0840954e3b92f4e632830195353a91b798947",
+    "headings": [
+      "Пропуск.CRM 1.4.1",
+      "Основные изменения",
+      "Установка",
+      "Требования"
+    ]
+  },
+  {
+    "file": "docs/RELEASE-1.4.2.md",
+    "bytes": 1080,
+    "sha256": "f457d036f355f7fdc06959bbb23e17d1757c06500e7259cec61d80f3cc27e065",
+    "headings": [
+      "Пропуск.CRM 1.4.2",
+      "Основные изменения",
+      "Установка",
+      "Требования"
+    ]
+  },
+  {
+    "file": "docs/REPOSITORY_INVENTORY.json",
+    "bytes": 12896,
+    "sha256": "42e92d29cde154a19b7f4d678b6fdf9a8fca7a53417afc443cd9b3692ecdd17d",
+    "headings": []
+  },
+  {
+    "file": "docs/ROUTES.md",
+    "bytes": 19330,
+    "sha256": "0c76ca5b07146fcee554718d23c89172abebab3b21a050fa132845a356e4fd7b",
+    "headings": [
+      "Все HTTP-маршруты Пропуск.CRM 1.4.2",
+      "GET · 31 маршрутов",
+      "POST · 27 маршрутов",
+      "Дополнительные точки входа"
+    ]
+  },
+  {
+    "file": "docs/SCREENSHOTS.md",
+    "bytes": 36116,
+    "sha256": "a647c6c2f6e94579a9ab2877eb13999524a65c8cd945e51ed7fce90cc6243f73",
+    "headings": [
+      "Скриншоты Пропуск.CRM",
+      "Установщик 1.4.2"
+    ]
+  },
+  {
+    "file": "docs/SHA256SUMS.txt",
+    "bytes": 7984,
+    "sha256": "6d3113b7a22c0f67681da6f68bb36426eea372ebdfd3dffae153e43b17b73a8a",
+    "headings": []
+  },
+  {
+    "file": "docs/UI_MAP.md",
+    "bytes": 21328,
+    "sha256": "dd07fda9bb3fa92b9f69160d8b803bfdaf453cae1e6d706099aa600acc2f4d76",
+    "headings": [
+      "Карта интерфейса Пропуск.CRM 1.4.2",
+      "Вход и дашборд",
+      "Заявки",
+      "Согласование",
+      "Пропуска",
+      "Работа КПП",
+      "Журналы",
+      "Журнал ошибок",
+      "Уведомления",
+      "Получение вложений",
+      "Администрирование",
+      "Установка и руководства",
+      "Все представления"
+    ]
+  }
+]

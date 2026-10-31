@@ -1,0 +1,23 @@
+<?php
+declare(strict_types=1);
+// Install OUTSIDE document root, root-owned, readable by this site's PHP-FPM user.
+// Set php_admin_value[auto_prepend_file] in the site's dedicated pool.
+// Replace both placeholders for EACH signed release; never copy the private signing key.
+$release = '/absolute/path/to/immutable/TenderCRM-release';
+$expected = 'REPLACE_WITH_SHA256_OF_APP_ATTRIBUTION_PHP';
+try {
+    $entry = realpath((string)($_SERVER['SCRIPT_FILENAME'] ?? ''));
+    $guard = $release . '/app/attribution.php';
+    if (!is_string($entry) || !str_starts_with($entry, $release . '/')
+        || !is_file($guard) || !hash_equals($expected, (string)hash_file('sha256', $guard))) {
+        throw new RuntimeException('Release attribution integrity mismatch');
+    }
+    require_once $guard;
+    TenderAttribution::bootstrap();
+} catch (Throwable $error) {
+    if (class_exists('TenderAttribution', false)) TenderAttribution::fail();
+    http_response_code(503);
+    header('Content-Type: text/plain; charset=utf-8');
+    header('Cache-Control: no-store');
+    exit('TenderCRM: восстановите подписанные файлы официальной сборки.');
+}

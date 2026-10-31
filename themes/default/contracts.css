@@ -1,0 +1,558 @@
+/* ========================================
+   1C STYLE THEME - contracts.css
+   Желтая тема 1С для модуля Contracts
+   ======================================== */
+
+.contracts-page {
+    background: #FFFBF0;
+    /* padding removed - using main padding */
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 11px;
+    color: #4A4A4A;
+}
+
+.contracts-page h1 {
+    color: #F57C00;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 1.2rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 2px solid #FFD54F;
+}
+
+/* Кнопка "Добавить договор" */
+.contracts-btn {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    font-size: 12px;
+    font-weight: 700;
+    color: #4A4A4A;
+    background: linear-gradient(180deg, #FFEB3B 0%, #FFC107 100%);
+    border: 1px solid #D4CFC3;
+    border-radius: 3px;
+    text-decoration: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s ease;
+}
+
+.contracts-btn:hover {
+    background: linear-gradient(180deg, #FFF176 0%, #FFD54F 100%);
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+    transform: translateY(-1px);
+}
+
+.contracts-btn:active {
+    background: linear-gradient(180deg, #FFC107 0%, #FF9800 100%);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+    transform: translateY(0);
+}
+
+/* Фильтры */
+.filters-panel, .filter-form {
+    background: linear-gradient(180deg, #FFFFFF 0%, #FFF9E6 100%);
+    border: 1px solid #D4CFC3;
+    border-radius: 2px;
+    padding: 1rem;
+    margin-bottom: 1.2rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.filters-grid, .filter-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.8rem;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.filter-group label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #4A4A4A;
+}
+
+.filter-group input, .filter-group select {
+    padding: 0.4rem 0.6rem;
+    font-size: 11px;
+    border: 1px solid #D4CFC3;
+    border-radius: 2px;
+    background: #FFFFFF;
+}
+
+.filter-group input:focus, .filter-group select:focus {
+    outline: none;
+    border-color: #FF9800;
+    box-shadow: 0 0 0 2px rgba(255, 152, 0, 0.15);
+}
+
+/* Таблица */
+.data-table, table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #FFFFFF;
+    border: 1px solid #D4CFC3;
+    border-radius: 2px;
+    font-size: 11px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+thead {
+    background: linear-gradient(180deg, #FFF9E6 0%, #FFF3CC 100%);
+}
+
+th {
+    padding: 0.6rem 0.7rem;
+    text-align: center;
+    font-weight: 700;
+    font-size: 11px;
+    color: #4A4A4A;
+    border-bottom: 2px solid #D4CFC3;
+    border-right: 1px solid #E8E8D0;
+}
+
+td {
+    padding: 0.5rem 0.7rem;
+    font-size: 11px;
+    color: #4A4A4A;
+    border-bottom: 1px solid #E8E8D0;
+    border-right: 1px solid #E8E8D0;
+    text-align: center; /* Выравнивание по центру для всех колонок */
+}
+
+tbody tr {
+    background: #FFFFFF;
+}
+
+tbody tr:nth-child(even) {
+    background: #FFFEF8;
+}
+
+tbody tr:hover {
+    background: #FFFAEB !important;
+}
+
+/* Карточка */
+.record-card, .card-view {
+    background: #FFFFFF;
+    border: 1px solid #D4CFC3;
+    border-radius: 2px;
+    padding: 1.2rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.card-header {
+    font-size: 15px;
+    font-weight: 700;
+    color: #6D5A3F;
+    margin-bottom: 1rem;
+    padding-bottom: 0.7rem;
+    border-bottom: 2px solid #FFD54F;
+}
+
+/* Формы */
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    color: #4A4A4A;
+    margin-bottom: 0.3rem;
+}
+
+.form-group input, .form-group select, .form-group textarea {
+    width: 100%;
+    padding: 0.4rem 0.6rem;
+    font-size: 11px;
+    border: 1px solid #D4CFC3;
+    border-radius: 2px;
+    background: #FFFFFF;
+}
+
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+    outline: none;
+    border-color: #FF9800;
+    box-shadow: 0 0 0 2px rgba(255, 152, 0, 0.15);
+    background: #FFFEF8;
+}
+
+/* Статусы */
+.status-badge, .badge {
+    display: inline-block;
+    padding: 0.25rem 0.6rem;
+    font-size: 10px;
+    font-weight: 700;
+    border-radius: 2px;
+}
+
+.badge-success {
+    background: #E8F5E9;
+    color: #2E7D32;
+    border: 1px solid #66BB6A;
+}
+
+.badge-warning {
+    background: #FFF3E0;
+    color: #E65100;
+    border: 1px solid #FFB74D;
+}
+
+.badge-danger {
+    background: #FFEBEE;
+    color: #C62828;
+    border: 1px solid #EF5350;
+}
+
+/* ========================================
+   ФОРМА СОЗДАНИЯ ДОГОВОРА - Компактный стиль 1С
+   ======================================== */
+
+.form-container {
+    background: #FFFFFF;
+    border: 1px solid #D4CFC3;
+    border-radius: 2px;
+    padding: 1.2rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    margin-bottom: 1.2rem;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.8rem;
+}
+
+/* Заголовки секций */
+.form-section-header {
+    grid-column: 1 / -1;
+    font-size: 13px;
+    font-weight: 700;
+    color: #F57C00;
+    padding: 0.6rem 0.8rem;
+    background: linear-gradient(180deg, #FFF9E6 0%, #FFF3D0 100%);
+    border: 1px solid #FFD54F;
+    border-radius: 2px;
+    margin-top: 0.5rem;
+    margin-bottom: 0.3rem;
+}
+
+/* Строки формы */
+.form-row {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 0.8rem;
+    align-items: start;
+}
+
+.form-row.full-width {
+    grid-column: 1 / -1;
+}
+
+/* Метки полей */
+.form-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #4A4A4A;
+    padding-top: 0.4rem;
+    text-align: right;
+}
+
+/* Поля ввода */
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.form-field input[type="text"],
+.form-field input[type="number"],
+.form-field input[type="date"],
+.form-field input[type="datetime-local"],
+.form-field input[type="file"],
+.form-field select,
+.form-field textarea {
+    width: 100%;
+    padding: 0.4rem 0.6rem;
+    font-size: 11px;
+    font-family: Tahoma, Arial, sans-serif;
+    border: 1px solid #D4CFC3;
+    border-radius: 2px;
+    background: #FFFFFF;
+    transition: all 0.2s ease;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+    outline: none;
+    border-color: #FF9800;
+    box-shadow: 0 0 0 2px rgba(255, 152, 0, 0.15);
+    background: #FFFEF8;
+}
+
+.form-field textarea {
+    resize: vertical;
+    min-height: 60px;
+}
+
+/* Подсветка обязательных полей */
+.form-field input[required],
+.form-field select[required],
+.form-field textarea[required] {
+    border-left: 3px solid #FF9800;
+    background: #FFFEF8;
+}
+
+.form-field input[required]:focus,
+.form-field select[required]:focus,
+.form-field textarea[required]:focus {
+    border-left: 3px solid #F57C00;
+}
+
+/* Легенда обязательных полей */
+.form-required-legend {
+    grid-column: 1 / -1;
+    font-size: 11px;
+    color: #7A7A7A;
+    padding: 0.8rem;
+    background: #FFF9E6;
+    border: 1px dashed #FFD54F;
+    border-radius: 2px;
+    margin-top: 0.5rem;
+}
+
+.required-star {
+    color: #FF9800;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+/* Кнопки действий */
+.form-actions {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 0.8rem;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #E8E8D0;
+}
+
+.form-actions button[type="submit"] {
+    padding: 0.6rem 1.5rem;
+    font-size: 12px;
+    font-weight: 700;
+    color: #4A4A4A;
+    background: linear-gradient(180deg, #FFEB3B 0%, #FFC107 100%);
+    border: 1px solid #D4CFC3;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.form-actions button[type="submit"]:hover {
+    background: linear-gradient(180deg, #FFF176 0%, #FFD54F 100%);
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+    transform: translateY(-1px);
+}
+
+.form-actions button[type="submit"]:active {
+    background: linear-gradient(180deg, #FFC107 0%, #FF9800 100%);
+    transform: translateY(0);
+}
+
+/* Кнопка "Вернуться к списку" */
+.back-link {
+    display: inline-block;
+    padding: 0.6rem 1.5rem;
+    font-size: 12px;
+    font-weight: 700;
+    color: #4A4A4A;
+    background: linear-gradient(180deg, #E0E0E0 0%, #BDBDBD 100%);
+    border: 1px solid #9E9E9E;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    background: linear-gradient(180deg, #EEEEEE 0%, #E0E0E0 100%);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transform: translateY(-1px);
+}
+
+/* Кнопка выбора файлов - стиль как в тендерах */
+.file-upload-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.6rem 1.2rem;
+    font-size: 12px;
+    font-weight: 700;
+    color: #4A4A4A;
+    background: linear-gradient(180deg, #FFEB3B 0%, #FFC107 100%);
+    border: 1px solid #D4CFC3;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.file-upload-button:hover {
+    background: linear-gradient(180deg, #FFF176 0%, #FFD54F 100%);
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+    transform: translateY(-1px);
+}
+
+.file-upload-button:active {
+    background: linear-gradient(180deg, #FFC107 0%, #FF9800 100%);
+    transform: translateY(0);
+}
+
+.file-icon {
+    font-size: 16px;
+}
+
+.file-text {
+    font-size: 12px;
+}
+
+.form-note {
+    font-size: 10px;
+    color: #7A7A7A;
+    margin: 0.3rem 0 0 0;
+    font-style: italic;
+}
+
+/* Список прикрепленных файлов в форме редактирования */
+.attached-files-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.attached-files-list .file-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.8rem;
+    background: #FFFEF8;
+    border: 1px solid #E8E8D0;
+    border-radius: 2px;
+    transition: all 0.2s ease;
+}
+
+.attached-files-list .file-item:hover {
+    background: #FFF9E6;
+    border-color: #FFD54F;
+}
+
+.file-info {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    flex: 1;
+}
+
+.file-type-icon {
+    font-size: 24px;
+    line-height: 1;
+}
+
+.file-details {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.file-name {
+    font-size: 12px;
+    font-weight: 700;
+    color: #4A4A4A;
+}
+
+.file-name-link {
+    color: #1976D2;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.file-name-link:hover {
+    color: #1565C0;
+    text-decoration: underline;
+}
+
+.file-delete-control {
+    display: flex;
+    align-items: center;
+}
+
+/* Кастомный чекбокс */
+.custom-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    user-select: none;
+}
+
+.custom-checkbox input[type="checkbox"] {
+    display: none;
+}
+
+.checkbox-box {
+    width: 18px;
+    height: 18px;
+    border: 2px solid #D4CFC3;
+    border-radius: 2px;
+    background: #FFFFFF;
+    position: relative;
+    transition: all 0.2s ease;
+}
+
+.custom-checkbox input[type="checkbox"]:checked + .checkbox-box {
+    background: #F44336;
+    border-color: #F44336;
+}
+
+.custom-checkbox input[type="checkbox"]:checked + .checkbox-box::after {
+    content: '✓';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.checkbox-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #7A7A7A;
+    transition: color 0.2s ease;
+}
+
+.custom-checkbox input[type="checkbox"]:checked ~ .checkbox-label {
+    color: #F44336;
+}
+
+.custom-checkbox:hover .checkbox-box {
+    border-color: #FF9800;
+}
+
+.custom-checkbox:hover .checkbox-label {
+    color: #4A4A4A;
+}

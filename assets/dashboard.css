@@ -1,0 +1,96 @@
+/* Workday cards share the dashboard's gold/navy palette. */
+.workday-panel,.monitor-notice {
+  --work-accent:#805714; --work-ink:#543a13; --work-muted:#786346;
+  --work-border:#dfcc9b; --work-line:#eee3cb; --work-soft:#f7e8be;
+  --work-surface:#fffdf7; --work-head:#fff7e2; --work-hover:#fff3d3;
+}
+.theme-minimal .workday-panel,.theme-minimal .monitor-notice {
+  --work-accent:#2f435e; --work-ink:#24344a; --work-muted:#5d6d82;
+  --work-border:#c4cfde; --work-line:#e1e7ef; --work-soft:#e4ebf4;
+  --work-surface:#fff; --work-head:#edf2f8; --work-hover:#eaf0f7;
+}
+.workday-panel { margin:0 0 28px; min-width:0; }
+.workday-panel :is(h2,h3) { text-align:left; }
+.workday-panel h2 { margin:0 0 16px; font-size:22px; }
+.workday-panel .dashboard-section-heading { margin-bottom:16px; }
+.workday-panel .dashboard-section-heading h2 { margin-bottom:6px; }
+.workday-panel .dashboard-section-heading .form-note { margin:0; }
+.deadline-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+.deadline-card {
+  display:flex; flex-direction:column; min-width:0; overflow:hidden;
+  border:1px solid var(--work-border); border-radius:12px;
+  background:var(--work-surface); color:var(--work-ink);
+}
+.deadline-card-head { padding:18px 20px 16px; background:linear-gradient(135deg,var(--work-head),var(--work-surface)); border-bottom:1px solid var(--work-line); }
+.deadline-card h3 { display:flex; align-items:center; gap:9px; margin:0 0 14px; color:var(--work-accent); font:650 14px/20px system-ui,sans-serif; }
+.deadline-card h3 .ui-icon { width:19px; height:19px; flex:0 0 19px; }
+.deadline-count { margin:0; }
+body .content .deadline-count a {
+  display:flex; align-items:center; gap:12px; min-height:44px;
+  color:var(--work-ink)!important; text-decoration:none!important;
+}
+.deadline-count strong { font:700 38px/42px system-ui,sans-serif; font-variant-numeric:tabular-nums; letter-spacing:-.03em; }
+.deadline-count .deadline-caption { flex:1; color:var(--work-muted); font:400 13px/19px system-ui,sans-serif; }
+.deadline-arrow { display:inline-flex; align-items:center; justify-content:center; flex:0 0 30px; width:30px; height:30px; border-radius:50%; color:var(--work-accent); background:var(--work-soft); transition:background-color .15s ease,transform .15s ease; }
+.deadline-arrow .ui-icon { width:16px; height:16px; }
+.deadline-count a:hover .deadline-arrow { background:var(--work-border); transform:translateX(2px); }
+.deadline-count a:active .deadline-arrow { transform:translateX(3px); }
+.deadline-body { flex:1; padding:8px 20px; }
+.deadline-items { margin:0; padding:0; list-style:none; }
+.deadline-items li + li { border-top:1px solid var(--work-line); }
+body .content .deadline-item-link {
+  display:grid; grid-template-columns:82px minmax(0,1fr); align-items:center; gap:12px;
+  min-height:48px; padding:9px 0; border-radius:5px;
+  color:var(--work-ink)!important; text-decoration:none!important; font:400 13px/20px system-ui,sans-serif;
+}
+.deadline-item-link time { padding:4px 5px; border-radius:5px; background:var(--work-head); color:var(--work-accent); text-align:center; white-space:nowrap; font:500 11px/18px system-ui,sans-serif; font-variant-numeric:tabular-nums; }
+.deadline-item-link span { min-width:0; overflow-wrap:anywhere; }
+body .content .deadline-item-link:hover { background:var(--work-hover); }
+body .content .deadline-item-link:active { background:var(--work-soft); }
+.deadline-empty { display:flex; align-items:center; justify-content:center; min-height:104px; margin:0; color:var(--work-muted); font:400 13px/21px system-ui,sans-serif; text-align:center; }
+.deadline-card-foot { margin:0 20px; min-height:80px; padding:8px 0 12px; border:0!important; border-top:1px solid var(--work-line)!important; border-radius:0!important; background:none!important; box-shadow:none!important; text-align:left!important; color:inherit!important; }
+body .content .deadline-elapsed {
+  display:flex; align-items:center; justify-content:space-between; gap:8px;
+  min-height:44px; color:var(--work-accent)!important; text-decoration:none!important; font:500 12px/18px system-ui,sans-serif;
+}
+.deadline-elapsed strong { flex:0 0 auto; min-width:28px; padding:3px 8px; border-radius:20px; background:var(--work-soft); text-align:center; font-variant-numeric:tabular-nums; }
+body .content .deadline-elapsed:hover strong { background:var(--work-border); }
+.deadline-note { margin:0 0 4px; color:var(--work-muted); font:400 11px/17px system-ui,sans-serif; }
+.recent-events { margin:0; padding:0 20px; list-style:none; border:1px solid var(--work-border); border-radius:12px; background:var(--work-surface); }
+.recent-events li { display:grid; grid-template-columns:96px minmax(100px,180px) minmax(0,1fr); align-items:center; gap:20px; padding:8px 0; font:400 13px/20px system-ui,sans-serif; }
+.recent-events li + li { border-top:1px solid var(--work-line); }
+.recent-events time { white-space:nowrap; color:var(--work-muted); font-variant-numeric:tabular-nums; }
+.recent-actor { display:flex; align-items:center; gap:8px; min-width:0; color:var(--work-muted); }
+.recent-actor .ui-icon { flex:0 0 16px; width:16px; height:16px; }
+.recent-actor span { min-width:0; overflow-wrap:anywhere; }
+body .content .recent-events a { display:flex; align-items:center; justify-content:space-between; gap:12px; min-width:0; min-height:44px; padding:6px 10px; border-radius:6px; color:var(--work-ink)!important; text-decoration:none!important; }
+.recent-event-copy { display:flex; align-items:baseline; flex-wrap:wrap; gap:4px 12px; min-width:0; overflow-wrap:anywhere; }
+.recent-event-copy strong { font-weight:600; }
+.recent-event-copy small { color:var(--work-muted); font-size:12px; }
+.recent-events a > .ui-icon { width:16px; height:16px; flex:0 0 16px; color:var(--work-accent); }
+body .content .recent-events a:hover { background:var(--work-hover); }
+body .content .recent-events a:active { background:var(--work-soft); }
+.monitor-notice { display:flex; align-items:center; gap:12px; flex-wrap:wrap; padding:12px 16px; margin:0 0 28px; border:1px solid var(--work-border); border-radius:10px; background:var(--work-surface); color:var(--work-ink); font:400 12px/19px system-ui,sans-serif; }
+.monitor-notice > .ui-icon { flex:0 0 20px; width:20px; height:20px; color:var(--work-accent); }
+.monitor-notice strong { display:flex; align-items:center; gap:8px; font-weight:600; }
+.monitor-notice strong::before { content:""; flex:0 0 6px; width:6px; height:6px; border-radius:50%; background:#34704d; }
+.monitor-notice.is-warning { border-color:#c58b32; background:#fff6e7; color:#70501d; }
+.monitor-notice.is-warning strong::before { background:#ae651c; }
+.monitor-note { flex:1; min-width:0; color:var(--work-muted); }
+body .content .monitor-notice a { display:inline-flex; align-items:center; gap:8px; min-height:44px; color:var(--work-accent)!important; text-decoration:none!important; font-weight:600; }
+.monitor-notice a .ui-icon { width:15px; height:15px; }
+body .content .monitor-notice a:hover { text-decoration:underline!important; text-underline-offset:4px; }
+body .content :is(.deadline-card,.recent-events,.monitor-notice) a:focus-visible { outline:3px solid var(--work-accent)!important; outline-offset:3px; }
+.monthly-bars a.monthly-bar { color:inherit; text-decoration:none; }
+.monthly-bars a.monthly-bar:hover .monthly-bar-track { outline:2px solid var(--app-accent); outline-offset:2px; }
+.chart-scale-note { margin:4px 0 18px; color:var(--app-muted); font-size:12px; }
+.read-only-notice { margin:0 0 20px; padding:12px 16px; border:1px solid var(--app-border); background:#edf2f7; border-radius:8px; }
+@media(max-width:1000px) { .deadline-grid { grid-template-columns:minmax(0,1fr); }.deadline-empty { min-height:56px; } }
+@media(max-width:700px) {
+  .deadline-card-head { padding:16px; }.deadline-body { padding:6px 16px; }.deadline-card-foot { margin-inline:16px; }
+  .recent-events { padding:0 12px; }.recent-events li { grid-template-columns:1fr 1fr; gap:0 12px; padding:12px 0 8px; }
+  .recent-actor { justify-self:end; }.recent-events li > a { grid-column:1/-1; margin-top:4px; padding-inline:0; }
+  .recent-event-copy { flex-direction:column; align-items:flex-start; gap:2px; }
+  .monitor-notice { gap:4px 10px; padding:12px 14px; }.monitor-note { flex-basis:100%; margin-top:4px; }.monitor-notice > a { margin-left:0; }
+}
+@media(prefers-reduced-motion:reduce) { .deadline-arrow { transition:none; transform:none!important; } }

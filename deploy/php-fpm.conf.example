@@ -1,0 +1,17 @@
+; Merge these values into the dedicated TenderCRM FPM pool.
+; Keep the storage directory outside the web document root and owned by this pool user.
+; Use a supported PHP release with pdo_mysql, mbstring, fileinfo, json and session.
+php_admin_flag[display_errors] = off
+php_admin_flag[log_errors] = on
+php_admin_flag[expose_php] = off
+php_admin_flag[session.use_strict_mode] = on
+php_admin_flag[session.use_only_cookies] = on
+php_admin_flag[session.cookie_httponly] = on
+php_admin_value[session.cookie_samesite] = Lax
+php_admin_value[upload_max_filesize] = 20M
+php_admin_value[post_max_size] = 25M
+; Higher engine cap lets the application reject >20 files rather than silently truncating.
+php_admin_value[max_file_uploads] = 100
+php_admin_value[max_input_vars] = 10000
+php_admin_value[max_execution_time] = 120
+php_admin_value[memory_limit] = 256M

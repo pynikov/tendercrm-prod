@@ -1,0 +1,76 @@
+/* Стили для графиков - Minimal Style (черная тема) */
+
+.charts-section {
+    margin-top: 3rem;
+}
+
+.charts-section h2 {
+    text-align: center;
+}
+
+.charts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.chart-container {
+    background: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.chart-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #000000, #4a4a4a);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.chart-container:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    border-color: #000000;
+}
+
+.chart-container:hover::before {
+    transform: scaleX(1);
+}
+
+.section-intro {
+    background: #ffffff;
+    border-left: 4px solid #000000;
+    padding: 1.5rem;
+    margin: 2rem 0;
+    border-radius: 0.375rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.section-intro p {
+    margin: 0;
+    color: #4a4a4a;
+    line-height: 1.7;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #e5e5e5;
+    margin: 3rem 0;
+}
+
+/* Адаптивность графиков */
+@media (max-width: 1024px) {
+    .charts-grid {
+        grid-template-columns: 1fr;
+    }
+}
