@@ -1,0 +1,37 @@
+Options -Indexes
+DirectoryIndex index.php
+<IfModule !mod_rewrite.c>
+    # Security routing must fail closed if the required Apache module is absent.
+    Require all denied
+</IfModule>
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Internal source, configuration, runtime files and legacy public uploads are never served.
+    RewriteRule (^|/)\. - [F,L]
+    RewriteRule ^(?:app|resources|database|tests|deploy|bin|node_modules|backups|security|var|work|test-results|playwright-report)/ - [F,L,NC]
+    RewriteRule ^(?:tenders/uploads|contracts/dogovora|bank_guarantees/guarantees|commercial_offers/docs)/ - [F,L,NC]
+    RewriteRule ^(?:setup|fix-permissions)\.php$ - [F,L,NC]
+    RewriteRule ^(?:.*/)?config\.php$ - [F,L,NC]
+    RewriteRule ^settings/(?:tab_[^/]+|data_loader|handlers)\.php$ - [F,L,NC]
+    RewriteRule \.(?:sql|dump|bak|backup|old|orig|save|log|json|md|ini|toml|ya?ml)$ - [F,L,NC]
+</IfModule>
+<FilesMatch "^(?:\.env.*|\.git.*|config\.php)$">
+    Require all denied
+</FilesMatch>
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+    Header always unset X-Powered-By
+</IfModule>
+<IfModule mod_php.c>
+    php_flag display_errors Off
+    php_flag log_errors On
+    php_flag session.cookie_httponly On
+    php_flag session.use_strict_mode On
+    php_value upload_max_filesize 20M
+    php_value post_max_size 25M
+    php_value max_file_uploads 100
+    php_value max_input_vars 10000
+</IfModule>

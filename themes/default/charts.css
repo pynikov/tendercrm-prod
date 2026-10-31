@@ -1,0 +1,134 @@
+/* ========================================
+   1C STYLE THEME - charts.css
+   Стили для графиков в желтой палитре 1С
+   ======================================== */
+
+/* Секция графиков */
+.charts-section {
+    margin-top: 2rem;
+}
+
+.charts-section h2 {
+    text-align: center;
+    color: #6D5A3F;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    padding: 0.8rem;
+    background: linear-gradient(90deg, #FFF9E6 0%, #FFE082 50%, #FFF9E6 100%);
+    border-radius: 3px;
+    border: 1px solid #D4CFC3;
+}
+
+.charts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.chart-container {
+    background: #FFFEF8;
+    border: 1px solid #D4CFC3;
+    border-radius: 3px;
+    padding: 1.2rem;
+    transition: all 0.2s ease;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+.chart-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #FFD54F, #FFB300, #FF8F00);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.chart-container:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 152, 0, 0.2);
+    border-color: #FF9800;
+}
+
+.chart-container:hover::before {
+    transform: scaleX(1);
+}
+
+.chart-container h3 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #6D5A3F;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #FFF9E6;
+}
+
+/* Стилизация самих графиков (canvas) */
+.chart-container canvas {
+    background: #FFFEF8 !important;
+}
+
+/* Переопределение цветов графиков через CSS переменные */
+:root {
+    --chart-color-1: #FFB300;
+    --chart-color-2: #FF9800;
+    --chart-color-3: #FF8F00;
+    --chart-color-4: #F57C00;
+    --chart-color-5: #E65100;
+    --chart-color-6: #FFC107;
+    --chart-grid-color: #E8E8D0;
+    --chart-text-color: #6D5A3F;
+}
+
+/* Секция введения */
+.section-intro {
+    background: linear-gradient(180deg, #FFFFFF 0%, #FFF9E6 100%);
+    border: 1px solid #D4CFC3;
+    border-left: 4px solid #FF9800;
+    padding: 1.2rem;
+    margin: 2rem 0;
+    border-radius: 3px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+.section-intro p {
+    margin: 0;
+    color: #4A4A4A;
+    line-height: 1.6;
+    font-size: 12px;
+}
+
+/* Разделитель */
+hr {
+    border: none;
+    border-top: 2px solid #FFD54F;
+    margin: 2.5rem 0;
+}
+
+/* Адаптивность графиков */
+@media (max-width: 1024px) {
+    .charts-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .charts-section h2 {
+        font-size: 15px;
+        padding: 0.6rem;
+    }
+    
+    .chart-container {
+        padding: 1rem;
+    }
+    
+    .chart-container h3 {
+        font-size: 13px;
+    }
+}

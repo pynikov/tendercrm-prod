@@ -1,0 +1,15 @@
+[Unit]
+Description=TenderCRM local health and backup verification
+After=network.target nginx.service php8.3-fpm.service
+
+[Service]
+Type=oneshot
+User=root
+Group=tendercrm_usr
+WorkingDirectory=/
+UMask=0027
+ExecStart=/usr/bin/python3 /usr/local/sbin/tendercrm-monitor --config /etc/tendercrm-monitor/config.json
+NoNewPrivileges=true
+ProtectHome=true
+PrivateTmp=true
+TimeoutStartSec=60

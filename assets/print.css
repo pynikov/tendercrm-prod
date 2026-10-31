@@ -1,0 +1,53 @@
+/* Screen preview and print accessibility; document layout remains A4 landscape. */
+html { color-scheme:light; }
+body { overflow-wrap:break-word; color:#17202c; }
+:focus-visible { outline:3px solid #1264ce; outline-offset:3px; }
+.print-table-scroll { max-width:100%; }
+.print-table-scroll th { border:1px solid #000; padding:3px 5px; text-align:left; vertical-align:top; }
+.print-hint { display:none; }
+@media screen {
+  html { background:#edf1f6; }
+  body { width:calc(100% - 32px); max-width:1050px; margin:24px auto; padding:28px; font:14px/1.5 system-ui,-apple-system,"Segoe UI",Arial,sans-serif; box-shadow:0 6px 30px #25354d17; border-radius:10px; }
+  .no-print { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:24px; }
+  .no-print .btn { margin:0; min-height:44px; display:inline-flex; align-items:center; justify-content:center; padding:10px 15px; border:1px solid #a9b7c8; border-radius:7px; font:600 14px/1.4 system-ui,sans-serif; color:#243247; background:#f5f7fa; }
+  .page-title { font-size:24px; line-height:1.3; text-transform:none; padding:16px; border-radius:7px; margin-bottom:14px; }
+  .print-title { font-size:16px; padding:10px; margin-bottom:20px; }
+  .print-table-scroll { overflow:visible; margin-bottom:16px; min-width:0; }
+  .print-table-scroll table { width:100%; min-width:0; max-width:100%; margin:0; table-layout:fixed; }
+  .print-table-scroll td,.print-table-scroll th { font-size:14px; line-height:1.5; padding:10px 12px; word-break:normal; overflow-wrap:break-word; hyphens:auto; }
+  .print-table-scroll a { overflow-wrap:anywhere; }
+  .print-footer,.footer { font-size:12px; gap:12px; flex-wrap:wrap; margin-top:20px; }
+  .print-hint { display:block; font-size:13px; color:#526278; margin:0 0 16px; }
+}
+@media screen and (max-width:800px) {
+  .print-table-scroll table,.print-table-scroll tbody,.print-table-scroll tr,
+  .print-table-scroll th,.print-table-scroll td { display:block; width:100%!important; min-width:0!important; max-width:100%!important; }
+  .print-table-scroll table { border:1px solid #cbd5e1; border-radius:8px; overflow:visible; }
+  .print-table-scroll tr { border-bottom:1px solid #dbe3ed; padding:8px 12px; }
+  .print-table-scroll tr:last-child { border-bottom:0; }
+  .print-table-scroll th,.print-table-scroll td { border:0; padding:5px 0; text-align:left; }
+  .print-table-scroll th { color:#526278; background:transparent; font-weight:600; font-size:13px; }
+  .print-table-scroll td { font-size:15px; }
+  .print-table-scroll .section-header { margin:0; padding:8px 0; background:transparent; font-weight:700; }
+}
+@media screen and (max-width:600px) {
+  body { width:calc(100% - 20px); margin:10px auto; padding:16px 12px; }
+  .page-title { font-size:21px; }
+  .no-print .btn { flex:1 1 140px; }
+}
+@media print {
+  body { margin:0; box-shadow:none; }
+  .no-print,.print-hint { display:none!important; }
+  .print-table-scroll { overflow:visible!important; border:0!important; margin:0; }
+  .print-table-scroll table { min-width:0; }
+  .print-table-scroll tr { break-inside:avoid; }
+}
+
+/* Centre short key/value rows in both the print preview and the document. */
+.print-table-scroll tr.align-center > :is(th,td) { text-align:center!important; vertical-align:middle!important; }
+.print-table-scroll .main-table:not(:has(.label-cell)) tr:not(:has(.section-header)) > :nth-child(3) { text-align:center!important; vertical-align:middle!important; }
+
+.print-table-scroll :is(th,td).align-center { text-align:center!important; vertical-align:middle!important; }
+
+/* The same centred alignment applies to all printable cells. */
+.print-table-scroll table :is(th,td) { text-align:center!important; vertical-align:middle!important; }

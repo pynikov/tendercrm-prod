@@ -1,0 +1,44 @@
+# Include inside an HTTPS server block. Configure TLS and an HTTP -> HTTPS redirect separately.
+# Replace root and fastcgi_pass with deployment-specific values. No PATH_INFO is supported.
+root /srv/tendercrm;
+index index.php;
+client_max_body_size 25m;
+add_header X-Content-Type-Options nosniff always;
+add_header X-Frame-Options SAMEORIGIN always;
+add_header Referrer-Policy strict-origin-when-cross-origin always;
+
+# Regex locations are evaluated in order: deny private paths before public route rules.
+location ~ (^|/)\. { return 404; }
+location ~* ^/(app|resources|database|tests|deploy|bin|node_modules|backups|security|var|work|test-results|playwright-report)(/|$) { return 404; }
+location ~* ^/(tenders/uploads|contracts/dogovora|bank_guarantees/guarantees|commercial_offers/docs)(/|$) { return 404; }
+location ~* ^/(setup|fix-permissions)\.php$ { return 404; }
+location ~* /config\.php$ { return 404; }
+location ~* ^/settings/(tab_[^/]+|data_loader|handlers)\.php$ { return 404; }
+location ~* \.(sql|dump|bak|backup|old|orig|save|log|json|md|ini|toml|yaml|yml)$ { return 404; }
+
+location = / { rewrite ^ /index.php last; }
+location = /login.php {
+    if ($request_method = POST) { return 307 /; }
+    return 301 /;
+}
+location = /robots.txt { try_files $uri =404; }
+location = /sitemap.xml { try_files $uri =404; }
+location = /INSTALL.html { try_files $uri =404; }
+location = /favicon.png { try_files $uri =404; }
+# Non-secret, short-lived control file used by the installer's storage protection check.
+location ~ "^/storage-check-[a-f0-9]{24}\.txt$" { try_files $uri =404; }
+location ~ ^/(tenders|customers|executors|contracts|bank_guarantees|commercial_offers|responsible_persons)/$ {
+    rewrite ^/(.*)/$ /$1/index.php last;
+}
+
+# Only these PHP entrypoints reach FPM; the application's guard enforces auth/role/CSRF.
+location ~ ^/(?:(?:index|install|login|logout|instruction|settings|download|download_backup|sync_executors|favicon|health|profile|history|archive)\.php|(?:tenders|customers|executors|contracts|bank_guarantees|commercial_offers|responsible_persons)/(?:index|create|edit|delete|card|card_print|search_customers|search_platforms|customer_search)\.php|users/(?:add|edit|delete|toggle)\.php|settings/(?:dict_handler|check_orphaned_files|clean_orphaned_files)\.php)$ {
+    try_files $uri =404;
+    include fastcgi_params;
+    fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+    fastcgi_param HTTPS on;
+    fastcgi_pass unix:/run/php/php8.3-fpm.sock;
+}
+location ~* ^/(assets|themes)/.+\.(css|js|png|jpe?g|gif|ico|webp|woff2?|ttf|svg)$ { try_files $uri =404; }
+# This default also blocks source/config files without a recognized extension.
+location / { return 404; }

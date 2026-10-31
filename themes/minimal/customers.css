@@ -1,0 +1,1798 @@
+/***********************************************
+ * СТИЛИ СТРАНИЦ КОМПАНИЙ
+ * Базовые стили (body, a, header) берутся из main.css
+ ***********************************************/
+
+/***********************************************
+ * ОБЁРТКА (customers-page, tenders-page)
+ ***********************************************/
+.customers-page,
+.tenders-page {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.customers-page h1,
+.tenders-page h1 {
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    letter-spacing: -0.02em;
+}
+
+/***********************************************
+ * 3) БЛОК ФИЛЬТРОВ + КНОПКА "Добавить компанию"
+ ***********************************************/
+/* КОМПАКТНЫЕ СТИЛИ как в tenders/index.php */
+.filters-form {
+    width: 100%;
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    border: 2px solid #dee2e6;
+    border-radius: 12px;
+    padding: 1.2rem;
+    margin-bottom: 1rem;
+    box-sizing: border-box;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Форма фильтров в Grid - 5 колонок */
+.filters-form-inner {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Кнопка "Добавить компанию" */
+.customers-btn {
+    display: inline-block;
+    padding: 0.5rem 1.2rem;
+    background: #1a1a1a;
+    color: #ffffff !important;
+    border: 2px solid #1a1a1a;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.85rem;
+    transition: all 0.2s ease;
+    margin-bottom: 1rem;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.customers-btn:hover {
+    background: #000000;
+    border-color: #000000;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/***********************************************
+ * 4) ФИЛЬТРЫ (label + input/select)
+ ***********************************************/
+.filter-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.filter-label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #212529;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+/* Стили для input и select */
+.filter-input,
+.filter-select {
+    width: 100%;
+    padding: 0.5rem 0.8rem;
+    font-size: 0.8rem;
+    border: 2px solid #ced4da;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #212529;
+    transition: all 0.3s ease;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.filter-input:focus,
+.filter-select:focus {
+    outline: none;
+    border-color: #0d6efd;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(13, 110, 253, 0.15);
+    transform: translateY(-1px);
+}
+
+.filter-input:hover,
+.filter-select:hover {
+    border-color: #6c757d;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/***********************************************
+ * БЛОК С КНОПКАМИ "ПРИМЕНИТЬ" И "СБРОСИТЬ"
+ ***********************************************/
+.filter-actions {
+    grid-column: span 1;
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+    align-items: flex-end;
+}
+
+/* Кнопка "Применить" */
+.filter-button {
+    padding: 0.5rem 1.2rem !important;
+    border: 2px solid #0d6efd !important;
+    border-radius: 8px !important;
+    background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.8rem !important;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    white-space: nowrap;
+    width: auto;
+    display: inline-block;
+    line-height: 1.4 !important;
+    min-height: auto;
+    box-shadow: 0 2px 6px rgba(13, 110, 253, 0.3);
+}
+
+.filter-button:hover {
+    background: linear-gradient(135deg, #0a58ca 0%, #084298 100%);
+    border-color: #084298 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(13, 110, 253, 0.5);
+}
+
+/* Кнопка "Сбросить" */
+.filter-button.reset {
+    background: #ffffff;
+    color: #6c757d;
+    border: 2px solid #dee2e6 !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.filter-button.reset:hover {
+    background: #f8f9fa;
+    color: #212529;
+    border-color: #adb5bd !important;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/***********************************************
+ * 5) ТАБЛИЦА КОМПАНИЙ - ПРЕМИУМ СТИЛИ
+ ***********************************************/
+.customers-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    box-sizing: border-box;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    border: 1px solid #000000;
+}
+
+.customers-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    font-size: 0.6rem;
+}
+
+.customers-table th {
+    background: #1a1a1a;
+    color: #ffffff;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.6rem;
+    letter-spacing: 0.5px;
+    padding: 1rem 0.8rem;
+    text-align: center;
+    border: 1px solid #ffffff;
+    white-space: normal;
+    word-wrap: break-word;
+    max-width: 150px;
+}
+
+.customers-table th:first-child {
+    border-left: 1px solid #ffffff;
+}
+
+.customers-table th:last-child {
+    border-right: 1px solid #ffffff;
+}
+
+.customers-table td {
+    padding: 0.8rem;
+    text-align: center;
+    vertical-align: middle;
+    border: 1px solid #000000;
+    color: #333;
+    font-size: 0.6rem;
+}
+
+.customers-table td:first-child {
+    border-left: 1px solid #000000;
+}
+
+.customers-table td:last-child {
+    border-right: 1px solid #000000;
+}
+
+.customers-table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.customers-table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.customers-table tbody tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+.customers-table tbody tr:nth-child(even):hover {
+    background-color: #f0f0f0;
+}
+
+/* Ширина колонок для заказчиков */
+.customers-table th:nth-child(8), 
+.customers-table td:nth-child(8) { 
+    width: 12%; 
+    min-width: 140px;
+} /* Телефон - расширить с минимальной шириной */
+
+.customers-table th:nth-child(9), 
+.customers-table td:nth-child(9) { 
+    width: 10%; 
+} /* Email */
+
+/* Стили для телефонов и email в таблице заказчиков */
+.phone-line {
+    white-space: nowrap;
+}
+
+.phone-badge {
+    display: inline-block;
+    color: #0d6efd;
+    text-decoration: none;
+    font-size: 0.75rem;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+.phone-badge:hover {
+    color: #0a58ca;
+    text-decoration: underline;
+}
+
+.email-line {
+    white-space: nowrap;
+}
+
+.email-link {
+    display: inline-block;
+    color: #0d6efd;
+    text-decoration: none;
+    font-size: 0.75rem;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+.email-link:hover {
+    color: #0a58ca;
+    text-decoration: underline;
+}
+
+/* Переносы текста во всех столбцах + ограничение ширины */
+.customers-table td {
+    white-space: normal;
+    word-wrap: break-word;
+    word-break: break-word;
+    max-width: 150px;
+}
+
+/* Узкие столбцы */
+.customers-table td:nth-child(1), /* № п/п */
+.customers-table th:nth-child(1) {
+    width: 50px;
+    max-width: 50px;
+}
+
+.customers-table td:nth-child(3) { /* ИНН */
+    max-width: 120px;
+}
+
+.customers-table td:nth-child(4) { /* ОГРН - расширен */
+    max-width: 150px;
+}
+
+.customers-table td:nth-child(7), /* Должность */
+.customers-table td:nth-child(9) { /* Email */
+    max-width: 130px;
+}
+
+.customers-table td:nth-child(8) { /* Телефон - расширен */
+    max-width: 160px;
+}
+
+/* Средние столбцы */
+.customers-table td:nth-child(2), /* Наименование */
+.customers-table td:nth-child(5), /* Адрес */
+.customers-table td:nth-child(10) { /* Примечание */
+    max-width: 180px;
+}
+
+.customers-table td:nth-child(6), /* ФИО - сужен */
+.customers-table td:nth-child(11) { /* Ответственные - сужен */
+    max-width: 150px;
+}
+
+/* Столбец действий */
+.customers-table td:nth-child(12) { /* Действия */
+    max-width: 160px;
+}
+
+/***********************************************
+ * 6) BADGE СТИЛИ ДЛЯ ТЕКСТОВЫХ ПОЛЕЙ
+ ***********************************************/
+/* Общий badge для текста */
+.customers-text-badge {
+    display: inline-block;
+    padding: 0.4rem 0.8rem;
+    background: #e9ecef;
+    border-radius: 6px;
+    font-size: 0.6rem;
+    font-weight: 600;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    color: #495057;
+    white-space: normal;
+    word-wrap: break-word;
+    max-width: 100%;
+}
+
+/* Badge для ИНН */
+.customers-inn-badge {
+    display: inline-block;
+    padding: 0.4rem 0.8rem;
+    background: #d1ecf1;
+    border-radius: 6px;
+    font-size: 0.6rem;
+    font-weight: 600;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    color: #0c5460;
+}
+
+/* Badge для ОГРН */
+.customers-ogrn-badge {
+    display: inline-block;
+    padding: 0.4rem 0.8rem;
+    background: #d1ecf1;
+    border-radius: 6px;
+    font-size: 0.6rem;
+    font-weight: 600;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    color: #0c5460;
+}
+
+/* Badge для должности */
+.customers-position-badge {
+    display: inline-block;
+    padding: 0.4rem 0.8rem;
+    background: #fff3cd;
+    border-radius: 6px;
+    font-size: 0.6rem;
+    font-weight: 600;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    color: #856404;
+}
+
+/* Badge для примечания */
+.customers-note-badge {
+    display: inline-block;
+    padding: 0.4rem 0.8rem;
+    background: #f8d7da;
+    border-radius: 6px;
+    font-size: 0.6rem;
+    font-weight: 600;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    color: #721c24;
+    white-space: normal;
+    word-wrap: break-word;
+    max-width: 100%;
+}
+
+/* Badge для телефона */
+.phone-badge {
+    display: inline-block;
+    padding: 0.4rem 0.8rem;
+    background: #d4edda;
+    border-radius: 6px;
+    font-size: 0.6rem;
+    font-weight: 600;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    color: #155724;
+    text-decoration: none;
+}
+
+.phone-badge:hover {
+    background: #c3e6cb;
+}
+
+/* Ссылки на ответственных лиц */
+.customers-view {
+    display: inline-block;
+    padding: 0.3rem 0.6rem;
+    background: #cfe2ff;
+    border-radius: 6px;
+    font-size: 0.6rem;
+    font-weight: 600;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    color: #084298;
+    text-decoration: none;
+    margin-bottom: 0.2rem;
+}
+
+.customers-view:hover {
+    background: #9ec5fe;
+    color: #052c65;
+}
+
+/***********************************************
+ * 7) КОМПАКТНЫЕ КНОПКИ ДЕЙСТВИЙ С ИКОНКАМИ
+ ***********************************************/
+.actions-cell {
+    padding: 0.5rem !important;
+    white-space: nowrap;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 0.4rem;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.action-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: all 0.2s ease;
+    background: #f5f5f5;
+    border: 1px solid #e0e0e0;
+}
+
+.action-btn:hover {
+    transform: translateY(-2px) scale(1.1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Карточка - синий */
+.action-view {
+    background: #e3f2fd;
+    border-color: #90caf9;
+}
+
+.action-view:hover {
+    background: #2196f3;
+    border-color: #2196f3;
+    box-shadow: 0 4px 12px rgba(33, 150, 243, 0.3);
+}
+
+/* Ответственные лица - зеленый */
+.action-people {
+    background: #e8f5e9;
+    border-color: #a5d6a7;
+}
+
+.action-people:hover {
+    background: #4caf50;
+    border-color: #4caf50;
+    box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+}
+
+/* Редактировать - оранжевый */
+.action-edit {
+    background: #fff3e0;
+    border-color: #ffcc80;
+}
+
+.action-edit:hover {
+    background: #ff9800;
+    border-color: #ff9800;
+    box-shadow: 0 4px 12px rgba(255, 152, 0, 0.3);
+}
+
+/* Удалить - красный */
+.action-delete {
+    background: #ffebee;
+    border-color: #ef9a9a;
+}
+
+.action-delete:hover {
+    background: #f44336;
+    border-color: #f44336;
+    box-shadow: 0 4px 12px rgba(244, 67, 54, 0.3);
+}
+
+/***********************************************
+ * СТАРЫЕ ССЫЛКИ (для совместимости)
+ ***********************************************/
+.customers-edit {
+    color: #ff9800;
+    font-weight: 600;
+}
+
+.customers-delete {
+    color: #f44336;
+    font-weight: 600;
+}
+
+.customers-view {
+    color: #2196f3;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.customers-view:hover {
+    text-decoration: underline;
+}
+
+/***********************************************
+ * СТИЛИ ДЛЯ ТЕЛЕФОНОВ, EMAIL, ОТВЕТСТВЕННЫХ ЛИЦ
+ ***********************************************/
+.phone-line,
+.email-line {
+    padding: 0.2rem 0;
+    font-size: 0.6rem;
+}
+
+/* Телефон badge - легкий стиль как у ФИО */
+.phone-badge {
+    display: inline-block;
+    padding: 0.2rem 0.4rem;
+    background: #f0fdf4;
+    color: #15803d;
+    font-weight: 500;
+    font-size: 0.6rem;
+    border-radius: 4px;
+    border: 1px solid #86efac;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.phone-badge:hover {
+    background: #dcfce7;
+    border-color: #4ade80;
+    color: #15803d;
+    text-decoration: none;
+}
+
+/* Email badge - легкий стиль как у ФИО */
+.email-link {
+    display: inline-block;
+    padding: 0.2rem 0.4rem;
+    background: #eff6ff;
+    color: #1e40af;
+    font-weight: 500;
+    font-size: 0.6rem;
+    border-radius: 4px;
+    border: 1px solid #93c5fd;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.email-link:hover {
+    background: #dbeafe;
+    border-color: #60a5fa;
+    color: #1e40af;
+    text-decoration: none;
+}
+
+/* Ссылки на ответственных лиц */
+.customers-table td a.customers-view {
+    display: inline-block;
+    padding: 0.2rem 0.4rem;
+    margin: 0.1rem 0;
+    background: #e3f2fd;
+    border-radius: 4px;
+    color: #2196f3;
+    text-decoration: none;
+    font-size: 0.6rem;
+    transition: all 0.2s ease;
+}
+
+.customers-table td a.customers-view:hover {
+    background: #2196f3;
+    color: #ffffff;
+    text-decoration: none;
+    transform: translateX(2px);
+}
+
+/***********************************************
+ * 7) ФОРМЫ CREATE/EDIT - ПРЕМИУМ СТИЛИ
+ ***********************************************/
+.form-container {
+    background: #ffffff;
+    padding: 2.5rem;
+    border: 1px solid #e5e5e5;
+    max-width: 1000px;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* Grid для формы - все на всю ширину */
+.form-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+/* Заголовок секции формы - С ЭФФЕКТАМИ */
+.form-section-header {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    padding: 1.2rem 1.5rem;
+    margin-top: 2rem;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 50%, #1a1a1a 100%);
+    box-shadow: 
+        0 4px 15px rgba(0, 0, 0, 0.2),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.form-section-header:first-child {
+    margin-top: 0;
+}
+
+/* Анимированная подсветка при hover */
+.form-section-header:hover {
+    transform: translateX(5px);
+    box-shadow: 
+        0 6px 20px rgba(0, 0, 0, 0.3),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+/* Декоративная линия слева */
+.form-section-header::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: linear-gradient(180deg, #ffffff 0%, #888888 100%);
+}
+
+/* Элемент формы */
+.form-row {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+/* Полная ширина для некоторых полей */
+.form-row.full-width {
+    width: 100%;
+}
+
+.form-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #1a1a1a;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    position: relative;
+    display: inline-block;
+}
+
+/* Красная звездочка для обязательных полей */
+.form-row:has(input[required]) .form-label::after,
+.form-row:has(textarea[required]) .form-label::after,
+.form-row:has(select[required]) .form-label::after {
+    content: ' *';
+    color: #dc3545;
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-left: 3px;
+    animation: pulse-required 2s ease-in-out infinite;
+}
+
+@keyframes pulse-required {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.6;
+        transform: scale(1.1);
+    }
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-field input[type="text"],
+.form-field input[type="number"],
+.form-field input[type="date"],
+.form-field input[type="email"],
+.form-field input[type="datetime-local"],
+.form-field textarea,
+.form-field select {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    font-size: 0.95rem;
+    border: 2px solid #e5e5e5;
+    border-radius: 8px;
+    background: #fafafa;
+    color: #1a1a1a;
+    box-sizing: border-box;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    transition: all 0.2s ease;
+}
+
+/* ПОДСВЕТКА ОБЯЗАТЕЛЬНЫХ ПОЛЕЙ */
+.form-field input[required],
+.form-field textarea[required],
+.form-field select[required] {
+    border-left: 5px solid #dc3545;
+    background: linear-gradient(90deg, rgba(220, 53, 69, 0.05) 0%, #fafafa 30px);
+    position: relative;
+}
+
+.form-field input:focus,
+.form-field textarea:focus,
+.form-field select:focus {
+    outline: none;
+    border-color: #1a1a1a;
+    background: #ffffff;
+    box-shadow: 
+        0 0 0 3px rgba(26, 26, 26, 0.1),
+        0 4px 12px rgba(0, 0, 0, 0.15);
+    transform: translateY(-1px);
+}
+
+/* Эффект для обязательных полей при фокусе */
+.form-field input[required]:focus,
+.form-field textarea[required]:focus,
+.form-field select[required]:focus {
+    border-color: #dc3545;
+    box-shadow: 
+        0 0 0 3px rgba(220, 53, 69, 0.15),
+        0 4px 12px rgba(220, 53, 69, 0.2);
+}
+
+.form-field textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/***********************************************
+ * ЛЕГЕНДА ОБЯЗАТЕЛЬНЫХ ПОЛЕЙ
+ ***********************************************/
+.form-required-legend {
+    text-align: center;
+    padding: 1rem;
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: #666;
+    font-style: italic;
+    background: #f8f9fa;
+    border-radius: 6px;
+    border: 1px dashed #dee2e6;
+}
+
+.required-star {
+    color: #dc3545;
+    font-size: 1.2rem;
+    font-weight: bold;
+    font-style: normal;
+}
+
+/***********************************************
+ * 8) КНОПКИ "Сохранить"/"Назад" - ПРЕМИУМ СТИЛИ
+ ***********************************************/
+.form-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    padding-top: 1.5rem;
+    margin-top: 1rem;
+    border-top: 2px solid #e5e5e5;
+}
+
+.customers-page button[type="submit"],
+.tenders-page button[type="submit"],
+.submit-button {
+    padding: 0.8rem 2.5rem;
+    background: #1a1a1a;
+    color: #ffffff;
+    border: 2px solid #1a1a1a;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.customers-page button[type="submit"]:hover,
+.tenders-page button[type="submit"]:hover,
+.submit-button:hover {
+    background: #000000;
+    border-color: #000000;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.back-link {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    background: #ffffff;
+    color: #1a1a1a !important;
+    text-decoration: none !important;
+    border: 2px solid #e5e5e5;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.back-link:hover {
+    background: #f8f9fa;
+    border-color: #1a1a1a;
+    transform: translateY(-2px);
+    text-decoration: none !important;
+}
+
+
+/***********************************************
+ * КАРТОЧКА КОМПАНИИ (card.php)
+ ***********************************************/
+
+/* 1) Общая обёртка страницы */
+/***********************************************
+ * КАРТОЧКА КОМПАНИИ - ПРЕМИУМ ДИЗАЙН
+ ***********************************************/
+.company-card-page {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+/***********************************************
+ * СТИЛИ КАРТОЧКИ ЗАКАЗЧИКА - ПРЕМИУМ
+ * Перенесено из executors/style.css
+ ***********************************************/
+
+/* Верхняя панель с кнопками */
+.card-header-actions {
+    max-width: 1280px;
+    margin: 0 auto 2rem auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+}
+
+.card-page-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0;
+    text-align: center;
+    flex: 1;
+}
+
+.card-action-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.9rem 2rem;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 2px solid;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    letter-spacing: 0.3px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.back-btn {
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    color: #1a1a1a;
+    border-color: rgba(0, 0, 0, 0.12);
+}
+
+.back-btn:hover {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-color: #1a1a1a;
+    transform: translateX(-5px);
+    box-shadow: 
+        0 6px 20px rgba(0, 0, 0, 0.15),
+        inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.print-btn {
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #2a2a2a 100%);
+    color: #ffffff;
+    border-color: #1a1a1a;
+    cursor: pointer;
+    box-shadow: 
+        0 4px 15px rgba(0, 0, 0, 0.25),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.print-btn:hover {
+    background: linear-gradient(135deg, #000000 0%, #0a0a0a 50%, #1a1a1a 100%);
+    color: #ffffff;
+    border-color: #000000;
+    transform: translateX(5px);
+    box-shadow: 
+        0 6px 25px rgba(0, 0, 0, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}
+
+/* Обертка карточки */
+.premium-card-wrapper {
+    max-width: 1280px;
+    margin: 2rem auto;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 
+        0 20px 60px rgba(0, 0, 0, 0.15),
+        0 5px 15px rgba(0, 0, 0, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    overflow: hidden;
+    animation: slideInUp 0.5s ease-out;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    position: relative;
+}
+
+/* Декоративные углы */
+.premium-card-wrapper::before,
+.premium-card-wrapper::after {
+    content: '';
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(135deg, rgba(26, 26, 26, 0.05) 0%, transparent 100%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.premium-card-wrapper::before {
+    top: 0;
+    left: 0;
+    border-radius: 20px 0 0 0;
+}
+
+.premium-card-wrapper::after {
+    bottom: 0;
+    right: 0;
+    border-radius: 0 0 20px 0;
+    transform: rotate(180deg);
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Заголовок карточки */
+.premium-card-header {
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 25%, #2a2a2a 50%, #1a1a1a 75%, #0a0a0a 100%);
+    padding: 3.5rem 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 
+        0 4px 20px rgba(0, 0, 0, 0.3),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+/* Анимированная подсветка сверху */
+.premium-card-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, 
+        transparent 0%, 
+        rgba(255, 255, 255, 0.3) 20%,
+        rgba(255, 255, 255, 0.8) 50%,
+        rgba(255, 255, 255, 0.3) 80%,
+        transparent 100%);
+    animation: shimmerMove 4s ease-in-out infinite;
+}
+
+@keyframes shimmerMove {
+    0%, 100% {
+        left: -100%;
+    }
+    50% {
+        left: 100%;
+    }
+}
+
+/* Декоративный фоновый паттерн */
+.premium-card-header::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(255,255,255,0.02) 10px, rgba(255,255,255,0.02) 20px);
+    pointer-events: none;
+}
+
+.card-header-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 2.5rem;
+    max-width: 100%;
+    position: relative;
+    z-index: 2;
+    padding: 0 2rem;
+}
+
+.card-icon-wrapper {
+    flex-shrink: 0;
+    position: relative;
+}
+
+/* Декоративное кольцо вокруг иконки */
+.card-icon-wrapper::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    animation: rotate360 20s linear infinite;
+}
+
+.card-icon-wrapper::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 1px dashed rgba(255, 255, 255, 0.15);
+    animation: rotate360reverse 30s linear infinite;
+}
+
+@keyframes rotate360 {
+    from { transform: translate(-50%, -50%) rotate(0deg); }
+    to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+@keyframes rotate360reverse {
+    from { transform: translate(-50%, -50%) rotate(360deg); }
+    to { transform: translate(-50%, -50%) rotate(0deg); }
+}
+
+.card-icon {
+    font-size: 4.5rem;
+    width: 120px;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0.05) 100%);
+    border-radius: 50%;
+    border: 5px solid rgba(255, 255, 255, 0.25);
+    color: #ffffff;
+    font-weight: 700;
+    animation: pulseStrong 3s ease-in-out infinite;
+    box-shadow: 
+        0 0 40px rgba(255, 255, 255, 0.3),
+        0 0 80px rgba(255, 255, 255, 0.15),
+        inset 0 2px 10px rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    position: relative;
+    z-index: 2;
+}
+
+@keyframes pulseStrong {
+    0%, 100% {
+        transform: scale(1) rotate(0deg);
+        box-shadow: 
+            0 0 40px rgba(255, 255, 255, 0.3),
+            0 0 80px rgba(255, 255, 255, 0.15),
+            0 0 0 0 rgba(255, 255, 255, 0.6);
+    }
+    50% {
+        transform: scale(1.08) rotate(3deg);
+        box-shadow: 
+            0 0 60px rgba(255, 255, 255, 0.5),
+            0 0 100px rgba(255, 255, 255, 0.25),
+            0 0 0 30px rgba(255, 255, 255, 0);
+    }
+}
+
+.card-header-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+    flex: 1;
+}
+
+.card-main-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #ffffff;
+    margin: 0;
+    letter-spacing: -0.03em;
+    text-shadow: 
+        0 2px 15px rgba(0, 0, 0, 0.5),
+        0 5px 30px rgba(0, 0, 0, 0.3),
+        0 0 40px rgba(255, 255, 255, 0.1);
+    animation: fadeInLeft 0.6s ease-out;
+    line-height: 1.2;
+}
+
+.card-main-title::after {
+    content: '';
+    display: block;
+    margin-top: 0.8rem;
+    width: 100px;
+    height: 3px;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.3), transparent);
+    border-radius: 2px;
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card-subtitle {
+    font-size: 1.15rem;
+    color: rgba(255, 255, 255, 0.95);
+    margin: 0;
+    font-weight: 600;
+    padding: 0.6rem 1.5rem;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.15) 0%, rgba(255, 255, 255, 0.08) 100%);
+    border-radius: 20px;
+    border: 2px solid rgba(255, 255, 255, 0.25);
+    animation: fadeInLeft 0.8s ease-out;
+    animation-delay: 0.2s;
+    animation-fill-mode: backwards;
+    backdrop-filter: blur(10px);
+    box-shadow: 
+        0 4px 15px rgba(0, 0, 0, 0.2),
+        inset 0 1px 2px rgba(255, 255, 255, 0.3);
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.card-subtitle:hover {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0.12) 100%);
+    box-shadow: 
+        0 6px 20px rgba(0, 0, 0, 0.3),
+        inset 0 1px 2px rgba(255, 255, 255, 0.4);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Адаптивность для меньших экранов */
+@media (max-width: 1024px) {
+    .card-header-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 1.5rem;
+    }
+    
+    .card-header-text {
+        align-items: center;
+    }
+    
+    .card-main-title::after {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+/* Секции */
+.premium-section {
+    padding: 2.5rem 3rem;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.05);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    animation: fadeInSection 0.6s ease-out backwards;
+    position: relative;
+    background: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.01) 50%, transparent 100%);
+}
+
+.premium-section:nth-child(2) {
+    animation-delay: 0.15s;
+}
+
+.premium-section:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.premium-section:nth-child(4) {
+    animation-delay: 0.45s;
+}
+
+.premium-section:nth-child(5) {
+    animation-delay: 0.6s;
+}
+
+.premium-section:nth-child(6) {
+    animation-delay: 0.75s;
+}
+
+@keyframes fadeInSection {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.premium-section:hover {
+    background: linear-gradient(135deg, #fafbfc 0%, #f5f7f9 100%);
+    box-shadow: 
+        inset 0 0 20px rgba(0, 0, 0, 0.03),
+        0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.premium-section:last-of-type {
+    border-bottom: none;
+}
+
+.premium-section-title {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: #1a1a1a;
+    margin: 0 0 2rem 0;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    position: relative;
+    padding-bottom: 1rem;
+}
+
+.premium-section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #1a1a1a 0%, transparent 100%);
+}
+
+.section-icon {
+    font-size: 1.5rem;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #2a2a2a 100%);
+    border-radius: 12px;
+    box-shadow: 
+        0 4px 15px rgba(0, 0, 0, 0.25),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    animation: iconFloat 3s ease-in-out infinite;
+}
+
+@keyframes iconFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+.premium-section:hover .section-icon {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 
+        0 6px 20px rgba(0, 0, 0, 0.35),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+/* Сетка информации - 4 КОЛОНКИ */
+.premium-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.premium-info-item {
+    background: linear-gradient(135deg, #fafbfc 0%, #f8f9fa 100%);
+    padding: 1.5rem;
+    border-radius: 12px;
+    border-left: 5px solid #1a1a1a;
+    border-right: 5px solid #1a1a1a;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Декоративный элемент в углу */
+.premium-info-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, rgba(26, 26, 26, 0.03) 0%, transparent 100%);
+    border-radius: 0 0 0 100%;
+    transition: all 0.3s ease;
+}
+
+.premium-info-item:hover {
+    background: linear-gradient(135deg, #ffffff 0%, #f0f2f5 100%);
+    box-shadow: 
+        0 8px 24px rgba(0, 0, 0, 0.12),
+        0 0 0 1px rgba(26, 26, 26, 0.1);
+    border-left-color: #000000;
+    border-right-color: #000000;
+}
+
+.premium-info-item:hover::before {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, rgba(26, 26, 26, 0.08) 0%, transparent 100%);
+}
+
+.premium-info-item.full-width {
+    grid-column: span 2;
+}
+
+.info-label {
+    font-size: 0.7rem;
+    font-weight: 800;
+    color: #6c757d;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 0.8rem;
+    display: inline-block;
+    padding: 0.3rem 0.8rem;
+    background: rgba(108, 117, 125, 0.08);
+    border-radius: 6px;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.premium-info-item:hover .info-label {
+    background: rgba(26, 26, 26, 0.1);
+    color: #1a1a1a;
+}
+
+.info-value {
+    font-size: 1.15rem;
+    color: #1a1a1a;
+    font-weight: 600;
+    word-wrap: break-word;
+    line-height: 1.6;
+    transition: all 0.3s ease;
+}
+
+.premium-info-item:hover .info-value {
+    color: #000000;
+}
+
+/* Ссылки */
+.contact-link,
+.file-link,
+.info-link {
+    color: #1a1a1a;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    margin: -0.3rem -0.6rem;
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.02) 0%, rgba(0, 0, 0, 0.01) 100%);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    font-weight: 600;
+}
+
+.contact-link:hover,
+.file-link:hover,
+.info-link:hover {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    color: #ffffff;
+    box-shadow: 
+        0 4px 15px rgba(0, 0, 0, 0.25),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    border-color: #1a1a1a;
+}
+
+/* Список файлов */
+.premium-file-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.premium-file-list li {
+    margin-bottom: 0.5rem;
+}
+
+/* Блок примечания */
+.premium-note-box {
+    background: linear-gradient(135deg, #fafbfc 0%, #f0f2f5 100%);
+    border-left: 6px solid #1a1a1a;
+    border-right: 6px solid #1a1a1a;
+    padding: 2rem;
+    border-radius: 12px;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #2a2a2a;
+    box-shadow: 
+        0 4px 15px rgba(0, 0, 0, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.5);
+    position: relative;
+    overflow: hidden;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.premium-note-box:hover {
+    box-shadow: 
+        0 6px 20px rgba(0, 0, 0, 0.12),
+        inset 0 1px 0 rgba(255, 255, 255, 0.6);
+    border-left-color: #000000;
+    border-right-color: #000000;
+}
+
+.premium-note-box::before {
+    content: '✎';
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    font-size: 3rem;
+    color: rgba(26, 26, 26, 0.05);
+    transform: rotate(-15deg);
+}
+
+/* Футер карточки */
+.premium-card-footer {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    padding: 2rem 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+    color: #6c757d;
+    border-top: 2px solid rgba(0, 0, 0, 0.08);
+    font-weight: 600;
+}
+
+.footer-id {
+    font-weight: 800;
+    color: #1a1a1a;
+    padding: 0.5rem 1rem;
+    background: rgba(26, 26, 26, 0.05);
+    border-radius: 8px;
+    letter-spacing: 0.5px;
+    padding: 0.3rem 0.8rem;
+    background: #e9ecef;
+    border-radius: 6px;
+}
+
+.footer-date {
+    font-style: italic;
+}
+
+/***********************************************
+ * КРАСИВЫЙ СПИСОК ПРИКРЕПЛЕННЫХ ФАЙЛОВ
+ ***********************************************/
+
+/* Контейнер для списка файлов */
+
+.footer-date {
+    color: #6c757d;
+    font-weight: 600;
+}
+
+/* Статусы исполнителя */
+.status-badge {
+    padding: 0.5rem 1.2rem;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: inline-block;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.status-активен,
+.status-active {
+    background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+    color: #155724;
+    border: 2px solid #28a745;
+}
+
+.status-неактивен,
+.status-inactive {
+    background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+    color: #721c24;
+    border: 2px solid #dc3545;
+}
+
+/* Адаптивность для планшетов и мобильных */
+@media (max-width: 1024px) {
+    .premium-info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .premium-info-item.full-width {
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 768px) {
+    .card-header-actions {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .card-action-btn {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .premium-card-wrapper {
+        margin: 1rem;
+    }
+    
+    .premium-section {
+        padding: 1.5rem;
+    }
+    
+    .premium-info-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .premium-info-item.full-width {
+        grid-column: span 1;
+    }
+    
+    .card-main-title {
+        font-size: 2rem;
+    }
+}
+
+/* Печать */
+@media print {
+    .card-header-actions {
+        display: none !important;
+    }
+    
+    .premium-card-wrapper {
+        box-shadow: none;
+        border: 1px solid #ddd;
+        max-width: 100%;
+        margin: 0;
+    }
+    
+    .premium-card-header {
+        background: #1a1a1a !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        page-break-inside: avoid;
+    }
+    
+    .premium-section {
+        page-break-inside: avoid;
+    }
+    
+    .card-icon,
+    .section-icon {
+        animation: none;
+    }
+    
+    .premium-card-wrapper::before,
+    .premium-card-wrapper::after,
+    .premium-card-header::before,
+    .premium-card-header::after {
+        display: none;
+    }
+}
+
+/* ===============================================
+ * СТИЛИ ДЛЯ ОТВЕТСТВЕННЫХ ЛИЦ
+ * =============================================== */
+.responsible-person-card {
+    background: linear-gradient(135deg, #fafbfc 0%, #f8f9fa 100%);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.responsible-person-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    border-color: rgba(0, 0, 0, 0.15);
+}
+
+.responsible-person-card:last-child {
+    margin-bottom: 0;
+}
+
+.responsible-person-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.responsible-person-name {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #1a1a1a;
+}
+
+.responsible-person-position {
+    font-size: 0.9rem;
+    color: #666;
+    font-weight: 500;
+}
+
+.responsible-person-contacts {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.responsible-contact-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.responsible-contact-item .contact-link {
+    padding: 0.5rem 0.8rem;
+    margin: 0;
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.02) 0%, rgba(0, 0, 0, 0.01) 100%);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    border-radius: 6px;
+    font-weight: 500;
+    gap: 0.5rem;
+}
+
+.responsible-contact-item .contact-link:hover {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    color: #ffffff;
+    text-decoration: none;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    border-color: #1a1a1a;
+}
+
+.responsible-contact-item .contact-link:hover .contact-icon {
+    color: #ffffff;
+}
+
+.responsible-contact-item .contact-icon {
+    font-size: 1.1rem;
+    color: #666;
+}
+
+.responsible-person-note {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .responsible-person-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+    
+    .responsible-person-contacts {
+        grid-template-columns: 1fr;
+    }
+}

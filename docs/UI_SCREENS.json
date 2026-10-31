@@ -1,0 +1,410 @@
+{
+  "version": "0.4.0",
+  "ordinary_physical_html_files": 43,
+  "screens": [
+    {
+      "file": "tenders/index.php",
+      "url": "/tenders/index.php",
+      "title": "Тендеры · Реестр",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "populated registry"
+    },
+    {
+      "file": "tenders/create.php",
+      "url": "/tenders/create.php",
+      "title": "Тендеры · Создание",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "new form"
+    },
+    {
+      "file": "tenders/edit.php",
+      "url": "/tenders/edit.php?id={id}",
+      "title": "Тендеры · Редактирование",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "existing record"
+    },
+    {
+      "file": "tenders/card.php",
+      "url": "/tenders/card.php?id={id}",
+      "title": "Тендеры · Карточка",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "existing record"
+    },
+    {
+      "file": "tenders/card_print.php",
+      "url": "/tenders/card_print.php?id={id}",
+      "title": "Тендеры · Печать",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "existing record"
+    },
+    {
+      "file": "customers/index.php",
+      "url": "/customers/index.php",
+      "title": "Заказчики · Реестр",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "populated registry"
+    },
+    {
+      "file": "customers/create.php",
+      "url": "/customers/create.php",
+      "title": "Заказчики · Создание",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "new form"
+    },
+    {
+      "file": "customers/edit.php",
+      "url": "/customers/edit.php?id={id}",
+      "title": "Заказчики · Редактирование",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "existing record"
+    },
+    {
+      "file": "customers/card.php",
+      "url": "/customers/card.php?id={id}",
+      "title": "Заказчики · Карточка",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "existing record"
+    },
+    {
+      "file": "customers/card_print.php",
+      "url": "/customers/card_print.php?id={id}",
+      "title": "Заказчики · Печать",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "existing record"
+    },
+    {
+      "file": "responsible_persons/index.php",
+      "url": "/responsible_persons/index.php",
+      "title": "Ответственные · Реестр",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "populated registry"
+    },
+    {
+      "file": "responsible_persons/create.php",
+      "url": "/responsible_persons/create.php",
+      "title": "Ответственные · Создание",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "new form"
+    },
+    {
+      "file": "responsible_persons/edit.php",
+      "url": "/responsible_persons/edit.php?id={id}",
+      "title": "Ответственные · Редактирование",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "existing record"
+    },
+    {
+      "file": "responsible_persons/card.php",
+      "url": "/responsible_persons/card.php?id={id}",
+      "title": "Ответственные · Карточка",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "existing record"
+    },
+    {
+      "file": "responsible_persons/card_print.php",
+      "url": "/responsible_persons/card_print.php?id={id}",
+      "title": "Ответственные · Печать",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "existing record"
+    },
+    {
+      "file": "executors/index.php",
+      "url": "/executors/index.php",
+      "title": "Сотрудники · Реестр",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "populated registry"
+    },
+    {
+      "file": "executors/create.php",
+      "url": "/executors/create.php",
+      "title": "Сотрудники · Создание",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "new form"
+    },
+    {
+      "file": "executors/edit.php",
+      "url": "/executors/edit.php?id={id}",
+      "title": "Сотрудники · Редактирование",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "existing record"
+    },
+    {
+      "file": "executors/card.php",
+      "url": "/executors/card.php?id={id}",
+      "title": "Сотрудники · Карточка",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "existing record"
+    },
+    {
+      "file": "executors/card_print.php",
+      "url": "/executors/card_print.php?id={id}",
+      "title": "Сотрудники · Печать",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "existing record"
+    },
+    {
+      "file": "contracts/index.php",
+      "url": "/contracts/index.php",
+      "title": "Договоры · Реестр",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "populated registry"
+    },
+    {
+      "file": "contracts/create.php",
+      "url": "/contracts/create.php",
+      "title": "Договоры · Создание",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "new form"
+    },
+    {
+      "file": "contracts/edit.php",
+      "url": "/contracts/edit.php?id={id}",
+      "title": "Договоры · Редактирование",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "existing record"
+    },
+    {
+      "file": "contracts/card.php",
+      "url": "/contracts/card.php?id={id}",
+      "title": "Договоры · Карточка",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "existing record"
+    },
+    {
+      "file": "contracts/card_print.php",
+      "url": "/contracts/card_print.php?id={id}",
+      "title": "Договоры · Печать",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "existing record"
+    },
+    {
+      "file": "bank_guarantees/index.php",
+      "url": "/bank_guarantees/index.php",
+      "title": "Гарантии · Реестр",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "populated registry"
+    },
+    {
+      "file": "bank_guarantees/create.php",
+      "url": "/bank_guarantees/create.php",
+      "title": "Гарантии · Создание",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "new form"
+    },
+    {
+      "file": "bank_guarantees/edit.php",
+      "url": "/bank_guarantees/edit.php?id={id}",
+      "title": "Гарантии · Редактирование",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "existing record"
+    },
+    {
+      "file": "bank_guarantees/card.php",
+      "url": "/bank_guarantees/card.php?id={id}",
+      "title": "Гарантии · Карточка",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "existing record"
+    },
+    {
+      "file": "bank_guarantees/card_print.php",
+      "url": "/bank_guarantees/card_print.php?id={id}",
+      "title": "Гарантии · Печать",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "existing record"
+    },
+    {
+      "file": "commercial_offers/index.php",
+      "url": "/commercial_offers/index.php",
+      "title": "Предложения · Реестр",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "populated registry"
+    },
+    {
+      "file": "commercial_offers/create.php",
+      "url": "/commercial_offers/create.php",
+      "title": "Предложения · Создание",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "new form"
+    },
+    {
+      "file": "commercial_offers/edit.php",
+      "url": "/commercial_offers/edit.php?id={id}",
+      "title": "Предложения · Редактирование",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "existing record"
+    },
+    {
+      "file": "commercial_offers/card.php",
+      "url": "/commercial_offers/card.php?id={id}",
+      "title": "Предложения · Карточка",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "existing record"
+    },
+    {
+      "file": "commercial_offers/card_print.php",
+      "url": "/commercial_offers/card_print.php?id={id}",
+      "title": "Предложения · Печать",
+      "access": "read раздела; запись по отдельным правам",
+      "state": "existing record"
+    },
+    {
+      "file": "index.php",
+      "url": "/index.php",
+      "title": "Главная",
+      "access": "authorized or guest login",
+      "state": "up to six permitted monthly charts + deadlines/history"
+    },
+    {
+      "file": "login.php",
+      "url": "/login.php",
+      "title": "Вход",
+      "access": "authorized or guest login",
+      "state": "canonical /; login.php compatibility"
+    },
+    {
+      "file": "profile.php",
+      "url": "/profile.php",
+      "title": "Мой профиль",
+      "access": "authorized or guest login",
+      "state": "own account; no password filled"
+    },
+    {
+      "file": "instruction.php",
+      "url": "/instruction.php",
+      "title": "Инструкция",
+      "access": "authorized or guest login",
+      "state": "working guide"
+    },
+    {
+      "file": "settings.php",
+      "url": "/settings.php",
+      "title": "Настройки",
+      "access": "admin",
+      "state": "eight tab variants"
+    },
+    {
+      "file": "history.php",
+      "url": "/history.php?section={section}&id={id}",
+      "title": "История записи",
+      "access": "authorized or guest login",
+      "state": "existing section/id"
+    },
+    {
+      "file": "users/add.php",
+      "url": "/users/add.php",
+      "title": "Новый аккаунт",
+      "access": "admin",
+      "state": "empty form, no submit"
+    },
+    {
+      "file": "users/edit.php",
+      "url": "/users/edit.php?id={id}",
+      "title": "Изменение аккаунта",
+      "access": "admin",
+      "state": "existing administrator, no submit"
+    }
+  ],
+  "additional_states": [
+    {
+      "kind": "settings-tab",
+      "url": "/settings.php?tab=users",
+      "state": "users"
+    },
+    {
+      "kind": "settings-tab",
+      "url": "/settings.php?tab=permissions",
+      "state": "permissions"
+    },
+    {
+      "kind": "settings-tab",
+      "url": "/settings.php?tab=dictionaries",
+      "state": "dictionaries"
+    },
+    {
+      "kind": "settings-tab",
+      "url": "/settings.php?tab=templates",
+      "state": "templates"
+    },
+    {
+      "kind": "settings-tab",
+      "url": "/settings.php?tab=seo",
+      "state": "seo"
+    },
+    {
+      "kind": "settings-tab",
+      "url": "/settings.php?tab=platform",
+      "state": "platform"
+    },
+    {
+      "kind": "settings-tab",
+      "url": "/settings.php?tab=backup",
+      "state": "backup"
+    },
+    {
+      "kind": "settings-tab",
+      "url": "/settings.php?tab=history",
+      "state": "history"
+    },
+    {
+      "kind": "installer-state",
+      "url": "/install.php",
+      "state": "welcome"
+    },
+    {
+      "kind": "installer-state",
+      "url": "/install.php",
+      "state": "requirements"
+    },
+    {
+      "kind": "installer-state",
+      "url": "/install.php",
+      "state": "database"
+    },
+    {
+      "kind": "installer-state",
+      "url": "/install.php",
+      "state": "administrator"
+    },
+    {
+      "kind": "installer-state",
+      "url": "/install.php",
+      "state": "review"
+    },
+    {
+      "kind": "installer-state",
+      "url": "/install.php",
+      "state": "success"
+    },
+    {
+      "kind": "installer-state",
+      "url": "/install.php",
+      "state": "locked"
+    },
+    {
+      "kind": "error-state",
+      "status": 400
+    },
+    {
+      "kind": "error-state",
+      "status": 403
+    },
+    {
+      "kind": "error-state",
+      "status": 404
+    },
+    {
+      "kind": "error-state",
+      "status": 409
+    },
+    {
+      "kind": "error-state",
+      "status": 422
+    },
+    {
+      "kind": "error-state",
+      "status": 503
+    }
+  ],
+  "screenshot_policy": "Only actual synthetic demo; record role/theme/viewport/time; no passwords/Basic/private documents. Viewability is not proof of saving.",
+  "screenshots_status": "Awaiting final0.4.0 captured images"
+}

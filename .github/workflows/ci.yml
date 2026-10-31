@@ -1,0 +1,135 @@
+name: Quality and security regressions
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tendercrm-ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  php-mysql-browser:
+    name: PHP ${{ matrix.php }} / ${{ matrix.database }} / Chromium
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {php: '8.3', database: 'MySQL 8.4', image: 'mysql:8.4'}
+          - {php: '8.4', database: 'MySQL 8.4', image: 'mysql:8.4'}
+          - {php: '8.5', database: 'MySQL 8.4', image: 'mysql:8.4'}
+          - {php: '8.3', database: 'MariaDB 10.11', image: 'mariadb:10.11'}
+          - {php: '8.5', database: 'MariaDB 10.11', image: 'mariadb:10.11'}
+    services:
+      mysql:
+        image: ${{ matrix.image }}
+        env:
+          # Disposable CI container only. No production account or repository secret is used.
+          MYSQL_ALLOW_EMPTY_PASSWORD: 'yes'
+          MYSQL_ROOT_HOST: '%'
+          MYSQL_DATABASE: tendercrm_qa_ci
+          MARIADB_ALLOW_EMPTY_ROOT_PASSWORD: 'yes'
+          MARIADB_ROOT_HOST: '%'
+          MARIADB_DATABASE: tendercrm_qa_ci
+        ports:
+          - '127.0.0.1:3306:3306'
+        options: >-
+          --health-cmd="mariadb-admin ping -h 127.0.0.1 --silent || mysqladmin ping -h 127.0.0.1 --silent"
+          --health-interval=10s
+          --health-timeout=5s
+          --health-retries=12
+    env:
+      TENDERCRM_ENV: testing
+      TENDERCRM_BASE_URL: http://127.0.0.1:8107
+      TENDERCRM_TEST_URL: http://127.0.0.1:8107
+      TENDERCRM_QA_URL: http://127.0.0.1:8107
+      TENDERCRM_DB_HOST: 127.0.0.1
+      TENDERCRM_DB_PORT: '3306'
+      TENDERCRM_DB_NAME: tendercrm_qa_ci
+      TENDERCRM_DB_USER: root
+      TENDERCRM_DB_PASS: ''
+      TENDERCRM_TEST_RESTORE_DB: tendercrm_qa_restore_ci
+      TENDERCRM_STORAGE_DIR: ${{ runner.temp }}/tendercrm-storage-${{ matrix.php }}
+      TENDERCRM_BROWSER_CHANNEL: chromium
+      TENDERCRM_TEST_RUN_NAME: ci-php-${{ matrix.php }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Set up PHP
+        uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: pdo_mysql, mbstring, fileinfo, session, openssl, dom
+          coverage: none
+          ini-values: upload_max_filesize=20M,post_max_size=25M,max_file_uploads=100,max_input_vars=10000
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '24'
+          cache: npm
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12'
+      - name: Install development dependencies and Chromium
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+      - name: Lint PHP source
+        shell: bash
+        run: |
+          set -euo pipefail
+          find . -type d \( -name .git -o -name node_modules -o -name test-results \) -prune -o -type f -name '*.php' -print0 | xargs -0 -r -n1 php -l
+      - name: Verify immutable signed runtime before database initialization
+        run: php -r 'require "app/attribution.php"; TenderAttribution::verify(); echo "Signed runtime verified.\n";'
+      - name: Create clean QA databases and fixtures
+        shell: bash
+        run: |
+          set -euo pipefail
+          mysql --protocol=TCP -h 127.0.0.1 -u root -e 'CREATE DATABASE IF NOT EXISTS tendercrm_qa_restore_ci CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;'
+          # Disposable service only: rollback regressions install a temporary trigger.
+          mysql --protocol=TCP -h 127.0.0.1 -u root -e 'SET GLOBAL log_bin_trust_function_creators=1;'
+          php -r 'echo json_encode(["username"=>"ci_bootstrap","password"=>bin2hex(random_bytes(16))]);' | php bin/install.php
+          php tests/seed.php
+          php -r 'require "config.php"; $pdo->prepare("DELETE FROM users WHERE username = ?")->execute(["ci_bootstrap"]);'
+          php bin/migrate.php
+          php bin/migrate.php
+          php bin/migrate.php --audit-only
+      - name: Run helper and database regression checks
+        run: |
+          npm run test:pure
+          npm run test:db
+      - name: Start isolated local HTTP server
+        shell: bash
+        run: |
+          set -euo pipefail
+          php -d upload_max_filesize=20M -d post_max_size=25M -d max_file_uploads=100 -d max_input_vars=10000 -S 127.0.0.1:8107 -t . deploy/router.php > "$RUNNER_TEMP/tendercrm-php.log" 2>&1 &
+          echo "$!" > "$RUNNER_TEMP/tendercrm-php.pid"
+          for attempt in {1..30}; do
+            if curl --fail --silent http://127.0.0.1:8107/health.php | php -r '$v=json_decode(stream_get_contents(STDIN),true);exit(($v["status"]??null)==="ok"?0:1);'; then exit 0; fi
+            sleep 1
+          done
+          echo 'QA server failed to start.' >&2
+          exit 1
+      - name: Run route smoke and sequential HTTP/browser regressions
+        run: npm run test:http
+      - name: Verify and install the actual hosting ZIP in isolated browser fixtures
+        shell: bash
+        run: |
+          set -euo pipefail
+          python bin/build-release.py --output "$RUNNER_TEMP/tendercrm-installer-package"
+          python tests/hosting-package.py --archive "$RUNNER_TEMP/tendercrm-installer-package/TenderCRM-$(cat VERSION)-hosting.zip" --extract-to "$RUNNER_TEMP/tendercrm-hosting-template"
+          TENDERCRM_INSTALLER_ROOT="$RUNNER_TEMP/tendercrm-hosting-template" node tests/installer-browser.cjs
+      - name: Stop local HTTP server
+        if: always()
+        shell: bash
+        run: |
+          if [ -f "$RUNNER_TEMP/tendercrm-php.pid" ]; then
+            kill "$(cat "$RUNNER_TEMP/tendercrm-php.pid")" 2>/dev/null || true
+          fi
+      # No automatic artifact upload: failure traces may contain synthetic authentication data.

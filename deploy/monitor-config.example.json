@@ -1,0 +1,13 @@
+{
+  "health_url": "https://crm.example/health.php",
+  "connect_ip": "127.0.0.1",
+  "basic_username": null,
+  "basic_password": null,
+  "storage_dir": "/srv/tendercrm-private/storage",
+  "backup_dir": "/var/backups/tendercrm",
+  "status_path": "/var/lib/tendercrm-monitor/status.json",
+  "access_log": null,
+  "max_backup_age_hours": 36,
+  "min_free_bytes": 1073741824,
+  "systemd": true
+}

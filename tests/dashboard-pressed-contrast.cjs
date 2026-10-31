@@ -1,0 +1,14 @@
+const {chromium}=require('@playwright/test');const fs=require('node:fs');const path=require('node:path');const crypto=require('node:crypto');
+const base=process.env.TENDERCRM_TEST_URL||'http://127.0.0.1:8107';if(!['127.0.0.1','localhost'].includes(new URL(base).hostname))throw Error('Local QA only');
+const root=path.resolve(__dirname,'..'),out=path.join(root,'test-results','ui-refresh-pressed-recheck');fs.mkdirSync(out,{recursive:true});
+const account=JSON.parse(fs.readFileSync(path.join(__dirname,'.qa-users.json'),'utf8')).qa_admin;
+const hash=()=>crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'assets/app.css'))).digest('hex');
+(async()=>{const browser=await chromium.launch({channel:process.env.TENDERCRM_BROWSER_CHANNEL||'msedge',headless:true});const records=[],initialCss=hash();try{
+ const page=await browser.newPage();await page.goto(base+'/login.php');await page.locator('#login').fill(account.username);await page.locator('#password').fill(account.password);await Promise.all([page.waitForURL('**/index.php'),page.getByRole('button',{name:'Войти в систему'}).click()]);
+ for(const width of [320,390,768,1440,1920]){await page.setViewportSize({width,height:1000});await page.goto(base+'/index.php');if(await page.locator('body').evaluate(e=>!e.classList.contains('theme-default')))throw Error('Read-only targeted recheck requires default theme');
+  const card=page.locator('.dashboard-stat').first();await card.hover();await page.evaluate(()=>document.addEventListener('click',e=>e.preventDefault(),{capture:true,once:true}));await page.mouse.down();await page.waitForTimeout(180);
+  const checks=await card.evaluate(card=>{const rgb=c=>(c.match(/[\d.]+/g)||[]).map(Number),lum=c=>c.slice(0,3).map(v=>v/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4).reduce((n,v,i)=>n+v*[.2126,.7152,.0722][i],0);return[...card.querySelectorAll('.stat-label,.stat-value,.stat-caption,.stat-icon,.stat-arrow')].map(e=>{let p=e,bg;while(p){bg=rgb(getComputedStyle(p).backgroundColor);if(bg.length===3||bg[3]>.99)break;p=p.parentElement;}const a=lum(rgb(getComputedStyle(e).color)),b=lum(bg||[255,255,255]);return{component:e.className,ratio:(Math.max(a,b)+.05)/(Math.min(a,b)+.05),minimum:e.matches('.stat-icon,.stat-arrow')?3:4.5};});});
+  if([390,1440].includes(width))await card.screenshot({path:path.join(out,`default-${width}-pressed.png`)});await page.mouse.up();records.push({width,checks,passed:checks.every(c=>c.ratio+.01>=c.minimum)});
+ }
+ const finalCss=hash();fs.writeFileSync(path.join(out,'report.json'),JSON.stringify({initialCss,finalCss,records},null,2));console.log(JSON.stringify({views:records.length,passed:records.filter(r=>r.passed).length,cssStable:initialCss===finalCss,ratios:records[0].checks,output:out}));if(records.some(r=>!r.passed)||initialCss!==finalCss)process.exitCode=1;
+ }finally{await browser.close();}})().catch(e=>{console.error(e.message);process.exitCode=1;});

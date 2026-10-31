@@ -1,0 +1,1470 @@
+{
+  "source": "database/schema.sql",
+  "tables": [
+    {
+      "name": "app_settings",
+      "purpose": "Название, оформление и служебные настройки установки",
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "key",
+          "definition": "varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL"
+        },
+        {
+          "name": "value",
+          "definition": "text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci"
+        },
+        {
+          "name": "updated_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
+        }
+      ],
+      "foreign_keys": [],
+      "constraints": [
+        "PRIMARY KEY (`id`)",
+        "UNIQUE KEY `key` (`key`)"
+      ]
+    },
+    {
+      "name": "audit_events",
+      "purpose": "История версий и действий; снимки до и после, автор и изменения",
+      "columns": [
+        {
+          "name": "id",
+          "definition": "bigint unsigned NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "actor_user_id",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "actor_name",
+          "definition": "varchar(100) COLLATE utf8mb4_unicode_ci NOT NULL"
+        },
+        {
+          "name": "section",
+          "definition": "varchar(40) COLLATE utf8mb4_unicode_ci NOT NULL"
+        },
+        {
+          "name": "record_id",
+          "definition": "int NOT NULL"
+        },
+        {
+          "name": "action",
+          "definition": "varchar(40) COLLATE utf8mb4_unicode_ci NOT NULL"
+        },
+        {
+          "name": "revision",
+          "definition": "bigint unsigned NOT NULL DEFAULT '1'"
+        },
+        {
+          "name": "changes",
+          "definition": "longtext COLLATE utf8mb4_unicode_ci NOT NULL"
+        },
+        {
+          "name": "before_data",
+          "definition": "longtext COLLATE utf8mb4_unicode_ci"
+        },
+        {
+          "name": "after_data",
+          "definition": "longtext COLLATE utf8mb4_unicode_ci"
+        },
+        {
+          "name": "created_at",
+          "definition": "datetime NOT NULL DEFAULT CURRENT_TIMESTAMP"
+        }
+      ],
+      "foreign_keys": [
+        {
+          "name": "fk_audit_actor",
+          "columns": "`actor_user_id`",
+          "target": "users",
+          "target_columns": "`id`",
+          "policy": "ON DELETE SET NULL ON UPDATE RESTRICT"
+        }
+      ],
+      "constraints": [
+        "PRIMARY KEY (`id`)",
+        "KEY `idx_audit_record` (`section`,`record_id`,`id`)",
+        "KEY `idx_audit_date` (`created_at`)",
+        "KEY `fk_audit_actor` (`actor_user_id`)",
+        "CONSTRAINT `fk_audit_actor` FOREIGN KEY (`actor_user_id`) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE RESTRICT"
+      ]
+    },
+    {
+      "name": "bank_guarantees",
+      "purpose": "Гарантии, вид обеспечения, сроки, суммы, заказчик и связанные сделки",
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT COMMENT 'ID ЗАПИСИ'"
+        },
+        {
+          "name": "reestr_nomer",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT 'РЕЕСТРОВЫЙ НОМЕР'"
+        },
+        {
+          "name": "bank_garant",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT 'БАНК ГАРАНТ'"
+        },
+        {
+          "name": "razmer_garantii",
+          "definition": "decimal(20,2) DEFAULT NULL COMMENT 'РАЗМЕР ГАРАНТИИ'"
+        },
+        {
+          "name": "stoimost_garantii",
+          "definition": "decimal(10,2) DEFAULT NULL COMMENT 'СТОИМОСТЬ ГАРАНТИИ'"
+        },
+        {
+          "name": "data_vidachi",
+          "definition": "date DEFAULT NULL COMMENT 'ДАТА ВЫДАЧИ'"
+        },
+        {
+          "name": "srok_okonchaniya",
+          "definition": "date DEFAULT NULL COMMENT 'СРОК ОКОНЧАНИЯ'"
+        },
+        {
+          "name": "customer_id",
+          "definition": "int DEFAULT NULL COMMENT 'ID ЗАКАЗЧИКА'"
+        },
+        {
+          "name": "tender_id",
+          "definition": "int DEFAULT NULL COMMENT 'ID ТЕНДЕРА'"
+        },
+        {
+          "name": "dokumenty",
+          "definition": "text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci"
+        },
+        {
+          "name": "primechanie",
+          "definition": "text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT 'ПРИМЕЧАНИЕ'"
+        },
+        {
+          "name": "created_at",
+          "definition": "datetime NOT NULL DEFAULT CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "revision",
+          "definition": "bigint unsigned NOT NULL DEFAULT '1'"
+        },
+        {
+          "name": "record_state",
+          "definition": "enum('draft','active') COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'active'"
+        },
+        {
+          "name": "archived_at",
+          "definition": "datetime DEFAULT NULL"
+        },
+        {
+          "name": "archived_by",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "created_by",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "updated_by",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "updated_at",
+          "definition": "datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "contract_id",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "guarantee_type",
+          "definition": "enum('application','performance','warranty','other') COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'other'"
+        }
+      ],
+      "foreign_keys": [
+        {
+          "name": "bank_guarantees_customers_id_fk_r",
+          "columns": "`customer_id`",
+          "target": "customers",
+          "target_columns": "`id`",
+          "policy": "ON DELETE RESTRICT ON UPDATE CASCADE"
+        },
+        {
+          "name": "bank_guarantees_tenders_id_fk_r",
+          "columns": "`tender_id`",
+          "target": "tenders",
+          "target_columns": "`id`",
+          "policy": "ON DELETE RESTRICT ON UPDATE CASCADE"
+        },
+        {
+          "name": "fk_bank_guarantees_archived_by",
+          "columns": "`archived_by`",
+          "target": "users",
+          "target_columns": "`id`",
+          "policy": "ON DELETE SET NULL ON UPDATE RESTRICT"
+        },
+        {
+          "name": "fk_bank_guarantees_created_by",
+          "columns": "`created_by`",
+          "target": "users",
+          "target_columns": "`id`",
+          "policy": "ON DELETE SET NULL ON UPDATE RESTRICT"
+        },
+        {
+          "name": "fk_bank_guarantees_updated_by",
+          "columns": "`updated_by`",
+          "target": "users",
+          "target_columns": "`id`",
+          "policy": "ON DELETE SET NULL ON UPDATE RESTRICT"
+        },
+        {
+          "name": "fk_guarantee_contract",
+          "columns": "`contract_id`",
+          "target": "contracts",
+          "target_columns": "`id`",
+          "policy": "ON DELETE RESTRICT ON UPDATE RESTRICT"
+        },
+        {
+          "name": "fk_guarantee_contract_customer",
+          "columns": "`contract_id`, `customer_id`",
+          "target": "contracts",
+          "target_columns": "`id`, `customer_id`",
+          "policy": "ON DELETE RESTRICT ON UPDATE RESTRICT"
+        },
+        {
+          "name": "fk_guarantee_tender_customer",
+          "columns": "`tender_id`, `customer_id`",
+          "target": "tenders",
+          "target_columns": "`id`, `customers_id`",
+          "policy": "ON DELETE RESTRICT ON UPDATE RESTRICT"
+        }
+      ],
+      "constraints": [
+        "PRIMARY KEY (`id`)",
+        "UNIQUE KEY `unique_reestr_nomer` (`reestr_nomer`)",
+        "KEY `bank_guarantees_customers_id_fk` (`customer_id`)",
+        "KEY `bank_guarantees_tenders_id_fk` (`tender_id`)",
+        "KEY `fk_guarantee_tender_customer` (`tender_id`,`customer_id`)",
+        "KEY `idx_record_visibility` (`archived_at`,`record_state`,`id`)",
+        "KEY `fk_bank_guarantees_archived_by` (`archived_by`)",
+        "KEY `fk_bank_guarantees_created_by` (`created_by`)",
+        "KEY `fk_bank_guarantees_updated_by` (`updated_by`)",
+        "KEY `idx_dashboard_date` (`srok_okonchaniya`)",
+        "KEY `fk_guarantee_contract_customer` (`contract_id`,`customer_id`)",
+        "CONSTRAINT `bank_guarantees_customers_id_fk_r` FOREIGN KEY (`customer_id`) REFERENCES `customers` (`id`) ON DELETE RESTRICT ON UPDATE CASCADE",
+        "CONSTRAINT `bank_guarantees_tenders_id_fk_r` FOREIGN KEY (`tender_id`) REFERENCES `tenders` (`id`) ON DELETE RESTRICT ON UPDATE CASCADE",
+        "CONSTRAINT `fk_bank_guarantees_archived_by` FOREIGN KEY (`archived_by`) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE RESTRICT",
+        "CONSTRAINT `fk_bank_guarantees_created_by` FOREIGN KEY (`created_by`) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE RESTRICT",
+        "CONSTRAINT `fk_bank_guarantees_updated_by` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE RESTRICT",
+        "CONSTRAINT `fk_guarantee_contract` FOREIGN KEY (`contract_id`) REFERENCES `contracts` (`id`) ON DELETE RESTRICT ON UPDATE RESTRICT",
+        "CONSTRAINT `fk_guarantee_contract_customer` FOREIGN KEY (`contract_id`, `customer_id`) REFERENCES `contracts` (`id`, `customer_id`) ON DELETE RESTRICT ON UPDATE RESTRICT",
+        "CONSTRAINT `fk_guarantee_tender_customer` FOREIGN KEY (`tender_id`, `customer_id`) REFERENCES `tenders` (`id`, `customers_id`) ON DELETE RESTRICT ON UPDATE RESTRICT",
+        "CONSTRAINT `chk_guarantee_cost` CHECK (((`razmer_garantii` >= 0) and (`stoimost_garantii` >= 0)))",
+        "CONSTRAINT `chk_guarantee_dates` CHECK ((`srok_okonchaniya` >= `data_vidachi`))"
+      ]
+    },
+    {
+      "name": "commercial_offers",
+      "purpose": "Предложения, сроки, результат, документы и необязательный тендер",
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT COMMENT 'ID ЗАПИСИ'"
+        },
+        {
+          "name": "tema_predlozheniya",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT 'ТЕМА КОММЕРЧЕСКОГО ПРЕДЛОЖЕНИЯ'"
+        },
+        {
+          "name": "tip_predlozheniya",
+          "definition": "varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT 'ТИП КОММЕРЧЕСКОГО ПРЕДЛОЖЕНИЯ'"
+        },
+        {
+          "name": "data_otpravki",
+          "definition": "date DEFAULT NULL COMMENT 'ДАТА ОТПРАВКИ ПРЕДЛОЖЕНИЯ'"
+        },
+        {
+          "name": "data_otveta",
+          "definition": "date DEFAULT NULL COMMENT 'ДАТА ОТВЕТА'"
+        },
+        {
+          "name": "rezultat",
+          "definition": "text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT 'РЕЗУЛЬТАТ'"
+        },
+        {
+          "name": "dokumenty",
+          "definition": "text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci"
+        },
+        {
+          "name": "primechanie",
+          "definition": "text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT 'ПРИМЕЧАНИЕ'"
+        },
+        {
+          "name": "customer_id",
+          "definition": "int DEFAULT NULL COMMENT 'ID ЗАКАЗЧИКА'"
+        },
+        {
+          "name": "created_at",
+          "definition": "datetime NOT NULL DEFAULT CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "revision",
+          "definition": "bigint unsigned NOT NULL DEFAULT '1'"
+        },
+        {
+          "name": "record_state",
+          "definition": "enum('draft','active') COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'active'"
+        },
+        {
+          "name": "archived_at",
+          "definition": "datetime DEFAULT NULL"
+        },
+        {
+          "name": "archived_by",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "created_by",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "updated_by",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "updated_at",
+          "definition": "datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "tender_id",
+          "definition": "int DEFAULT NULL"
+        }
+      ],
+      "foreign_keys": [
+        {
+          "name": "commercial_offers_commercial_offers__fk_r",
+          "columns": "`customer_id`",
+          "target": "customers",
+          "target_columns": "`id`",
+          "policy": "ON DELETE RESTRICT ON UPDATE CASCADE"
+        },
+        {
+          "name": "fk_commercial_offers_archived_by",
+          "columns": "`archived_by`",
+          "target": "users",
+          "target_columns": "`id`",
+          "policy": "ON DELETE SET NULL ON UPDATE RESTRICT"
+        },
+        {
+          "name": "fk_commercial_offers_created_by",
+          "columns": "`created_by`",
+          "target": "users",
+          "target_columns": "`id`",
+          "policy": "ON DELETE SET NULL ON UPDATE RESTRICT"
+        },
+        {
+          "name": "fk_commercial_offers_updated_by",
+          "columns": "`updated_by`",
+          "target": "users",
+          "target_columns": "`id`",
+          "policy": "ON DELETE SET NULL ON UPDATE RESTRICT"
+        },
+        {
+          "name": "fk_offer_tender",
+          "columns": "`tender_id`",
+          "target": "tenders",
+          "target_columns": "`id`",
+          "policy": "ON DELETE RESTRICT ON UPDATE RESTRICT"
+        },
+        {
+          "name": "fk_offer_tender_customer",
+          "columns": "`tender_id`, `customer_id`",
+          "target": "tenders",
+          "target_columns": "`id`, `customers_id`",
+          "policy": "ON DELETE RESTRICT ON UPDATE RESTRICT"
+        }
+      ],
+      "constraints": [
+        "PRIMARY KEY (`id`)",
+        "UNIQUE KEY `uq_offers_customer_link` (`id`,`customer_id`)",
+        "KEY `commercial_offers_commercial_offers__fk` (`customer_id`)",
+        "KEY `idx_record_visibility` (`archived_at`,`record_state`,`id`)",
+        "KEY `fk_commercial_offers_archived_by` (`archived_by`)",
+        "KEY `fk_commercial_offers_created_by` (`created_by`)",
+        "KEY `fk_commercial_offers_updated_by` (`updated_by`)",
+        "KEY `idx_dashboard_date` (`data_otpravki`)",
+        "KEY `fk_offer_tender_customer` (`tender_id`,`customer_id`)",
+        "CONSTRAINT `commercial_offers_commercial_offers__fk_r` FOREIGN KEY (`customer_id`) REFERENCES `customers` (`id`) ON DELETE RESTRICT ON UPDATE CASCADE",
+        "CONSTRAINT `fk_commercial_offers_archived_by` FOREIGN KEY (`archived_by`) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE RESTRICT",
+        "CONSTRAINT `fk_commercial_offers_created_by` FOREIGN KEY (`created_by`) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE RESTRICT",
+        "CONSTRAINT `fk_commercial_offers_updated_by` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE RESTRICT",
+        "CONSTRAINT `fk_offer_tender` FOREIGN KEY (`tender_id`) REFERENCES `tenders` (`id`) ON DELETE RESTRICT ON UPDATE RESTRICT",
+        "CONSTRAINT `fk_offer_tender_customer` FOREIGN KEY (`tender_id`, `customer_id`) REFERENCES `tenders` (`id`, `customers_id`) ON DELETE RESTRICT ON UPDATE RESTRICT",
+        "CONSTRAINT `chk_offer_dates` CHECK (((`data_otveta` is null) or (`data_otpravki` is null) or (`data_otveta` >= `data_otpravki`)))"
+      ]
+    },
+    {
+      "name": "contracts",
+      "purpose": "Договоры, период действия, стоимость, заказчик, предложение и тендер",
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT COMMENT 'ID ЗАПИСИ'"
+        },
+        {
+          "name": "predmet_dogovora",
+          "definition": "text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT 'ПРЕДМЕТ ДОГОВОРА'"
+        },
+        {
+          "name": "nomer_dogovora",
+          "definition": "varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT 'НОМЕР ДОГОВОРА'"
+        },
+        {
+          "name": "data_nachala",
+          "definition": "date DEFAULT NULL COMMENT 'ДАТА НАЧАЛА ДОГОВОРА'"
+        },
+        {
+          "name": "data_okonchaniya",
+          "definition": "date DEFAULT NULL COMMENT 'ДАТА ОКОНЧАНИЯ ДОГОВОРА'"
+        },
+        {
+          "name": "avtoprodlenie_dogovora",
+          "definition": "enum('ДА','НЕТ') CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL"
+        },
+        {
+          "name": "stoimost_dogovora",
+          "definition": "decimal(20,2) DEFAULT NULL COMMENT 'СТОИМОСТЬ ДОГОВОРА'"
+        },
+        {
+          "name": "dokumenty",
+          "definition": "text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci"
+        },
+        {
+          "name": "primechanie",
+          "definition": "text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT 'ПРИМЕЧАНИЕ'"
+        },
+        {
+          "name": "customer_id",
+          "definition": "int DEFAULT NULL COMMENT 'ID ЗАКАЗЧИКА'"
+        },
+        {
+          "name": "created_at",
+          "definition": "datetime NOT NULL DEFAULT CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "revision",
+          "definition": "bigint unsigned NOT NULL DEFAULT '1'"
+        },
+        {
+          "name": "record_state",
+          "definition": "enum('draft','active') COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'active'"
+        },
+        {
+          "name": "archived_at",
+          "definition": "datetime DEFAULT NULL"
+        },
+        {
+          "name": "archived_by",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "created_by",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "updated_by",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "updated_at",
+          "definition": "datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "tender_id",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "commercial_offer_id",
+          "definition": "int DEFAULT NULL"
+        }
+      ],
+      "foreign_keys": [
+        {
+          "name": "contract_customers_id_fk_r",
+          "columns": "`customer_id`",
+          "target": "customers",
+          "target_columns": "`id`",
+          "policy": "ON DELETE RESTRICT ON UPDATE CASCADE"
+        },
+        {
+          "name": "fk_contract_offer",
+          "columns": "`commercial_offer_id`",
+          "target": "commercial_offers",
+          "target_columns": "`id`",
+          "policy": "ON DELETE RESTRICT ON UPDATE RESTRICT"
+        },
+        {
+          "name": "fk_contract_offer_customer",
+          "columns": "`commercial_offer_id`, `customer_id`",
+          "target": "commercial_offers",
+          "target_columns": "`id`, `customer_id`",
+          "policy": "ON DELETE RESTRICT ON UPDATE RESTRICT"
+        },
+        {
+          "name": "fk_contract_tender",
+          "columns": "`tender_id`",
+          "target": "tenders",
+          "target_columns": "`id`",
+          "policy": "ON DELETE RESTRICT ON UPDATE RESTRICT"
+        },
+        {
+          "name": "fk_contract_tender_customer",
+          "columns": "`tender_id`, `customer_id`",
+          "target": "tenders",
+          "target_columns": "`id`, `customers_id`",
+          "policy": "ON DELETE RESTRICT ON UPDATE RESTRICT"
+        },
+        {
+          "name": "fk_contracts_archived_by",
+          "columns": "`archived_by`",
+          "target": "users",
+          "target_columns": "`id`",
+          "policy": "ON DELETE SET NULL ON UPDATE RESTRICT"
+        },
+        {
+          "name": "fk_contracts_created_by",
+          "columns": "`created_by`",
+          "target": "users",
+          "target_columns": "`id`",
+          "policy": "ON DELETE SET NULL ON UPDATE RESTRICT"
+        },
+        {
+          "name": "fk_contracts_updated_by",
+          "columns": "`updated_by`",
+          "target": "users",
+          "target_columns": "`id`",
+          "policy": "ON DELETE SET NULL ON UPDATE RESTRICT"
+        }
+      ],
+      "constraints": [
+        "PRIMARY KEY (`id`)",
+        "UNIQUE KEY `uq_contract_customer_link` (`id`,`customer_id`)",
+        "KEY `contract_customers_id_fk` (`customer_id`)",
+        "KEY `idx_record_visibility` (`archived_at`,`record_state`,`id`)",
+        "KEY `fk_contracts_archived_by` (`archived_by`)",
+        "KEY `fk_contracts_created_by` (`created_by`)",
+        "KEY `fk_contracts_updated_by` (`updated_by`)",
+        "KEY `idx_dashboard_date` (`data_okonchaniya`)",
+        "KEY `fk_contract_tender_customer` (`tender_id`,`customer_id`)",
+        "KEY `fk_contract_offer_customer` (`commercial_offer_id`,`customer_id`)",
+        "CONSTRAINT `contract_customers_id_fk_r` FOREIGN KEY (`customer_id`) REFERENCES `customers` (`id`) ON DELETE RESTRICT ON UPDATE CASCADE",
+        "CONSTRAINT `fk_contract_offer` FOREIGN KEY (`commercial_offer_id`) REFERENCES `commercial_offers` (`id`) ON DELETE RESTRICT ON UPDATE RESTRICT",
+        "CONSTRAINT `fk_contract_offer_customer` FOREIGN KEY (`commercial_offer_id`, `customer_id`) REFERENCES `commercial_offers` (`id`, `customer_id`) ON DELETE RESTRICT ON UPDATE RESTRICT",
+        "CONSTRAINT `fk_contract_tender` FOREIGN KEY (`tender_id`) REFERENCES `tenders` (`id`) ON DELETE RESTRICT ON UPDATE RESTRICT",
+        "CONSTRAINT `fk_contract_tender_customer` FOREIGN KEY (`tender_id`, `customer_id`) REFERENCES `tenders` (`id`, `customers_id`) ON DELETE RESTRICT ON UPDATE RESTRICT",
+        "CONSTRAINT `fk_contracts_archived_by` FOREIGN KEY (`archived_by`) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE RESTRICT",
+        "CONSTRAINT `fk_contracts_created_by` FOREIGN KEY (`created_by`) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE RESTRICT",
+        "CONSTRAINT `fk_contracts_updated_by` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE RESTRICT",
+        "CONSTRAINT `chk_contract_cost` CHECK ((`stoimost_dogovora` >= 0))",
+        "CONSTRAINT `chk_contract_dates` CHECK ((`data_okonchaniya` >= `data_nachala`))"
+      ]
+    },
+    {
+      "name": "customers",
+      "purpose": "Организации и российские/иностранные/неизвестные реквизиты",
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT COMMENT 'ID ЗАПИСИ'"
+        },
+        {
+          "name": "polnoe_naimenovanie",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT 'ПОЛНОЕ НАИМЕНОВАНИЕ'"
+        },
+        {
+          "name": "inn",
+          "definition": "varchar(12) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT 'ИНН'"
+        },
+        {
+          "name": "ogrn",
+          "definition": "varchar(15) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT 'ОГРН'"
+        },
+        {
+          "name": "yuridicheskiy_adres",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT 'ЮРИДИЧЕСКИЙ АДРЕС'"
+        },
+        {
+          "name": "fio_rukovoditelya",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT 'ФИО РУКОВОДИТЕЛЯ'"
+        },
+        {
+          "name": "dolzhnost",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT 'ДОЛЖНОСТЬ'"
+        },
+        {
+          "name": "telefon",
+          "definition": "varchar(20) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT 'Телефон'"
+        },
+        {
+          "name": "email",
+          "definition": "varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT 'Email'"
+        },
+        {
+          "name": "primechanie",
+          "definition": "text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT 'Примечание'"
+        },
+        {
+          "name": "created_at",
+          "definition": "datetime NOT NULL DEFAULT CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "revision",
+          "definition": "bigint unsigned NOT NULL DEFAULT '1'"
+        },
+        {
+          "name": "record_state",
+          "definition": "enum('draft','active') COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'active'"
+        },
+        {
+          "name": "archived_at",
+          "definition": "datetime DEFAULT NULL"
+        },
+        {
+          "name": "archived_by",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "created_by",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "updated_by",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "updated_at",
+          "definition": "datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "identifier_mode",
+          "definition": "enum('ru','unknown','foreign') COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'ru'"
+        },
+        {
+          "name": "country_code",
+          "definition": "char(2) COLLATE utf8mb4_unicode_ci DEFAULT NULL"
+        },
+        {
+          "name": "foreign_registration_number",
+          "definition": "varchar(100) COLLATE utf8mb4_unicode_ci DEFAULT NULL"
+        }
+      ],
+      "foreign_keys": [
+        {
+          "name": "fk_customers_archived_by",
+          "columns": "`archived_by`",
+          "target": "users",
+          "target_columns": "`id`",
+          "policy": "ON DELETE SET NULL ON UPDATE RESTRICT"
+        },
+        {
+          "name": "fk_customers_created_by",
+          "columns": "`created_by`",
+          "target": "users",
+          "target_columns": "`id`",
+          "policy": "ON DELETE SET NULL ON UPDATE RESTRICT"
+        },
+        {
+          "name": "fk_customers_updated_by",
+          "columns": "`updated_by`",
+          "target": "users",
+          "target_columns": "`id`",
+          "policy": "ON DELETE SET NULL ON UPDATE RESTRICT"
+        }
+      ],
+      "constraints": [
+        "PRIMARY KEY (`id`)",
+        "UNIQUE KEY `unique_ogrn` (`ogrn`)",
+        "UNIQUE KEY `unique_inn` (`inn`)",
+        "KEY `idx_record_visibility` (`archived_at`,`record_state`,`id`)",
+        "KEY `fk_customers_archived_by` (`archived_by`)",
+        "KEY `fk_customers_created_by` (`created_by`)",
+        "KEY `fk_customers_updated_by` (`updated_by`)",
+        "KEY `idx_dashboard_date` (`created_at`)",
+        "CONSTRAINT `fk_customers_archived_by` FOREIGN KEY (`archived_by`) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE RESTRICT",
+        "CONSTRAINT `fk_customers_created_by` FOREIGN KEY (`created_by`) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE RESTRICT",
+        "CONSTRAINT `fk_customers_updated_by` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE RESTRICT"
+      ]
+    },
+    {
+      "name": "dict_rezultat",
+      "purpose": "Результаты, устойчивые коды и признак завершения",
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "name",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL"
+        },
+        {
+          "name": "is_active",
+          "definition": "tinyint(1) DEFAULT '1'"
+        },
+        {
+          "name": "sort_order",
+          "definition": "int DEFAULT '0'"
+        },
+        {
+          "name": "created_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "is_terminal",
+          "definition": "tinyint(1) NOT NULL DEFAULT '0'"
+        },
+        {
+          "name": "semantic_code",
+          "definition": "varchar(64) COLLATE utf8mb4_unicode_ci DEFAULT NULL"
+        }
+      ],
+      "foreign_keys": [],
+      "constraints": [
+        "PRIMARY KEY (`id`)",
+        "UNIQUE KEY `name` (`name`)",
+        "UNIQUE KEY `uq_semantic_code` (`semantic_code`)"
+      ]
+    },
+    {
+      "name": "dict_sposob_opredeleniya",
+      "purpose": "Способы определения победителя",
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "name",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL"
+        },
+        {
+          "name": "is_active",
+          "definition": "tinyint(1) DEFAULT '1'"
+        },
+        {
+          "name": "sort_order",
+          "definition": "int DEFAULT '0'"
+        },
+        {
+          "name": "created_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP"
+        }
+      ],
+      "foreign_keys": [],
+      "constraints": [
+        "PRIMARY KEY (`id`)",
+        "UNIQUE KEY `name` (`name`)"
+      ]
+    },
+    {
+      "name": "dict_status_zayavki",
+      "purpose": "Статусы заявки, устойчивые коды и признак завершения",
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "name",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL"
+        },
+        {
+          "name": "is_active",
+          "definition": "tinyint(1) DEFAULT '1'"
+        },
+        {
+          "name": "sort_order",
+          "definition": "int DEFAULT '0'"
+        },
+        {
+          "name": "created_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "is_terminal",
+          "definition": "tinyint(1) NOT NULL DEFAULT '0'"
+        },
+        {
+          "name": "semantic_code",
+          "definition": "varchar(64) COLLATE utf8mb4_unicode_ci DEFAULT NULL"
+        }
+      ],
+      "foreign_keys": [],
+      "constraints": [
+        "PRIMARY KEY (`id`)",
+        "UNIQUE KEY `name` (`name`)",
+        "UNIQUE KEY `uq_semantic_code` (`semantic_code`)"
+      ]
+    },
+    {
+      "name": "dict_tip_zakupki",
+      "purpose": "Виды закупок",
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "name",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL"
+        },
+        {
+          "name": "is_active",
+          "definition": "tinyint(1) DEFAULT '1'"
+        },
+        {
+          "name": "sort_order",
+          "definition": "int DEFAULT '0'"
+        },
+        {
+          "name": "created_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP"
+        }
+      ],
+      "foreign_keys": [],
+      "constraints": [
+        "PRIMARY KEY (`id`)",
+        "UNIQUE KEY `name` (`name`)"
+      ]
+    },
+    {
+      "name": "executors",
+      "purpose": "Профили сотрудников; отдельны от учётных записей",
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT COMMENT 'ID ИСПОЛНИТЕЛЯ'"
+        },
+        {
+          "name": "login_ispolnitelya",
+          "definition": "varchar(25) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT 'ЛОГИН ИСПОЛНИТЕЛЯ'"
+        },
+        {
+          "name": "parol_ispolnitelya",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT 'ПАРОЛЬ ИСПОЛНИТЕЛЯ'"
+        },
+        {
+          "name": "fio_ispolnitelya",
+          "definition": "varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT 'ФИО ИСПОЛНИТЕЛЯ'"
+        },
+        {
+          "name": "dolzhnost_ispolnitelya",
+          "definition": "varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT 'ДОЛЖНОСТЬ ИСПОЛНИТЕЛЯ'"
+        },
+        {
+          "name": "telefon",
+          "definition": "varchar(20) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT 'ТЕЛЕФОН ИСПОЛНИТЕЛЯ'"
+        },
+        {
+          "name": "email",
+          "definition": "varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT 'EMAIL ИСПОЛНИТЕЛЯ'"
+        },
+        {
+          "name": "status",
+          "definition": "enum('Работает','Не работает') CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL"
+        },
+        {
+          "name": "primechanie",
+          "definition": "text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT 'ПРИМЕЧАНИЕ'"
+        },
+        {
+          "name": "created_at",
+          "definition": "datetime NOT NULL DEFAULT CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "revision",
+          "definition": "bigint unsigned NOT NULL DEFAULT '1'"
+        },
+        {
+          "name": "record_state",
+          "definition": "enum('draft','active') COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'active'"
+        },
+        {
+          "name": "archived_at",
+          "definition": "datetime DEFAULT NULL"
+        },
+        {
+          "name": "archived_by",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "created_by",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "updated_by",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "updated_at",
+          "definition": "datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
+        }
+      ],
+      "foreign_keys": [
+        {
+          "name": "fk_executors_archived_by",
+          "columns": "`archived_by`",
+          "target": "users",
+          "target_columns": "`id`",
+          "policy": "ON DELETE SET NULL ON UPDATE RESTRICT"
+        },
+        {
+          "name": "fk_executors_created_by",
+          "columns": "`created_by`",
+          "target": "users",
+          "target_columns": "`id`",
+          "policy": "ON DELETE SET NULL ON UPDATE RESTRICT"
+        },
+        {
+          "name": "fk_executors_updated_by",
+          "columns": "`updated_by`",
+          "target": "users",
+          "target_columns": "`id`",
+          "policy": "ON DELETE SET NULL ON UPDATE RESTRICT"
+        }
+      ],
+      "constraints": [
+        "PRIMARY KEY (`id`)",
+        "UNIQUE KEY `unique_email` (`email`)",
+        "UNIQUE KEY `unique_login` (`login_ispolnitelya`)",
+        "KEY `idx_status` (`status`)",
+        "KEY `idx_record_visibility` (`archived_at`,`record_state`,`id`)",
+        "KEY `fk_executors_archived_by` (`archived_by`)",
+        "KEY `fk_executors_created_by` (`created_by`)",
+        "KEY `fk_executors_updated_by` (`updated_by`)",
+        "KEY `idx_dashboard_date` (`created_at`)",
+        "CONSTRAINT `fk_executors_archived_by` FOREIGN KEY (`archived_by`) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE RESTRICT",
+        "CONSTRAINT `fk_executors_created_by` FOREIGN KEY (`created_by`) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE RESTRICT",
+        "CONSTRAINT `fk_executors_updated_by` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE RESTRICT"
+      ]
+    },
+    {
+      "name": "responsible_persons",
+      "purpose": "Контактные лица и связь с организацией",
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT COMMENT 'ID ЗАПИСИ'"
+        },
+        {
+          "name": "fio_otvetstvennogo",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT 'ФИО ОТВЕТСТВЕННОГО'"
+        },
+        {
+          "name": "dolzhnost",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT 'ДОЛЖНОСТЬ'"
+        },
+        {
+          "name": "telefon",
+          "definition": "varchar(20) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT 'Телефон'"
+        },
+        {
+          "name": "email",
+          "definition": "varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT 'Email'"
+        },
+        {
+          "name": "primechanie",
+          "definition": "text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT 'Примечание'"
+        },
+        {
+          "name": "customer_id",
+          "definition": "int DEFAULT NULL COMMENT 'ID ЗАКАЗЧИКА'"
+        },
+        {
+          "name": "created_at",
+          "definition": "datetime NOT NULL DEFAULT CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "revision",
+          "definition": "bigint unsigned NOT NULL DEFAULT '1'"
+        },
+        {
+          "name": "record_state",
+          "definition": "enum('draft','active') COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'active'"
+        },
+        {
+          "name": "archived_at",
+          "definition": "datetime DEFAULT NULL"
+        },
+        {
+          "name": "archived_by",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "created_by",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "updated_by",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "updated_at",
+          "definition": "datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
+        }
+      ],
+      "foreign_keys": [
+        {
+          "name": "fk_responsible_persons_archived_by",
+          "columns": "`archived_by`",
+          "target": "users",
+          "target_columns": "`id`",
+          "policy": "ON DELETE SET NULL ON UPDATE RESTRICT"
+        },
+        {
+          "name": "fk_responsible_persons_created_by",
+          "columns": "`created_by`",
+          "target": "users",
+          "target_columns": "`id`",
+          "policy": "ON DELETE SET NULL ON UPDATE RESTRICT"
+        },
+        {
+          "name": "fk_responsible_persons_updated_by",
+          "columns": "`updated_by`",
+          "target": "users",
+          "target_columns": "`id`",
+          "policy": "ON DELETE SET NULL ON UPDATE RESTRICT"
+        },
+        {
+          "name": "responsible_persons_customers_id_fk_r",
+          "columns": "`customer_id`",
+          "target": "customers",
+          "target_columns": "`id`",
+          "policy": "ON DELETE RESTRICT ON UPDATE CASCADE"
+        }
+      ],
+      "constraints": [
+        "PRIMARY KEY (`id`)",
+        "KEY `responsible_persons_customers_id_fk` (`customer_id`)",
+        "KEY `idx_record_visibility` (`archived_at`,`record_state`,`id`)",
+        "KEY `fk_responsible_persons_archived_by` (`archived_by`)",
+        "KEY `fk_responsible_persons_created_by` (`created_by`)",
+        "KEY `fk_responsible_persons_updated_by` (`updated_by`)",
+        "CONSTRAINT `fk_responsible_persons_archived_by` FOREIGN KEY (`archived_by`) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE RESTRICT",
+        "CONSTRAINT `fk_responsible_persons_created_by` FOREIGN KEY (`created_by`) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE RESTRICT",
+        "CONSTRAINT `fk_responsible_persons_updated_by` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE RESTRICT",
+        "CONSTRAINT `responsible_persons_customers_id_fk_r` FOREIGN KEY (`customer_id`) REFERENCES `customers` (`id`) ON DELETE RESTRICT ON UPDATE CASCADE"
+      ]
+    },
+    {
+      "name": "seo_settings",
+      "purpose": "Заголовки и метаданные страниц",
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "page_key",
+          "definition": "varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL"
+        },
+        {
+          "name": "page_title",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL"
+        },
+        {
+          "name": "meta_description",
+          "definition": "text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci"
+        },
+        {
+          "name": "meta_keywords",
+          "definition": "text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci"
+        },
+        {
+          "name": "h1_heading",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL"
+        },
+        {
+          "name": "created_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "updated_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
+        }
+      ],
+      "foreign_keys": [],
+      "constraints": [
+        "PRIMARY KEY (`id`)",
+        "UNIQUE KEY `page_key` (`page_key`)"
+      ]
+    },
+    {
+      "name": "tenders",
+      "purpose": "Процедуры закупок, сроки, результаты и три группы документов",
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT COMMENT 'ID ТЕНДЕРА'"
+        },
+        {
+          "name": "executors_id",
+          "definition": "int DEFAULT NULL COMMENT 'ID ИСПОЛНИТЕЛЯ'"
+        },
+        {
+          "name": "tekhnicheskaya_dokumentatsiya",
+          "definition": "longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT 'ТЕХНИЧЕСКАЯ ДОКУМЕНТАЦИЯ'"
+        },
+        {
+          "name": "nomer_procedury",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT 'НОМЕР ПРОЦЕДУРЫ'"
+        },
+        {
+          "name": "obekt_zakupki",
+          "definition": "text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT 'ОБЪЕКТ ЗАКУПКИ'"
+        },
+        {
+          "name": "nachalnaya_cena_kontrakta",
+          "definition": "decimal(12,2) DEFAULT NULL COMMENT 'НАЧАЛЬНАЯ ЦЕНА КОНТРАКТА'"
+        },
+        {
+          "name": "tip_zakupki",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL"
+        },
+        {
+          "name": "status_zayavki",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL"
+        },
+        {
+          "name": "rezultat",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL"
+        },
+        {
+          "name": "sposob_opredeleniya_pobeditelya",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL"
+        },
+        {
+          "name": "data_okonchaniya_podachi_zayavok",
+          "definition": "datetime DEFAULT NULL COMMENT 'ДАТА ОКОНЧАНИЯ ПОДАЧИ ЗАЯВКИ'"
+        },
+        {
+          "name": "data_provedeniya_procedury_predlozheniy",
+          "definition": "datetime DEFAULT NULL"
+        },
+        {
+          "name": "data_podvedeniya_itogov",
+          "definition": "date DEFAULT NULL COMMENT 'ДАТА ПОДВЕДЕНИЯ ИТОГОВ'"
+        },
+        {
+          "name": "razmer_obespecheniya_zayavki",
+          "definition": "decimal(12,2) DEFAULT NULL COMMENT 'РАЗМЕР ОБЕСПЕЧЕНИЯ ЗАЯВКИ'"
+        },
+        {
+          "name": "razmer_obespecheniya_kontrakta",
+          "definition": "decimal(12,2) DEFAULT NULL COMMENT 'РАЗМЕР ОБЕСПЕЧЕНИЯ КОНТРАКТА'"
+        },
+        {
+          "name": "torgovaya_ploshchadka_id",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "ssylka_na_istochnik",
+          "definition": "text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT 'ССЫЛКА НА ИСТОЧНИК'"
+        },
+        {
+          "name": "dokumenty_podachi",
+          "definition": "longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT 'ДОКУМЕНТЫ ДЛЯ ПОДАЧИ'"
+        },
+        {
+          "name": "protokoly_podvedeniya_itogov",
+          "definition": "longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci"
+        },
+        {
+          "name": "customers_id",
+          "definition": "int DEFAULT NULL COMMENT 'ID ЗАКАЗЧИКА'"
+        },
+        {
+          "name": "primechanie",
+          "definition": "text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT 'ПРИМЕЧАНИЕ'"
+        },
+        {
+          "name": "created_at",
+          "definition": "datetime NOT NULL DEFAULT CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "revision",
+          "definition": "bigint unsigned NOT NULL DEFAULT '1'"
+        },
+        {
+          "name": "record_state",
+          "definition": "enum('draft','active') COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'active'"
+        },
+        {
+          "name": "archived_at",
+          "definition": "datetime DEFAULT NULL"
+        },
+        {
+          "name": "archived_by",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "created_by",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "updated_by",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "updated_at",
+          "definition": "datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "award_price",
+          "definition": "decimal(20,2) DEFAULT NULL"
+        },
+        {
+          "name": "winner_name",
+          "definition": "varchar(255) COLLATE utf8mb4_unicode_ci DEFAULT NULL"
+        },
+        {
+          "name": "actual_result_date",
+          "definition": "date DEFAULT NULL"
+        }
+      ],
+      "foreign_keys": [
+        {
+          "name": "fk_tenders_archived_by",
+          "columns": "`archived_by`",
+          "target": "users",
+          "target_columns": "`id`",
+          "policy": "ON DELETE SET NULL ON UPDATE RESTRICT"
+        },
+        {
+          "name": "fk_tenders_created_by",
+          "columns": "`created_by`",
+          "target": "users",
+          "target_columns": "`id`",
+          "policy": "ON DELETE SET NULL ON UPDATE RESTRICT"
+        },
+        {
+          "name": "fk_tenders_trade_platform",
+          "columns": "`torgovaya_ploshchadka_id`",
+          "target": "trade_platforms",
+          "target_columns": "`id`",
+          "policy": "ON DELETE SET NULL ON UPDATE CASCADE"
+        },
+        {
+          "name": "fk_tenders_updated_by",
+          "columns": "`updated_by`",
+          "target": "users",
+          "target_columns": "`id`",
+          "policy": "ON DELETE SET NULL ON UPDATE RESTRICT"
+        },
+        {
+          "name": "tenders_customers_id_fk_r",
+          "columns": "`customers_id`",
+          "target": "customers",
+          "target_columns": "`id`",
+          "policy": "ON DELETE RESTRICT ON UPDATE CASCADE"
+        },
+        {
+          "name": "tenders_executors_id_fk_r",
+          "columns": "`executors_id`",
+          "target": "executors",
+          "target_columns": "`id`",
+          "policy": "ON DELETE RESTRICT ON UPDATE CASCADE"
+        }
+      ],
+      "constraints": [
+        "PRIMARY KEY (`id`)",
+        "UNIQUE KEY `unique_nomer_procedury` (`nomer_procedury`)",
+        "UNIQUE KEY `uq_tenders_customer_link` (`id`,`customers_id`)",
+        "KEY `tenders_customers_id_fk` (`customers_id`)",
+        "KEY `tenders_executors_id_fk` (`executors_id`)",
+        "KEY `idx_status_zayavki` (`status_zayavki`)",
+        "KEY `idx_data_okonchaniya_podachi` (`data_okonchaniya_podachi_zayavok`)",
+        "KEY `fk_tenders_trade_platform` (`torgovaya_ploshchadka_id`)",
+        "KEY `idx_record_visibility` (`archived_at`,`record_state`,`id`)",
+        "KEY `fk_tenders_archived_by` (`archived_by`)",
+        "KEY `fk_tenders_created_by` (`created_by`)",
+        "KEY `fk_tenders_updated_by` (`updated_by`)",
+        "CONSTRAINT `fk_tenders_archived_by` FOREIGN KEY (`archived_by`) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE RESTRICT",
+        "CONSTRAINT `fk_tenders_created_by` FOREIGN KEY (`created_by`) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE RESTRICT",
+        "CONSTRAINT `fk_tenders_trade_platform` FOREIGN KEY (`torgovaya_ploshchadka_id`) REFERENCES `trade_platforms` (`id`) ON DELETE SET NULL ON UPDATE CASCADE",
+        "CONSTRAINT `fk_tenders_updated_by` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE RESTRICT",
+        "CONSTRAINT `tenders_customers_id_fk_r` FOREIGN KEY (`customers_id`) REFERENCES `customers` (`id`) ON DELETE RESTRICT ON UPDATE CASCADE",
+        "CONSTRAINT `tenders_executors_id_fk_r` FOREIGN KEY (`executors_id`) REFERENCES `executors` (`id`) ON DELETE RESTRICT ON UPDATE CASCADE",
+        "CONSTRAINT `chk_tender_cost` CHECK (((`nachalnaya_cena_kontrakta` >= 0) and (`razmer_obespecheniya_zayavki` >= 0) and (`razmer_obespecheniya_kontrakta` >= 0)))"
+      ]
+    },
+    {
+      "name": "trade_platforms",
+      "purpose": "Справочник торговых площадок",
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "name",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL"
+        },
+        {
+          "name": "is_active",
+          "definition": "tinyint(1) DEFAULT '1'"
+        },
+        {
+          "name": "sort_order",
+          "definition": "int DEFAULT '0'"
+        },
+        {
+          "name": "created_at",
+          "definition": "datetime NOT NULL DEFAULT CURRENT_TIMESTAMP"
+        }
+      ],
+      "foreign_keys": [],
+      "constraints": [
+        "PRIMARY KEY (`id`)"
+      ]
+    },
+    {
+      "name": "users",
+      "purpose": "Учётные записи, хеши паролей, роли и права действий",
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "executor_id",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "username",
+          "definition": "varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL"
+        },
+        {
+          "name": "password",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL"
+        },
+        {
+          "name": "role",
+          "definition": "enum('Администратор','Руководитель','Пользователь') CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'Пользователь'"
+        },
+        {
+          "name": "access_tenders",
+          "definition": "tinyint(1) DEFAULT '0'"
+        },
+        {
+          "name": "access_customers",
+          "definition": "tinyint(1) DEFAULT '0'"
+        },
+        {
+          "name": "access_executors",
+          "definition": "tinyint(1) DEFAULT '0'"
+        },
+        {
+          "name": "access_contracts",
+          "definition": "tinyint(1) DEFAULT '0'"
+        },
+        {
+          "name": "access_bank_guarantees",
+          "definition": "tinyint(1) DEFAULT '0'"
+        },
+        {
+          "name": "access_commercial_offers",
+          "definition": "tinyint(1) DEFAULT '0'"
+        },
+        {
+          "name": "is_active",
+          "definition": "tinyint(1) NOT NULL DEFAULT '1'"
+        },
+        {
+          "name": "created_at",
+          "definition": "datetime NOT NULL DEFAULT CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "updated_at",
+          "definition": "datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "access_tenders_write",
+          "definition": "tinyint(1) NOT NULL DEFAULT '0'"
+        },
+        {
+          "name": "access_tenders_delete",
+          "definition": "tinyint(1) NOT NULL DEFAULT '0'"
+        },
+        {
+          "name": "access_customers_write",
+          "definition": "tinyint(1) NOT NULL DEFAULT '0'"
+        },
+        {
+          "name": "access_customers_delete",
+          "definition": "tinyint(1) NOT NULL DEFAULT '0'"
+        },
+        {
+          "name": "access_executors_write",
+          "definition": "tinyint(1) NOT NULL DEFAULT '0'"
+        },
+        {
+          "name": "access_executors_delete",
+          "definition": "tinyint(1) NOT NULL DEFAULT '0'"
+        },
+        {
+          "name": "access_contracts_write",
+          "definition": "tinyint(1) NOT NULL DEFAULT '0'"
+        },
+        {
+          "name": "access_contracts_delete",
+          "definition": "tinyint(1) NOT NULL DEFAULT '0'"
+        },
+        {
+          "name": "access_bank_guarantees_write",
+          "definition": "tinyint(1) NOT NULL DEFAULT '0'"
+        },
+        {
+          "name": "access_bank_guarantees_delete",
+          "definition": "tinyint(1) NOT NULL DEFAULT '0'"
+        },
+        {
+          "name": "access_commercial_offers_write",
+          "definition": "tinyint(1) NOT NULL DEFAULT '0'"
+        },
+        {
+          "name": "access_commercial_offers_delete",
+          "definition": "tinyint(1) NOT NULL DEFAULT '0'"
+        },
+        {
+          "name": "is_read_only",
+          "definition": "tinyint(1) NOT NULL DEFAULT '0'"
+        },
+        {
+          "name": "revision",
+          "definition": "bigint unsigned NOT NULL DEFAULT '1'"
+        }
+      ],
+      "foreign_keys": [
+        {
+          "name": "users_ibfk_1",
+          "columns": "`executor_id`",
+          "target": "executors",
+          "target_columns": "`id`",
+          "policy": "ON DELETE SET NULL"
+        }
+      ],
+      "constraints": [
+        "PRIMARY KEY (`id`)",
+        "UNIQUE KEY `username` (`username`)",
+        "UNIQUE KEY `uq_users_executor` (`executor_id`)",
+        "KEY `executor_id` (`executor_id`)",
+        "KEY `is_active` (`is_active`)",
+        "KEY `role` (`role`)",
+        "CONSTRAINT `users_ibfk_1` FOREIGN KEY (`executor_id`) REFERENCES `executors` (`id`) ON DELETE SET NULL"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+/* ========================================
+   INSTRUCTION.CSS - Minimal Theme (Dark/Black Style)
+   Стили инструкции в темной теме
+   ======================================== */
+
+.instruction-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.instruction-header {
+    text-align: center;
+    margin-bottom: 3rem;
+    padding-bottom: 2rem;
+    border-bottom: 3px solid #333333;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+.instruction-header h1 {
+    font-size: 2.5rem;
+    color: #ffffff;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.instruction-header p {
+    font-size: 1.1rem;
+    color: #b0b0b0;
+    line-height: 1.6;
+}
+
+.step-card {
+    background: #1a1a1a;
+    border: 2px solid #404040;
+    border-left: 6px solid #666666;
+    border-radius: 8px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    transition: all 0.3s ease;
+}
+
+.step-card:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.7);
+    border-left-color: #888888;
+    background: #222222;
+}
+
+.step-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #333333 0%, #555555 100%);
+    color: #ffffff;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    border: 2px solid #666666;
+}
+
+.step-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.step-icon {
+    font-size: 1.8rem;
+}
+
+.step-description {
+    color: #cccccc;
+    font-size: 1rem;
+    line-height: 1.8;
+    margin-bottom: 1rem;
+}
+
+.step-description strong {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.step-fields {
+    background: #0f0f0f;
+    border: 2px solid #333333;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-top: 1rem;
+}
+
+.step-fields h4 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.step-fields ul {
+    margin: 0;
+    padding-left: 1.5rem;
+}
+
+.step-fields li {
+    color: #b0b0b0;
+    margin-bottom: 0.5rem;
+    line-height: 1.6;
+}
+
+.step-fields strong {
+    color: #e0e0e0;
+    font-weight: 600;
+}
+
+.step-action {
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 2px solid #333333;
+}
+
+.action-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.8rem 1.5rem;
+    background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);
+    color: #ffffff;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    border: 2px solid #555555;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.action-button:hover {
+    background: linear-gradient(135deg, #404040 0%, #2a2a2a 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.7);
+    border-color: #777777;
+}
+
+.flow-diagram {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    border: 3px solid #404040;
+    border-radius: 12px;
+    padding: 2rem;
+    margin: 3rem 0;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.5);
+}
+
+.flow-diagram h3 {
+    font-size: 1.3rem;
+    color: #ffffff;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+
+.flow-steps {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.flow-item {
+    background: #0f0f0f;
+    border: 2px solid #555555;
+    border-radius: 8px;
+    padding: 1rem 1.5rem;
+    font-weight: 600;
+    color: #ffffff;
+    min-width: 150px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.flow-arrow {
+    font-size: 2rem;
+    color: #666666;
+    font-weight: bold;
+}
+
+.note-box {
+    background: #1a1a1a;
+    border: 3px solid #555555;
+    border-left: 6px solid #777777;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin: 2rem 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.note-box h4 {
+    color: #ffffff;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.note-box p {
+    color: #b0b0b0;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .instruction-header h1 {
+        font-size: 2rem;
+    }
+    
+    .flow-steps {
+        flex-direction: column;
+    }
+    
+    .flow-arrow {
+        transform: rotate(90deg);
+    }
+    
+    .step-title {
+        font-size: 1.3rem;
+    }
+}
