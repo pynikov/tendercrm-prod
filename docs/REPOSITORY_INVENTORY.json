@@ -52,8 +52,8 @@
     },
     {
       "path": ".github/workflows/ci.yml",
-      "bytes": 6054,
-      "sha256": "8aa46f7bbc02bd4fa42574bfe95684fbe96df833e5af98d21fd7de2b76004836"
+      "bytes": 6129,
+      "sha256": "c18bed7d8cc30e553d7cd4bc5703b701368c2bfcb0ee6f48657cca30288f3eef"
     },
     {
       "path": ".github/workflows/documentation.yml",
@@ -447,8 +447,8 @@
     },
     {
       "path": "bin/docs-inventory.py",
-      "bytes": 6931,
-      "sha256": "87c5de2b3bea1404f6bf94bafb94c860554ee785305b9d58e1d9f85f3bc3977a"
+      "bytes": 7811,
+      "sha256": "df025210cf972f003d52a19a5d0921e50caf318171324ac94290a78fd1a8bf1b"
     },
     {
       "path": "bin/install.php",
@@ -1647,8 +1647,8 @@
     },
     {
       "path": "tests/release-build.py",
-      "bytes": 9844,
-      "sha256": "c0c0cba7e349365a254c42772f0b1be00d7e8ee12dae9e8019b5551ee91754bd"
+      "bytes": 11395,
+      "sha256": "6ee7140a1c81778feaa4ac278bfdd0f658a755e08cc38736a3607f3ad2120398"
     },
     {
       "path": "tests/restore.php",
