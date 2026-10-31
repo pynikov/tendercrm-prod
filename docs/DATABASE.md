@@ -1,9 +1,9 @@
-# База данных TenderCRM 0.4.0
+# 💾 База данных TenderCRM 0.4.0
 
 Источник — <a href="../database/schema.sql">database/schema.sql</a>. Это чистая структура, без данных рабочей системы. 16 таблиц; количество столбцов и определения ниже получены из SQL, не из демонстрационной базы.
 
 <table width="100%">
-<thead><tr><th align="left">Таблица</th><th align="left">Столбцов</th><th align="left">Назначение</th></tr></thead>
+<thead><tr><th align="left" width="320">Таблица</th><th align="left" width="100">Столбцов</th><th align="left" width="580">Назначение</th></tr></thead>
 <tbody>
 <tr><td><code>app_settings</code></td><td>4</td><td>Название, оформление и служебные настройки установки</td></tr>
 <tr><td><code>audit_events</code></td><td>11</td><td>История версий и действий; снимки до и после, автор и изменения</td></tr>
@@ -30,12 +30,12 @@
 
 
 <details>
-<summary><strong><code>app_settings</code> · 4 столбцов</strong></summary>
+<summary><strong>💾 <code>app_settings</code> · 4 столбцов</strong></summary>
 
 Название, оформление и служебные настройки установки
 
 <table width="100%">
-<thead><tr><th align="left">Столбец</th><th align="left">Точное определение SQL</th></tr></thead>
+<thead><tr><th align="left" width="330">Столбец</th><th align="left" width="670">Точное определение SQL</th></tr></thead>
 <tbody>
 <tr><td><code>id</code></td><td><code>int NOT NULL AUTO_INCREMENT</code></td></tr>
 <tr><td><code>key</code></td><td><code>varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL</code></td></tr>
@@ -45,7 +45,7 @@
 </table>
 
 <table width="100%">
-<thead><tr><th align="left">Ключи и ограничения</th></tr></thead>
+<thead><tr><th align="left" width="1000">Ключи и ограничения</th></tr></thead>
 <tbody>
 <tr><td><code>PRIMARY KEY (`id`)</code></td></tr>
 <tr><td><code>UNIQUE KEY `key` (`key`)</code></td></tr>
@@ -55,12 +55,12 @@
 </details>
 
 <details>
-<summary><strong><code>audit_events</code> · 11 столбцов</strong></summary>
+<summary><strong>💾 <code>audit_events</code> · 11 столбцов</strong></summary>
 
 История версий и действий; снимки до и после, автор и изменения
 
 <table width="100%">
-<thead><tr><th align="left">Столбец</th><th align="left">Точное определение SQL</th></tr></thead>
+<thead><tr><th align="left" width="330">Столбец</th><th align="left" width="670">Точное определение SQL</th></tr></thead>
 <tbody>
 <tr><td><code>id</code></td><td><code>bigint unsigned NOT NULL AUTO_INCREMENT</code></td></tr>
 <tr><td><code>actor_user_id</code></td><td><code>int DEFAULT NULL</code></td></tr>
@@ -77,7 +77,7 @@
 </table>
 
 <table width="100%">
-<thead><tr><th align="left">Ключи и ограничения</th></tr></thead>
+<thead><tr><th align="left" width="1000">Ключи и ограничения</th></tr></thead>
 <tbody>
 <tr><td><code>PRIMARY KEY (`id`)</code></td></tr>
 <tr><td><code>KEY `idx_audit_record` (`section`,`record_id`,`id`)</code></td></tr>
@@ -90,12 +90,12 @@
 </details>
 
 <details>
-<summary><strong><code>bank_guarantees</code> · 21 столбцов</strong></summary>
+<summary><strong>💾 <code>bank_guarantees</code> · 21 столбцов</strong></summary>
 
 Гарантии, вид обеспечения, сроки, суммы, заказчик и связанные сделки
 
 <table width="100%">
-<thead><tr><th align="left">Столбец</th><th align="left">Точное определение SQL</th></tr></thead>
+<thead><tr><th align="left" width="330">Столбец</th><th align="left" width="670">Точное определение SQL</th></tr></thead>
 <tbody>
 <tr><td><code>id</code></td><td><code>int NOT NULL AUTO_INCREMENT COMMENT &#x27;ID ЗАПИСИ&#x27;</code></td></tr>
 <tr><td><code>reestr_nomer</code></td><td><code>varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT &#x27;РЕЕСТРОВЫЙ НОМЕР&#x27;</code></td></tr>
@@ -122,7 +122,7 @@
 </table>
 
 <table width="100%">
-<thead><tr><th align="left">Ключи и ограничения</th></tr></thead>
+<thead><tr><th align="left" width="1000">Ключи и ограничения</th></tr></thead>
 <tbody>
 <tr><td><code>PRIMARY KEY (`id`)</code></td></tr>
 <tr><td><code>UNIQUE KEY `unique_reestr_nomer` (`reestr_nomer`)</code></td></tr>
@@ -151,12 +151,12 @@
 </details>
 
 <details>
-<summary><strong><code>commercial_offers</code> · 18 столбцов</strong></summary>
+<summary><strong>💾 <code>commercial_offers</code> · 18 столбцов</strong></summary>
 
 Предложения, сроки, результат, документы и необязательный тендер
 
 <table width="100%">
-<thead><tr><th align="left">Столбец</th><th align="left">Точное определение SQL</th></tr></thead>
+<thead><tr><th align="left" width="330">Столбец</th><th align="left" width="670">Точное определение SQL</th></tr></thead>
 <tbody>
 <tr><td><code>id</code></td><td><code>int NOT NULL AUTO_INCREMENT COMMENT &#x27;ID ЗАПИСИ&#x27;</code></td></tr>
 <tr><td><code>tema_predlozheniya</code></td><td><code>varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT &#x27;ТЕМА КОММЕРЧЕСКОГО ПРЕДЛОЖЕНИЯ&#x27;</code></td></tr>
@@ -180,7 +180,7 @@
 </table>
 
 <table width="100%">
-<thead><tr><th align="left">Ключи и ограничения</th></tr></thead>
+<thead><tr><th align="left" width="1000">Ключи и ограничения</th></tr></thead>
 <tbody>
 <tr><td><code>PRIMARY KEY (`id`)</code></td></tr>
 <tr><td><code>UNIQUE KEY `uq_offers_customer_link` (`id`,`customer_id`)</code></td></tr>
@@ -204,12 +204,12 @@
 </details>
 
 <details>
-<summary><strong><code>contracts</code> · 20 столбцов</strong></summary>
+<summary><strong>💾 <code>contracts</code> · 20 столбцов</strong></summary>
 
 Договоры, период действия, стоимость, заказчик, предложение и тендер
 
 <table width="100%">
-<thead><tr><th align="left">Столбец</th><th align="left">Точное определение SQL</th></tr></thead>
+<thead><tr><th align="left" width="330">Столбец</th><th align="left" width="670">Точное определение SQL</th></tr></thead>
 <tbody>
 <tr><td><code>id</code></td><td><code>int NOT NULL AUTO_INCREMENT COMMENT &#x27;ID ЗАПИСИ&#x27;</code></td></tr>
 <tr><td><code>predmet_dogovora</code></td><td><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT &#x27;ПРЕДМЕТ ДОГОВОРА&#x27;</code></td></tr>
@@ -235,7 +235,7 @@
 </table>
 
 <table width="100%">
-<thead><tr><th align="left">Ключи и ограничения</th></tr></thead>
+<thead><tr><th align="left" width="1000">Ключи и ограничения</th></tr></thead>
 <tbody>
 <tr><td><code>PRIMARY KEY (`id`)</code></td></tr>
 <tr><td><code>UNIQUE KEY `uq_contract_customer_link` (`id`,`customer_id`)</code></td></tr>
@@ -263,12 +263,12 @@
 </details>
 
 <details>
-<summary><strong><code>customers</code> · 21 столбцов</strong></summary>
+<summary><strong>💾 <code>customers</code> · 21 столбцов</strong></summary>
 
 Организации и российские/иностранные/неизвестные реквизиты
 
 <table width="100%">
-<thead><tr><th align="left">Столбец</th><th align="left">Точное определение SQL</th></tr></thead>
+<thead><tr><th align="left" width="330">Столбец</th><th align="left" width="670">Точное определение SQL</th></tr></thead>
 <tbody>
 <tr><td><code>id</code></td><td><code>int NOT NULL AUTO_INCREMENT COMMENT &#x27;ID ЗАПИСИ&#x27;</code></td></tr>
 <tr><td><code>polnoe_naimenovanie</code></td><td><code>varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT &#x27;ПОЛНОЕ НАИМЕНОВАНИЕ&#x27;</code></td></tr>
@@ -295,7 +295,7 @@
 </table>
 
 <table width="100%">
-<thead><tr><th align="left">Ключи и ограничения</th></tr></thead>
+<thead><tr><th align="left" width="1000">Ключи и ограничения</th></tr></thead>
 <tbody>
 <tr><td><code>PRIMARY KEY (`id`)</code></td></tr>
 <tr><td><code>UNIQUE KEY `unique_ogrn` (`ogrn`)</code></td></tr>
@@ -314,12 +314,12 @@
 </details>
 
 <details>
-<summary><strong><code>dict_rezultat</code> · 7 столбцов</strong></summary>
+<summary><strong>💾 <code>dict_rezultat</code> · 7 столбцов</strong></summary>
 
 Результаты, устойчивые коды и признак завершения
 
 <table width="100%">
-<thead><tr><th align="left">Столбец</th><th align="left">Точное определение SQL</th></tr></thead>
+<thead><tr><th align="left" width="330">Столбец</th><th align="left" width="670">Точное определение SQL</th></tr></thead>
 <tbody>
 <tr><td><code>id</code></td><td><code>int NOT NULL AUTO_INCREMENT</code></td></tr>
 <tr><td><code>name</code></td><td><code>varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL</code></td></tr>
@@ -332,7 +332,7 @@
 </table>
 
 <table width="100%">
-<thead><tr><th align="left">Ключи и ограничения</th></tr></thead>
+<thead><tr><th align="left" width="1000">Ключи и ограничения</th></tr></thead>
 <tbody>
 <tr><td><code>PRIMARY KEY (`id`)</code></td></tr>
 <tr><td><code>UNIQUE KEY `name` (`name`)</code></td></tr>
@@ -343,12 +343,12 @@
 </details>
 
 <details>
-<summary><strong><code>dict_sposob_opredeleniya</code> · 5 столбцов</strong></summary>
+<summary><strong>💾 <code>dict_sposob_opredeleniya</code> · 5 столбцов</strong></summary>
 
 Способы определения победителя
 
 <table width="100%">
-<thead><tr><th align="left">Столбец</th><th align="left">Точное определение SQL</th></tr></thead>
+<thead><tr><th align="left" width="330">Столбец</th><th align="left" width="670">Точное определение SQL</th></tr></thead>
 <tbody>
 <tr><td><code>id</code></td><td><code>int NOT NULL AUTO_INCREMENT</code></td></tr>
 <tr><td><code>name</code></td><td><code>varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL</code></td></tr>
@@ -359,7 +359,7 @@
 </table>
 
 <table width="100%">
-<thead><tr><th align="left">Ключи и ограничения</th></tr></thead>
+<thead><tr><th align="left" width="1000">Ключи и ограничения</th></tr></thead>
 <tbody>
 <tr><td><code>PRIMARY KEY (`id`)</code></td></tr>
 <tr><td><code>UNIQUE KEY `name` (`name`)</code></td></tr>
@@ -369,12 +369,12 @@
 </details>
 
 <details>
-<summary><strong><code>dict_status_zayavki</code> · 7 столбцов</strong></summary>
+<summary><strong>💾 <code>dict_status_zayavki</code> · 7 столбцов</strong></summary>
 
 Статусы заявки, устойчивые коды и признак завершения
 
 <table width="100%">
-<thead><tr><th align="left">Столбец</th><th align="left">Точное определение SQL</th></tr></thead>
+<thead><tr><th align="left" width="330">Столбец</th><th align="left" width="670">Точное определение SQL</th></tr></thead>
 <tbody>
 <tr><td><code>id</code></td><td><code>int NOT NULL AUTO_INCREMENT</code></td></tr>
 <tr><td><code>name</code></td><td><code>varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL</code></td></tr>
@@ -387,7 +387,7 @@
 </table>
 
 <table width="100%">
-<thead><tr><th align="left">Ключи и ограничения</th></tr></thead>
+<thead><tr><th align="left" width="1000">Ключи и ограничения</th></tr></thead>
 <tbody>
 <tr><td><code>PRIMARY KEY (`id`)</code></td></tr>
 <tr><td><code>UNIQUE KEY `name` (`name`)</code></td></tr>
@@ -398,12 +398,12 @@
 </details>
 
 <details>
-<summary><strong><code>dict_tip_zakupki</code> · 5 столбцов</strong></summary>
+<summary><strong>💾 <code>dict_tip_zakupki</code> · 5 столбцов</strong></summary>
 
 Виды закупок
 
 <table width="100%">
-<thead><tr><th align="left">Столбец</th><th align="left">Точное определение SQL</th></tr></thead>
+<thead><tr><th align="left" width="330">Столбец</th><th align="left" width="670">Точное определение SQL</th></tr></thead>
 <tbody>
 <tr><td><code>id</code></td><td><code>int NOT NULL AUTO_INCREMENT</code></td></tr>
 <tr><td><code>name</code></td><td><code>varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL</code></td></tr>
@@ -414,7 +414,7 @@
 </table>
 
 <table width="100%">
-<thead><tr><th align="left">Ключи и ограничения</th></tr></thead>
+<thead><tr><th align="left" width="1000">Ключи и ограничения</th></tr></thead>
 <tbody>
 <tr><td><code>PRIMARY KEY (`id`)</code></td></tr>
 <tr><td><code>UNIQUE KEY `name` (`name`)</code></td></tr>
@@ -424,12 +424,12 @@
 </details>
 
 <details>
-<summary><strong><code>executors</code> · 17 столбцов</strong></summary>
+<summary><strong>💾 <code>executors</code> · 17 столбцов</strong></summary>
 
 Профили сотрудников; отдельны от учётных записей
 
 <table width="100%">
-<thead><tr><th align="left">Столбец</th><th align="left">Точное определение SQL</th></tr></thead>
+<thead><tr><th align="left" width="330">Столбец</th><th align="left" width="670">Точное определение SQL</th></tr></thead>
 <tbody>
 <tr><td><code>id</code></td><td><code>int NOT NULL AUTO_INCREMENT COMMENT &#x27;ID ИСПОЛНИТЕЛЯ&#x27;</code></td></tr>
 <tr><td><code>login_ispolnitelya</code></td><td><code>varchar(25) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT &#x27;ЛОГИН ИСПОЛНИТЕЛЯ&#x27;</code></td></tr>
@@ -452,7 +452,7 @@
 </table>
 
 <table width="100%">
-<thead><tr><th align="left">Ключи и ограничения</th></tr></thead>
+<thead><tr><th align="left" width="1000">Ключи и ограничения</th></tr></thead>
 <tbody>
 <tr><td><code>PRIMARY KEY (`id`)</code></td></tr>
 <tr><td><code>UNIQUE KEY `unique_email` (`email`)</code></td></tr>
@@ -472,12 +472,12 @@
 </details>
 
 <details>
-<summary><strong><code>responsible_persons</code> · 15 столбцов</strong></summary>
+<summary><strong>💾 <code>responsible_persons</code> · 15 столбцов</strong></summary>
 
 Контактные лица и связь с организацией
 
 <table width="100%">
-<thead><tr><th align="left">Столбец</th><th align="left">Точное определение SQL</th></tr></thead>
+<thead><tr><th align="left" width="330">Столбец</th><th align="left" width="670">Точное определение SQL</th></tr></thead>
 <tbody>
 <tr><td><code>id</code></td><td><code>int NOT NULL AUTO_INCREMENT COMMENT &#x27;ID ЗАПИСИ&#x27;</code></td></tr>
 <tr><td><code>fio_otvetstvennogo</code></td><td><code>varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT &#x27;ФИО ОТВЕТСТВЕННОГО&#x27;</code></td></tr>
@@ -498,7 +498,7 @@
 </table>
 
 <table width="100%">
-<thead><tr><th align="left">Ключи и ограничения</th></tr></thead>
+<thead><tr><th align="left" width="1000">Ключи и ограничения</th></tr></thead>
 <tbody>
 <tr><td><code>PRIMARY KEY (`id`)</code></td></tr>
 <tr><td><code>KEY `responsible_persons_customers_id_fk` (`customer_id`)</code></td></tr>
@@ -516,12 +516,12 @@
 </details>
 
 <details>
-<summary><strong><code>seo_settings</code> · 8 столбцов</strong></summary>
+<summary><strong>💾 <code>seo_settings</code> · 8 столбцов</strong></summary>
 
 Заголовки и метаданные страниц
 
 <table width="100%">
-<thead><tr><th align="left">Столбец</th><th align="left">Точное определение SQL</th></tr></thead>
+<thead><tr><th align="left" width="330">Столбец</th><th align="left" width="670">Точное определение SQL</th></tr></thead>
 <tbody>
 <tr><td><code>id</code></td><td><code>int NOT NULL AUTO_INCREMENT</code></td></tr>
 <tr><td><code>page_key</code></td><td><code>varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL</code></td></tr>
@@ -535,7 +535,7 @@
 </table>
 
 <table width="100%">
-<thead><tr><th align="left">Ключи и ограничения</th></tr></thead>
+<thead><tr><th align="left" width="1000">Ключи и ограничения</th></tr></thead>
 <tbody>
 <tr><td><code>PRIMARY KEY (`id`)</code></td></tr>
 <tr><td><code>UNIQUE KEY `page_key` (`page_key`)</code></td></tr>
@@ -545,12 +545,12 @@
 </details>
 
 <details>
-<summary><strong><code>tenders</code> · 32 столбцов</strong></summary>
+<summary><strong>💾 <code>tenders</code> · 32 столбцов</strong></summary>
 
 Процедуры закупок, сроки, результаты и три группы документов
 
 <table width="100%">
-<thead><tr><th align="left">Столбец</th><th align="left">Точное определение SQL</th></tr></thead>
+<thead><tr><th align="left" width="330">Столбец</th><th align="left" width="670">Точное определение SQL</th></tr></thead>
 <tbody>
 <tr><td><code>id</code></td><td><code>int NOT NULL AUTO_INCREMENT COMMENT &#x27;ID ТЕНДЕРА&#x27;</code></td></tr>
 <tr><td><code>executors_id</code></td><td><code>int DEFAULT NULL COMMENT &#x27;ID ИСПОЛНИТЕЛЯ&#x27;</code></td></tr>
@@ -588,7 +588,7 @@
 </table>
 
 <table width="100%">
-<thead><tr><th align="left">Ключи и ограничения</th></tr></thead>
+<thead><tr><th align="left" width="1000">Ключи и ограничения</th></tr></thead>
 <tbody>
 <tr><td><code>PRIMARY KEY (`id`)</code></td></tr>
 <tr><td><code>UNIQUE KEY `unique_nomer_procedury` (`nomer_procedury`)</code></td></tr>
@@ -615,12 +615,12 @@
 </details>
 
 <details>
-<summary><strong><code>trade_platforms</code> · 5 столбцов</strong></summary>
+<summary><strong>💾 <code>trade_platforms</code> · 5 столбцов</strong></summary>
 
 Справочник торговых площадок
 
 <table width="100%">
-<thead><tr><th align="left">Столбец</th><th align="left">Точное определение SQL</th></tr></thead>
+<thead><tr><th align="left" width="330">Столбец</th><th align="left" width="670">Точное определение SQL</th></tr></thead>
 <tbody>
 <tr><td><code>id</code></td><td><code>int NOT NULL AUTO_INCREMENT</code></td></tr>
 <tr><td><code>name</code></td><td><code>varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL</code></td></tr>
@@ -631,7 +631,7 @@
 </table>
 
 <table width="100%">
-<thead><tr><th align="left">Ключи и ограничения</th></tr></thead>
+<thead><tr><th align="left" width="1000">Ключи и ограничения</th></tr></thead>
 <tbody>
 <tr><td><code>PRIMARY KEY (`id`)</code></td></tr>
 </tbody>
@@ -640,12 +640,12 @@
 </details>
 
 <details>
-<summary><strong><code>users</code> · 28 столбцов</strong></summary>
+<summary><strong>💾 <code>users</code> · 28 столбцов</strong></summary>
 
 Учётные записи, хеши паролей, роли и права действий
 
 <table width="100%">
-<thead><tr><th align="left">Столбец</th><th align="left">Точное определение SQL</th></tr></thead>
+<thead><tr><th align="left" width="330">Столбец</th><th align="left" width="670">Точное определение SQL</th></tr></thead>
 <tbody>
 <tr><td><code>id</code></td><td><code>int NOT NULL AUTO_INCREMENT</code></td></tr>
 <tr><td><code>executor_id</code></td><td><code>int DEFAULT NULL</code></td></tr>
@@ -679,7 +679,7 @@
 </table>
 
 <table width="100%">
-<thead><tr><th align="left">Ключи и ограничения</th></tr></thead>
+<thead><tr><th align="left" width="1000">Ключи и ограничения</th></tr></thead>
 <tbody>
 <tr><td><code>PRIMARY KEY (`id`)</code></td></tr>
 <tr><td><code>UNIQUE KEY `username` (`username`)</code></td></tr>

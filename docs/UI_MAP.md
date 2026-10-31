@@ -1,24 +1,26 @@
-# Карта интерфейса TenderCRM 0.4.0
+# 💻 Карта интерфейса TenderCRM 0.4.0
 
-В основной части приложения — 43 самостоятельных HTML-файла: 35 экранов семи реестров (список, создание, правка, карточка, печать), index/login/profile/instruction/settings/history и две формы пользователей. Восемь вкладок настроек — состояния одного settings.php, а не восемь независимых файлов. Канонические URL и физические точки входа различаются. Новый install.php добавляет одну точку входа и шесть последовательных состояний; ошибки выводятся общим helper, а не отдельными URL.
+В основной части приложения — 43 самостоятельных HTML-файла: 35 экранов семи реестров (список, создание, правка, карточка, печать), index/login/собственный профиль/instruction/settings/history и две формы пользователей. Восемь вкладок настроек — состояния одного settings.php, а не восемь независимых файлов. Канонические URL и физические точки входа различаются. Новый install.php добавляет одну точку входа и шесть последовательных состояний; ошибки выводятся общим helper, а не отдельными URL.
 
 <table width="100%">
-<thead><tr><th align="left">Раздел</th><th align="left">Список</th><th align="left">Создание</th><th align="left">Правка</th><th align="left">Карточка</th><th align="left">Печать</th></tr></thead>
+<thead><tr><th align="left" width="220">Раздел</th><th align="left" width="156">Список</th><th align="left" width="156">Создание</th><th align="left" width="156">Правка</th><th align="left" width="156">Карточка</th><th align="left" width="156">Печать</th></tr></thead>
 <tbody>
-<tr><td>Тендеры</td><td><a href="../tenders/index.php">index</a></td><td><a href="../tenders/create.php">create</a></td><td><a href="../tenders/edit.php">edit</a></td><td><a href="../tenders/card.php">card</a></td><td><a href="../tenders/card_print.php">card_print</a></td></tr>
-<tr><td>Заказчики</td><td><a href="../customers/index.php">index</a></td><td><a href="../customers/create.php">create</a></td><td><a href="../customers/edit.php">edit</a></td><td><a href="../customers/card.php">card</a></td><td><a href="../customers/card_print.php">card_print</a></td></tr>
-<tr><td>Ответственные</td><td><a href="../responsible_persons/index.php">index</a></td><td><a href="../responsible_persons/create.php">create</a></td><td><a href="../responsible_persons/edit.php">edit</a></td><td><a href="../responsible_persons/card.php">card</a></td><td><a href="../responsible_persons/card_print.php">card_print</a></td></tr>
-<tr><td>Сотрудники</td><td><a href="../executors/index.php">index</a></td><td><a href="../executors/create.php">create</a></td><td><a href="../executors/edit.php">edit</a></td><td><a href="../executors/card.php">card</a></td><td><a href="../executors/card_print.php">card_print</a></td></tr>
-<tr><td>Договоры</td><td><a href="../contracts/index.php">index</a></td><td><a href="../contracts/create.php">create</a></td><td><a href="../contracts/edit.php">edit</a></td><td><a href="../contracts/card.php">card</a></td><td><a href="../contracts/card_print.php">card_print</a></td></tr>
-<tr><td>Банковские гарантии</td><td><a href="../bank_guarantees/index.php">index</a></td><td><a href="../bank_guarantees/create.php">create</a></td><td><a href="../bank_guarantees/edit.php">edit</a></td><td><a href="../bank_guarantees/card.php">card</a></td><td><a href="../bank_guarantees/card_print.php">card_print</a></td></tr>
-<tr><td>Коммерческие предложения</td><td><a href="../commercial_offers/index.php">index</a></td><td><a href="../commercial_offers/create.php">create</a></td><td><a href="../commercial_offers/edit.php">edit</a></td><td><a href="../commercial_offers/card.php">card</a></td><td><a href="../commercial_offers/card_print.php">card_print</a></td></tr>
+<tr><td>Тендеры</td><td><a href="../tenders/index.php">Список</a></td><td><a href="../tenders/create.php">Новая запись</a></td><td><a href="../tenders/edit.php">Изменить</a></td><td><a href="../tenders/card.php">Карточка</a></td><td><a href="../tenders/card_print.php">Печать</a></td></tr>
+<tr><td>Заказчики</td><td><a href="../customers/index.php">Список</a></td><td><a href="../customers/create.php">Новая запись</a></td><td><a href="../customers/edit.php">Изменить</a></td><td><a href="../customers/card.php">Карточка</a></td><td><a href="../customers/card_print.php">Печать</a></td></tr>
+<tr><td>Ответственные</td><td><a href="../responsible_persons/index.php">Список</a></td><td><a href="../responsible_persons/create.php">Новая запись</a></td><td><a href="../responsible_persons/edit.php">Изменить</a></td><td><a href="../responsible_persons/card.php">Карточка</a></td><td><a href="../responsible_persons/card_print.php">Печать</a></td></tr>
+<tr><td>Сотрудники</td><td><a href="../executors/index.php">Список</a></td><td><a href="../executors/create.php">Новая запись</a></td><td><a href="../executors/edit.php">Изменить</a></td><td><a href="../executors/card.php">Карточка</a></td><td><a href="../executors/card_print.php">Печать</a></td></tr>
+<tr><td>Договоры</td><td><a href="../contracts/index.php">Список</a></td><td><a href="../contracts/create.php">Новая запись</a></td><td><a href="../contracts/edit.php">Изменить</a></td><td><a href="../contracts/card.php">Карточка</a></td><td><a href="../contracts/card_print.php">Печать</a></td></tr>
+<tr><td>Банковские гарантии</td><td><a href="../bank_guarantees/index.php">Список</a></td><td><a href="../bank_guarantees/create.php">Новая запись</a></td><td><a href="../bank_guarantees/edit.php">Изменить</a></td><td><a href="../bank_guarantees/card.php">Карточка</a></td><td><a href="../bank_guarantees/card_print.php">Печать</a></td></tr>
+<tr><td>Коммерческие предложения</td><td><a href="../commercial_offers/index.php">Список</a></td><td><a href="../commercial_offers/create.php">Новая запись</a></td><td><a href="../commercial_offers/edit.php">Изменить</a></td><td><a href="../commercial_offers/card.php">Карточка</a></td><td><a href="../commercial_offers/card_print.php">Печать</a></td></tr>
 </tbody>
 </table>
 
-## Основные сценарии
+Подробное объяснение действий и связей между разделами дано в [руководстве по рабочим сценариям](WORKFLOWS.md). Ниже перечислены именно экраны и состояния, а не только пункты меню.
+
+## 💻 Основные сценарии
 
 <table width="100%">
-<thead><tr><th align="left">Сценарий</th><th align="left">Что видно и что проверяет сервер</th></tr></thead>
+<thead><tr><th align="left" width="330">Сценарий</th><th align="left" width="670">Что видно и что проверяет сервер</th></tr></thead>
 <tbody>
 <tr><td>Запись → черновик → рабочая</td><td>Минимальное поле идентификации, сохранение неизвестных значений как NULL, строгая полнота при публикации</td></tr>
 <tr><td>Предложение → тендер → договор → гарантия</td><td>Необязательные согласованные связи, общий заказчик; создание из карточки передаёт только разрешённые данные</td></tr>
@@ -31,10 +33,10 @@
 </tbody>
 </table>
 
-## Восемь вкладок настроек
+## 💻 Восемь вкладок настроек
 
 <table width="100%">
-<thead><tr><th align="left">URL</th><th align="left">Назначение</th><th align="left">Представление</th></tr></thead>
+<thead><tr><th align="left" width="250">URL</th><th align="left" width="450">Назначение</th><th align="left" width="300">Представление</th></tr></thead>
 <tbody>
 <tr><td><code>/settings.php?tab=users</code></td><td>Учётные записи</td><td><a href="../settings/tab_users.php">settings/tab_users.php</a></td></tr>
 <tr><td><code>/settings.php?tab=permissions</code></td><td>Файлы и хранилище</td><td><a href="../settings/tab_permissions.php">settings/tab_permissions.php</a></td></tr>
@@ -47,10 +49,10 @@
 </tbody>
 </table>
 
-## Остальные экраны и состояния
+## 💻 Остальные экраны и состояния
 
 <table width="100%">
-<thead><tr><th align="left">Экран</th><th align="left">Состояния / элементы</th></tr></thead>
+<thead><tr><th align="left" width="330">Экран</th><th align="left" width="670">Состояния / элементы</th></tr></thead>
 <tbody>
 <tr><td>Вход /</td><td>Пустая форма, неверные данные, ограничение частоты, баннер публичной демонстрации и роли</td></tr>
 <tr><td>Главная /index.php</td><td>Счётчики, сроки трёх групп, последние изменения, до шести графиков и 72 месячных переходов при полном наборе прав</td></tr>
@@ -60,7 +62,7 @@
 <tr><td>Инструкция /instruction.php</td><td>Сценарии работы и ограничения</td></tr>
 <tr><td>Установщик /install.php</td><td>Начало → Проверка → База данных → Ваш доступ → Подтверждение → Готово</td></tr>
 <tr><td>Ошибки /app/view_helpers.php</td><td>400/403/404/409/422/503 в зависимости от запроса; HTML и JSON не смешиваются</td></tr>
-<tr><td>Общие include</td><td>header/footer, пагинация, workflow fields, semantic cards, safe-return и ошибки; не самостоятельные страницы</td></tr>
+<tr><td>Общие подключаемые компоненты</td><td>шапка и подвал страниц, пагинация, связанные поля, карточки, безопасные адреса возврата и ошибки; не самостоятельные страницы</td></tr>
 </tbody>
 </table>
 
@@ -69,9 +71,9 @@
 [Полные HTTP действия](ROUTES.md) · [Реестр снимков](SCREENSHOTS.md) · [К README](../README.md#screens)
 
 
-<details><summary><strong>Все 43 физических HTML-точки входа</strong></summary>
+<details><summary><strong>💻 Все 43 физических HTML-точки входа</strong></summary>
 
-<table width="100%"><thead><tr><th align="left">Исходник</th><th align="left">Экран</th><th align="left">URL / состояние</th></tr></thead><tbody>
+<table width="100%"><thead><tr><th align="left" width="250">Исходник</th><th align="left" width="450">Экран</th><th align="left" width="300">URL / состояние</th></tr></thead><tbody>
 <tr><td><a href="../tenders/index.php"><code>tenders/index.php</code></a></td><td>Тендеры · Реестр</td><td><code>/tenders/index.php</code></td></tr>
 <tr><td><a href="../tenders/create.php"><code>tenders/create.php</code></a></td><td>Тендеры · Создание</td><td><code>/tenders/create.php</code></td></tr>
 <tr><td><a href="../tenders/edit.php"><code>tenders/edit.php</code></a></td><td>Тендеры · Редактирование</td><td><code>/tenders/edit.php?id={id}</code></td></tr>
@@ -119,4 +121,4 @@
 
 </details>
 
-[Машинная карта 43 файлов и дополнительных состояний](UI_SCREENS.json). Внутренние include, JSON, actions и CLI отдельно классифицированы в ROUTE_CATALOG.json; их не прибавляют к числу HTML-экранов.
+[Машинная карта 43 файлов и дополнительных состояний](UI_SCREENS.json). Общие компоненты, JSON-ответы, изменяющие действия и команды отдельно классифицированы в ROUTE_CATALOG.json; их не прибавляют к числу HTML-экранов.

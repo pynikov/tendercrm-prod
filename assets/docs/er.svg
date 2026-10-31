@@ -1,1 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="850" viewBox="0 0 1000 850" role="img" aria-labelledby="title desc"><title id="title">TenderCRM · основные связи данных</title><desc id="desc">TenderCRM · основные связи данных. Подробная текстовая расшифровка доступна в документации TenderCRM.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#8b641e"/></marker></defs><rect width="100%" height="100%" rx="20" fill="#f4f7fb"/><text x="36" y="49" fill="#243247" font-size="28" font-family="system-ui,sans-serif" font-weight="700">TenderCRM · основные связи данных</text><rect x="32" y="85" width="450" height="95" rx="12" fill="#ffffff" stroke="#cad5e3"/><text x="52" y="121" font-family="system-ui,sans-serif" font-size="24" font-weight="650" fill="#243247">customers</text><text x="52" y="155" font-family="system-ui,sans-serif" font-size="21" fill="#526278">Заказчик</text><rect x="518" y="85" width="450" height="95" rx="12" fill="#ffffff" stroke="#cad5e3"/><text x="538" y="121" font-family="system-ui,sans-serif" font-size="24" font-weight="650" fill="#243247">users ⇄ executors</text><text x="538" y="155" font-family="system-ui,sans-serif" font-size="21" fill="#526278">Аккаунт отдельно от профиля</text><path d="M254 180L254 220" stroke="#8b641e" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/><rect x="32" y="225" width="450" height="100" rx="12" fill="#ffffff" stroke="#cad5e3"/><text x="52" y="261" font-family="system-ui,sans-serif" font-size="24" font-weight="650" fill="#243247">responsible_persons</text><text x="52" y="295" font-family="system-ui,sans-serif" font-size="21" fill="#526278">Ответственные организации</text><rect x="518" y="225" width="450" height="100" rx="12" fill="#ffffff" stroke="#cad5e3"/><text x="538" y="261" font-family="system-ui,sans-serif" font-size="24" font-weight="650" fill="#243247">tenders</text><text x="538" y="295" font-family="system-ui,sans-serif" font-size="21" fill="#526278">Заказчик, сотрудник, площадка</text><path d="M742 325L742 362" stroke="#8b641e" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/><rect x="518" y="367" width="450" height="100" rx="12" fill="#ffffff" stroke="#cad5e3"/><text x="538" y="403" font-family="system-ui,sans-serif" font-size="24" font-weight="650" fill="#243247">commercial_offers</text><text x="538" y="437" font-family="system-ui,sans-serif" font-size="21" fill="#526278">Предложение; tender_id optional</text><path d="M742 467L742 505" stroke="#8b641e" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/><rect x="518" y="510" width="450" height="100" rx="12" fill="#ffffff" stroke="#cad5e3"/><text x="538" y="546" font-family="system-ui,sans-serif" font-size="24" font-weight="650" fill="#243247">contracts</text><text x="538" y="580" font-family="system-ui,sans-serif" font-size="21" fill="#526278">Тендер / предложение optional</text><path d="M742 610L742 647" stroke="#8b641e" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/><rect x="518" y="652" width="450" height="100" rx="12" fill="#ffffff" stroke="#cad5e3"/><text x="538" y="688" font-family="system-ui,sans-serif" font-size="24" font-weight="650" fill="#243247">bank_guarantees</text><text x="538" y="722" font-family="system-ui,sans-serif" font-size="21" fill="#526278">Тендер / договор, общий заказчик</text><rect x="32" y="367" width="450" height="140" rx="12" fill="#ffffff" stroke="#cad5e3"/><text x="52" y="403" font-family="system-ui,sans-serif" font-size="24" font-weight="650" fill="#243247">Пять справочников</text><text x="52" y="437" font-family="system-ui,sans-serif" font-size="21" fill="#526278">trade_platforms — реальный FK</text><text x="52" y="467" font-family="system-ui,sans-serif" font-size="21" fill="#526278">Статус/тип/результат — текст</text><rect x="32" y="540" width="450" height="140" rx="12" fill="#ffffff" stroke="#cad5e3"/><text x="52" y="576" font-family="system-ui,sans-serif" font-size="24" font-weight="650" fill="#243247">audit_events</text><text x="52" y="610" font-family="system-ui,sans-serif" font-size="21" fill="#526278">История: section + record_id</text><text x="52" y="640" font-family="system-ui,sans-serif" font-size="21" fill="#526278">Логическая полиморфная связь</text><text x="36" y="808" font-size="21" font-family="system-ui,sans-serif" fill="#526278">Обзор не заменяет полный каталог: все 16 таблиц — docs/DATABASE.md</text><path d="M482 145H500V275H518" stroke="#8b641e" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/><path d="M742 180V220" stroke="#8b641e" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">TenderCRM · основные связи данных</title><desc id="desc">9 основных таблиц · полный каталог всех 16 таблиц и связей приведён в документации</desc>
+<rect width="1200" height="900" rx="22" fill="#F4F8FC"/>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#087B83"/></marker></defs>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#073365">
+<text x="40" y="53" font-size="32" font-weight="700">TenderCRM · основные связи данных</text>
+<text x="40" y="86" font-size="17" fill="#456277">9 основных таблиц · полный каталог всех 16 таблиц и связей приведён в документации</text>
+<rect x="40" y="130" width="330" height="110" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="58" y="163" font-size="20" font-weight="700">customers</text>
+<text x="58" y="191" font-size="17" fill="#385B70">Заказчики и реквизиты</text>
+<rect x="435" y="130" width="330" height="110" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="453" y="163" font-size="20" font-weight="700">executors</text>
+<text x="453" y="191" font-size="17" fill="#385B70">Профили сотрудников</text>
+<rect x="830" y="130" width="330" height="110" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="848" y="163" font-size="20" font-weight="700">users</text>
+<text x="848" y="191" font-size="17" fill="#385B70">Учётные записи и права</text>
+<rect x="40" y="315" width="330" height="110" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="58" y="348" font-size="20" font-weight="700">responsible_persons</text>
+<text x="58" y="376" font-size="17" fill="#385B70">Ответственные заказчиков</text>
+<rect x="435" y="315" width="330" height="110" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="453" y="348" font-size="20" font-weight="700">tenders</text>
+<text x="453" y="376" font-size="17" fill="#385B70">Тендеры и торговые площадки</text>
+<rect x="830" y="315" width="330" height="110" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="848" y="348" font-size="20" font-weight="700">commercial_offers</text>
+<text x="848" y="376" font-size="17" fill="#385B70">Предложения заказчика</text>
+<rect x="40" y="500" width="330" height="110" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="58" y="533" font-size="20" font-weight="700">audit_events</text>
+<text x="58" y="561" font-size="17" fill="#385B70">Автор, версии и снимки записи</text>
+<rect x="435" y="500" width="330" height="110" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="453" y="533" font-size="20" font-weight="700">bank_guarantees</text>
+<text x="453" y="561" font-size="17" fill="#385B70">Гарантии заявки или исполнения</text>
+<rect x="830" y="500" width="330" height="110" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="848" y="533" font-size="20" font-weight="700">contracts</text>
+<text x="848" y="561" font-size="17" fill="#385B70">Договоры с заказчиком</text>
+<text x="848" y="584" font-size="17" fill="#385B70">Самостоятельные и связанные</text>
+<path d="M205 242 V312" fill="none" stroke="#087B83" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M600 242 V312" fill="none" stroke="#087B83" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M768 185 H828" fill="none" stroke="#087B83" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M372 185 H400 V288 H600 V312" fill="none" stroke="#087B83" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M767 370 H827" fill="none" stroke="#087B83" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M995 427 V497" fill="none" stroke="#087B83" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M828 555 H768" fill="none" stroke="#087B83" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M600 427 V497" fill="none" stroke="#087B83" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M995 612 V646 H205 V612" fill="none" stroke="#087B83" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="40" y="695" width="1120" height="100" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="58" y="728" font-size="20" font-weight="700">Ещё 7 таблиц: справочники и настройки</text>
+<text x="58" y="756" font-size="17" fill="#385B70">trade_platforms · dict_tip_zakupki · dict_status_zayavki · dict_rezultat · dict_sposob_opredeleniya</text>
+<text x="58" y="779" font-size="17" fill="#385B70">app_settings · seo_settings</text>
+<text x="40" y="839" font-size="17" fill="#385B70">Стрелки показывают основные связи; пунктир — логическую привязку истории к записям.</text>
+<text x="40" y="867" font-size="17" fill="#385B70">Составные ключи сохраняют общего заказчика. Документы хранятся отдельно от строк базы данных.</text>
+</g></svg>

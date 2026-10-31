@@ -1,46 +1,48 @@
 # Структура TenderCRM 0.4.0
 
-Источник чисел — публичное исходное дерево. Корень приведён отдельной строкой и не входит в число каталогов. Исключены .git, установленные зависимости, рабочие хранилища и приватные тестовые файлы. Архив для хостинга имеет отдельный состав.
+В таблице перечислены все каталоги публичного состава и корень. Количества в таблице — прямые: только файлы и папки непосредственно в указанном каталоге. На схеме и в машинном реестре отдельно приведены рекурсивные количества по всему поддереву.
 
-**Файлы: 385 · Каталоги: 31 · Строки реестра с корнем: 32.**
+<p><strong>Файлы: 388 · Каталоги: 31 · Строки с корнем: 32.</strong></p>
 
 Источник: ветка `main`, состав выпуска 0.4.0. Точное соответствие Git-индексу проверяет сборщик.
 
-SHA256 и размер самого REPOSITORY_INVENTORY.json и RELEASE-MANIFEST.json намеренно равны null: иначе возникает самоссылка. Эти файлы входят в количества, если существуют. Сборщик отдельно проверяет реестр выпуска и SHA-256 готового ZIP.
+[Назначение каждого файла](FILE_CATALOG.md) · [Полный машинный реестр](REPOSITORY_INVENTORY.json) · [К README](../README.md#structure)
 
-<table width="100%"><thead><tr><th align="left">Каталог</th><th>Файлы прямо</th><th>Подкаталоги прямо</th><th>Файлы рекурсивно</th><th>Подкаталоги рекурсивно</th></tr></thead><tbody>
-<tr><td><code>.</code></td><td>42</td><td>20</td><td>385</td><td>31</td></tr>
-<tr><td><code>.github</code></td><td>0</td><td>1</td><td>2</td><td>1</td></tr>
-<tr><td><code>.github/workflows</code></td><td>2</td><td>0</td><td>2</td><td>0</td></tr>
-<tr><td><code>app</code></td><td>18</td><td>0</td><td>18</td><td>0</td></tr>
-<tr><td><code>assets</code></td><td>17</td><td>1</td><td>38</td><td>2</td></tr>
-<tr><td><code>assets/docs</code></td><td>6</td><td>1</td><td>21</td><td>1</td></tr>
-<tr><td><code>assets/docs/technology-logos</code></td><td>15</td><td>0</td><td>15</td><td>0</td></tr>
-<tr><td><code>bank_guarantees</code></td><td>8</td><td>0</td><td>8</td><td>0</td></tr>
-<tr><td><code>bin</code></td><td>4</td><td>0</td><td>4</td><td>0</td></tr>
-<tr><td><code>commercial_offers</code></td><td>8</td><td>0</td><td>8</td><td>0</td></tr>
-<tr><td><code>contracts</code></td><td>8</td><td>0</td><td>8</td><td>0</td></tr>
-<tr><td><code>customers</code></td><td>7</td><td>0</td><td>7</td><td>0</td></tr>
-<tr><td><code>database</code></td><td>1</td><td>1</td><td>2</td><td>1</td></tr>
-<tr><td><code>database/migrations</code></td><td>1</td><td>0</td><td>1</td><td>0</td></tr>
-<tr><td><code>deploy</code></td><td>8</td><td>0</td><td>8</td><td>0</td></tr>
-<tr><td><code>docs</code></td><td>29</td><td>0</td><td>29</td><td>0</td></tr>
-<tr><td><code>executors</code></td><td>7</td><td>0</td><td>7</td><td>0</td></tr>
-<tr><td><code>resources</code></td><td>4</td><td>0</td><td>4</td><td>0</td></tr>
-<tr><td><code>responsible_persons</code></td><td>7</td><td>0</td><td>7</td><td>0</td></tr>
-<tr><td><code>screenshots</code></td><td>0</td><td>1</td><td>54</td><td>4</td></tr>
-<tr><td><code>screenshots/0.4.0</code></td><td>0</td><td>2</td><td>54</td><td>3</td></tr>
-<tr><td><code>screenshots/0.4.0/application</code></td><td>12</td><td>1</td><td>41</td><td>1</td></tr>
-<tr><td><code>screenshots/0.4.0/application/catalog</code></td><td>29</td><td>0</td><td>29</td><td>0</td></tr>
-<tr><td><code>screenshots/0.4.0/installer</code></td><td>13</td><td>0</td><td>13</td><td>0</td></tr>
-<tr><td><code>settings</code></td><td>14</td><td>0</td><td>14</td><td>0</td></tr>
-<tr><td><code>tenders</code></td><td>9</td><td>0</td><td>9</td><td>0</td></tr>
-<tr><td><code>tests</code></td><td>55</td><td>1</td><td>80</td><td>1</td></tr>
-<tr><td><code>tests/e2e</code></td><td>25</td><td>0</td><td>25</td><td>0</td></tr>
-<tr><td><code>themes</code></td><td>0</td><td>2</td><td>32</td><td>2</td></tr>
-<tr><td><code>themes/default</code></td><td>16</td><td>0</td><td>16</td><td>0</td></tr>
-<tr><td><code>themes/minimal</code></td><td>16</td><td>0</td><td>16</td><td>0</td></tr>
-<tr><td><code>users</code></td><td>4</td><td>0</td><td>4</td><td>0</td></tr>
+<table width="100%"><thead><tr><th align="left" width="300">Каталог</th><th align="left" width="560">Назначение</th><th align="left" width="80">Файлы напрямую</th><th align="left" width="80">Папки напрямую</th></tr></thead><tbody>
+<tr><td><code>.</code></td><td>Корневые страницы, общая настройка, установка и документы выпуска.</td><td>42</td><td>20</td></tr>
+<tr><td><code>.github/</code></td><td>Автоматические проверки репозитория на GitHub.</td><td>0</td><td>1</td></tr>
+<tr><td><code>.github/workflows/</code></td><td>Сценарии CI: PHP, базы данных, браузер, документация и сборка.</td><td>2</td><td>0</td></tr>
+<tr><td><code>app/</code></td><td>Общие компоненты приложения: доступ, данные, история, установка и представление.</td><td>18</td><td>0</td></tr>
+<tr><td><code>assets/</code></td><td>Локальные стили и браузерные сценарии приложения.</td><td>17</td><td>1</td></tr>
+<tr><td><code>assets/docs/</code></td><td>Векторные схемы и фирменный знак для документации.</td><td>6</td><td>1</td></tr>
+<tr><td><code>assets/docs/technology-logos/</code></td><td>Оригинальные логотипы технологий, лицензия и источники.</td><td>15</td><td>0</td></tr>
+<tr><td><code>bank_guarantees/</code></td><td>Раздел «Банковские гарантии»: реестр, формы, карточка, печать и архивирование.</td><td>8</td><td>0</td></tr>
+<tr><td><code>bin/</code></td><td>Инструменты установки, миграции, инвентаризации и сборки выпуска.</td><td>4</td><td>0</td></tr>
+<tr><td><code>commercial_offers/</code></td><td>Раздел «Коммерческие предложения»: реестр, формы, карточка, печать и архивирование.</td><td>8</td><td>0</td></tr>
+<tr><td><code>contracts/</code></td><td>Раздел «Договоры»: реестр, формы, карточка, печать и архивирование.</td><td>8</td><td>0</td></tr>
+<tr><td><code>customers/</code></td><td>Раздел «Заказчики»: реестр, формы, карточка, печать и архивирование.</td><td>7</td><td>0</td></tr>
+<tr><td><code>database/</code></td><td>Начальная структура базы данных без рабочих записей.</td><td>1</td><td>1</td></tr>
+<tr><td><code>database/migrations/</code></td><td>Контролируемое обновление структуры существующей базы.</td><td>1</td><td>0</td></tr>
+<tr><td><code>deploy/</code></td><td>Примеры веб-сервера, PHP-FPM и эксплуатационного монитора.</td><td>8</td><td>0</td></tr>
+<tr><td><code>docs/</code></td><td>Руководства, полные каталоги и подтверждения проверок.</td><td>32</td><td>0</td></tr>
+<tr><td><code>executors/</code></td><td>Раздел «Сотрудники»: реестр, формы, карточка, печать и архивирование.</td><td>7</td><td>0</td></tr>
+<tr><td><code>resources/</code></td><td>Открытый ключ и данные проверки подписи приложения.</td><td>4</td><td>0</td></tr>
+<tr><td><code>responsible_persons/</code></td><td>Раздел «Ответственные заказчиков»: реестр, формы, карточка, печать и архивирование.</td><td>7</td><td>0</td></tr>
+<tr><td><code>screenshots/</code></td><td>Снимки реального интерфейса, сгруппированные по версии.</td><td>0</td><td>1</td></tr>
+<tr><td><code>screenshots/0.4.0/</code></td><td>Галерея интерфейса для версии 0.4.0.</td><td>0</td><td>2</td></tr>
+<tr><td><code>screenshots/0.4.0/application/</code></td><td>Снимки реального рабочего пространства и реестров демонстрации.</td><td>12</td><td>1</td></tr>
+<tr><td><code>screenshots/0.4.0/application/catalog/</code></td><td>Дополнительные экраны форм, карточек и печати рабочей демонстрации.</td><td>29</td><td>0</td></tr>
+<tr><td><code>screenshots/0.4.0/installer/</code></td><td>Снимки шести шагов мастера установки на широком и узком экране.</td><td>13</td><td>0</td></tr>
+<tr><td><code>settings/</code></td><td>Содержимое восьми вкладок настроек и их обработчики.</td><td>14</td><td>0</td></tr>
+<tr><td><code>tenders/</code></td><td>Раздел «Тендеры»: реестр, формы, карточка, печать и архивирование.</td><td>9</td><td>0</td></tr>
+<tr><td><code>tests/</code></td><td>Проверки безопасности, бизнес-правил, установки, интерфейса и выпуска.</td><td>55</td><td>1</td></tr>
+<tr><td><code>tests/e2e/</code></td><td>Браузерные проверки HTTP-операций на изолированном стенде.</td><td>25</td><td>0</td></tr>
+<tr><td><code>themes/</code></td><td>Два варианта оформления рабочих страниц.</td><td>0</td><td>2</td></tr>
+<tr><td><code>themes/default/</code></td><td>Классическая тема: стили общих страниц и отдельных реестров.</td><td>16</td><td>0</td></tr>
+<tr><td><code>themes/minimal/</code></td><td>Минимальная тема: стили общих страниц и отдельных реестров.</td><td>16</td><td>0</td></tr>
+<tr><td><code>users/</code></td><td>Формы и операции управления учётными записями.</td><td>4</td><td>0</td></tr>
 </tbody></table>
 
-[Машинный реестр](REPOSITORY_INVENTORY.json) · [К README](../README.md#structure)
+Рабочая БД, конфигурация с паролями, ключ подписи, документы, копии, логи, кеши и установленные зависимости исключены правилами сборщика. Состав архива для хостинга отличается от полного архива исходников.
+
+SHA-256 и размер самого REPOSITORY_INVENTORY.json и RELEASE-MANIFEST.json намеренно равны null: эти два файла входят в количества, но исключены из самоссылочных контрольных сумм.

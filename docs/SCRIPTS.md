@@ -1,132 +1,139 @@
-# Полный каталог программных компонентов
+# 🔧 Полный каталог программных компонентов
 
-Состав взят из текущего исходного дерева. Пути app/ — внутренние include, а не публичные endpoints. Подробные GET/POST операции даны в ROUTES.md.
+Здесь объясняется, какую задачу решают общие компоненты, браузерные сценарии и инструменты проверки. Файлы `app/` подключаются приложением и не являются самостоятельными веб-адресами. Полный перечень HTTP-операций дан в [ROUTES.md](ROUTES.md), а состав файлов и каталогов — в [STRUCTURE.md](STRUCTURE.md).
 
-## Внутренние PHP-компоненты
+## 🔧 Внутренние PHP-компоненты
 
-<table width="100%"><thead><tr><th align="left">Файл</th><th align="left">Задача</th></tr></thead><tbody>
-<tr><td><a href="../app/accounts.php"><code>app/accounts.php</code></a></td><td>Учётные записи, матрица прав, пароль и защита последнего администратора</td></tr>
-<tr><td><a href="../app/attribution.php"><code>app/attribution.php</code></a></td><td>Подписанный manifest и обязательная атрибуция</td></tr>
-<tr><td><a href="../app/audit.php"><code>app/audit.php</code></a></td><td>Журнал, версии и удаление секретов из снимков</td></tr>
-<tr><td><a href="../app/bootstrap.php"><code>app/bootstrap.php</code></a></td><td>Инициализация, конфигурация, сессия и PDO</td></tr>
-<tr><td><a href="../app/business_helpers.php"><code>app/business_helpers.php</code></a></td><td>Поля, валидация, документы и обратная связь форм</td></tr>
-<tr><td><a href="../app/business_mutations.php"><code>app/business_mutations.php</code></a></td><td>Транзакционные операции с revision, историей и архивом</td></tr>
-<tr><td><a href="../app/business_ui.php"><code>app/business_ui.php</code></a></td><td>Карточки, списки, точные значения, печать и безопасный контекст</td></tr>
-<tr><td><a href="../app/business_workflow.php"><code>app/business_workflow.php</code></a></td><td>Черновики, полнота, связи, реквизиты и explicit account grant</td></tr>
-<tr><td><a href="../app/dashboard.php"><code>app/dashboard.php</code></a></td><td>Агрегация показателей, сроков и истории</td></tr>
-<tr><td><a href="../app/demo_seed.php"><code>app/demo_seed.php</code></a></td><td>Генерация вымышленных 273 записей/284 вложений и случайных ролевых доступов для новой учебной установки.</td></tr>
-<tr><td><a href="../app/install_storage.php"><code>app/install_storage.php</code></a></td><td>Выбор private storage, HTTP-proof защищённого каталога, guard-файлы и безопасное чтение environment как данных.</td></tr>
-<tr><td><a href="../app/installer.php"><code>app/installer.php</code></a></td><td>Состояния, проверки и создание новой установки</td></tr>
-<tr><td><a href="../app/installer_view.php"><code>app/installer_view.php</code></a></td><td>Браузерные формы шести шагов мастера</td></tr>
-<tr><td><a href="../app/maintenance.php"><code>app/maintenance.php</code></a></td><td>SQL-копии, операции с приватными файлами и блокировки</td></tr>
-<tr><td><a href="../app/security.php"><code>app/security.php</code></a></td><td>Права, сессия, CSRF, режим только чтения, демонстрация и границы маршрутов</td></tr>
-<tr><td><a href="../app/settings_services.php"><code>app/settings_services.php</code></a></td><td>Favicon, снимки целостности и экспорт SQL</td></tr>
-<tr><td><a href="../app/ui_helpers.php"><code>app/ui_helpers.php</code></a></td><td>Общие SVG-иконки и версии assets</td></tr>
-<tr><td><a href="../app/view_helpers.php"><code>app/view_helpers.php</code></a></td><td>Безопасные ссылки возврата и HTML-ошибки</td></tr>
+<table width="100%"><thead><tr><th align="left" width="370">Файл</th><th align="left" width="630">Задача</th></tr></thead><tbody>
+<tr><td><a href="../app/accounts.php"><code>app/accounts.php</code></a></td><td>Проверяет роли, отдельные разрешения и поля учётной записи; сохраняет изменения с проверкой версии и не допускает потери последнего действующего администратора. Вызывается формами управления пользователями, не открывается как самостоятельная страница.</td></tr>
+<tr><td><a href="../app/attribution.php"><code>app/attribution.php</code></a></td><td>До обращения к базе сверяет публичный ключ, RSA-подпись и контрольные суммы защищённых файлов; формирует обязательную подпись разработчика и проверяет HTML-ответ. При нарушении останавливает работу, не удаляя данные.</td></tr>
+<tr><td><a href="../app/audit.php"><code>app/audit.php</code></a></td><td>Внутри той же транзакции записывает автора, действие, поля до и после изменения; исключает пароли, хеши и токены. Даёт данные для общей истории и восстановления разрешённых версий.</td></tr>
+<tr><td><a href="../app/bootstrap.php"><code>app/bootstrap.php</code></a></td><td>Общий порядок запуска: проверка целостности, загрузка внешней конфигурации или установочного указателя, проверка хранилища, заголовки, сессия и подключение к БД. Не является отдельным установщиком или фоновым заданием.</td></tr>
+<tr><td><a href="../app/business_helpers.php"><code>app/business_helpers.php</code></a></td><td>Общие средства форм: разбор фильтров, денежных значений и дат, загрузка и имена документов, возврат введённых полей после ошибок. Подключает проверку предметной области и операции сохранения из отдельных компонентов.</td></tr>
+<tr><td><a href="../app/business_mutations.php"><code>app/business_mutations.php</code></a></td><td>Создаёт и изменяет бизнес-записи в транзакции, проверяет версию, архивирует и возвращает их из архива, восстанавливает историческую версию. Согласует запись истории и сохранение прежних вложений.</td></tr>
+<tr><td><a href="../app/business_ui.php"><code>app/business_ui.php</code></a></td><td>Показывает списки, карточки и печатные виды, отображает неизвестные значения и суммы без потери точности. Сохраняет разрешённые параметры возврата к реестру и выводит действия с учётом прав.</td></tr>
+<tr><td><a href="../app/business_workflow.php"><code>app/business_workflow.php</code></a></td><td>Определяет поля и полноту черновиков/рабочих записей, сверяет заказчика и связанные сделки, контрольные цифры реквизитов и исторические значения. Явно выдаёт доступ сотруднику только по разрешённому запросу администратора.</td></tr>
+<tr><td><a href="../app/dashboard.php"><code>app/dashboard.php</code></a></td><td>Собирает показатели главной страницы, месячные данные и ближайшие сроки в пределах доступных разделов. Использует те же временные границы, что и переходы к отфильтрованным спискам.</td></tr>
+<tr><td><a href="../app/demo_seed.php"><code>app/demo_seed.php</code></a></td><td>Заполняет новую учебную установку 273 вымышленными бизнес-записями и 284 PDF/ZIP-вложениями. Создаёт три дополнительных ролевых доступа со случайными паролями; выбранный администратор сохраняется. Не предназначен для дополнения рабочей базы.</td></tr>
+<tr><td><a href="../app/install_storage.php"><code>app/install_storage.php</code></a></td><td>Выбирает закрытую папку вне сайта либо проверенную защищённую папку внутри сайта. Проверяет реальный HTTP-доступ к контрольным файлам до записи секретов; формирует защитные файлы и читает конфигурацию как данные.</td></tr>
+<tr><td><a href="../app/installer.php"><code>app/installer.php</code></a></td><td>Управляет шестью шагами мастера, требованиями сервера, секретами в сессии, проверкой пустой базы и созданием схемы. Ставит постоянную блокировку повторной установки и сохраняет состояние при частичном сбое.</td></tr>
+<tr><td><a href="../app/installer_view.php"><code>app/installer_view.php</code></a></td><td>Формирует русские страницы начала, требований, подключения к БД, доступа администратора, подтверждения и результата. Пароли не подставляются обратно в HTML-поля; ошибки не должны раскрывать параметры подключения.</td></tr>
+<tr><td><a href="../app/maintenance.php"><code>app/maintenance.php</code></a></td><td>Обеспечивает безопасные операции с приватными файлами, блокировку изменений и создание согласованной SQL-копии. Используется настройками и проверками; не настраивает внешнее расписание резервирования.</td></tr>
+<tr><td><a href="../app/security.php"><code>app/security.php</code></a></td><td>Проверяет действующую сессию, пользователя и связанного сотрудника, права чтения/изменения/архива, CSRF и режим демонстрации. Ограничивает вход и не позволяет старому сеансу сохранить изменившиеся полномочия.</td></tr>
+<tr><td><a href="../app/settings_services.php"><code>app/settings_services.php</code></a></td><td>Проверяет настройки, загружаемый значок сайта и снимки целостности, формирует SQL-копию. Общие операции вызываются обработчиками настроек после проверки администратора и права изменения.</td></tr>
+<tr><td><a href="../app/ui_helpers.php"><code>app/ui_helpers.php</code></a></td><td>Выдаёт общие SVG-иконки и версии CSS/JavaScript по содержимому файлов. Изменение файла приводит к новому адресу ресурса и предотвращает использование устаревшей копии браузером.</td></tr>
+<tr><td><a href="../app/view_helpers.php"><code>app/view_helpers.php</code></a></td><td>Проверяет внутренние адреса возврата и показывает единые HTML-ошибки с правильным HTTP-кодом и обязательной подписью разработчика. Не исполняет произвольный адрес из параметров запроса.</td></tr>
 </tbody></table>
 
-## Браузерные JS-файлы
+## 🔧 Браузерные JS-файлы
 
-<table width="100%"><thead><tr><th align="left">Файл</th><th align="left">Задача</th></tr></thead><tbody>
-<tr><td><a href="../assets/accessible-lookups.js"><code>assets/accessible-lookups.js</code></a></td><td>Клавиатурный контроллер подсказок и ARIA</td></tr>
-<tr><td><a href="../assets/app.js"><code>assets/app.js</code></a></td><td>Навигация, общие компоненты и адаптивная модель таблиц</td></tr>
-<tr><td><a href="../assets/attribution.js"><code>assets/attribution.js</code></a></td><td>Локальная проверка видимости и содержания атрибуции</td></tr>
-<tr><td><a href="../assets/business-forms.js"><code>assets/business-forms.js</code></a></td><td>Workflow-required, безопасные переходы и guard несохранённого ввода</td></tr>
-<tr><td><a href="../assets/contact-form.js"><code>assets/contact-form.js</code></a></td><td>Проверка формы ответственного и сохранение/перенос без перехвата других форм</td></tr>
-<tr><td><a href="../assets/demo-preview.js"><code>assets/demo-preview.js</code></a></td><td>Отключение изменяющих полей публичного демо при сохранении просмотра реальной формы; серверная защита выполняется отдельно.</td></tr>
-<tr><td><a href="../assets/filters.js"><code>assets/filters.js</code></a></td><td>Показ/сворачивание GET-фильтров, активный счётчик и клавиатура</td></tr>
-<tr><td><a href="../assets/installer.js"><code>assets/installer.js</code></a></td><td>Прогрессивное улучшение форм мастера и выбора storage</td></tr>
-<tr><td><a href="../assets/settings-dictionaries.js"><code>assets/settings-dictionaries.js</code></a></td><td>Add/edit/cancel справочников, ожидает проверки и сообщения ошибок</td></tr>
-<tr><td><a href="../assets/settings.js"><code>assets/settings.js</code></a></td><td>Предупреждение потери несохранённых настроек</td></tr>
-<tr><td><a href="../assets/tender-lookups.js"><code>assets/tender-lookups.js</code></a></td><td>Поиск заказчиков и площадок для тендера</td></tr>
+<table width="100%"><thead><tr><th align="left" width="370">Файл</th><th align="left" width="630">Задача</th></tr></thead><tbody>
+<tr><td><a href="../assets/accessible-lookups.js"><code>assets/accessible-lookups.js</code></a></td><td>Клавиатурное управление подсказками: стрелки, Enter, Escape, фокус и доступные состояния ARIA. Используется поисковыми полями; выбор всё равно проверяется сервером.</td></tr>
+<tr><td><a href="../assets/app.js"><code>assets/app.js</code></a></td><td>Общая навигация, раскрытие мобильного меню и адаптация таблиц в карточки без потери полей. Не заменяет серверную проверку прав и не отправляет бизнес-операции сам по себе.</td></tr>
+<tr><td><a href="../assets/attribution.js"><code>assets/attribution.js</code></a></td><td>Проверяет текст, ссылку и видимость подписи разработчика. При подозрительной подмене блокирует интерфейс; геометрические проверки учитывают временно непригодный размер окна.</td></tr>
+<tr><td><a href="../assets/business-forms.js"><code>assets/business-forms.js</code></a></td><td>Меняет обязательность полей при выборе черновика, переносит разрешённые сведения выбранных связей и предупреждает об уходе с несохранённой формы. Не воспроизводит вместо сервера все правила проверки данных.</td></tr>
+<tr><td><a href="../assets/contact-form.js"><code>assets/contact-form.js</code></a></td><td>Проверяет поля ответственного лица, связывает ошибки с полями и подтверждает перенос между заказчиками. Обработчики относятся к форме контакта, а не к общей форме выхода.</td></tr>
+<tr><td><a href="../assets/demo-preview.js"><code>assets/demo-preview.js</code></a></td><td>Отключает изменяющие поля и кнопки публичной демонстрации, сохраняя просмотр настоящих форм. Запрет записи независимо действует на сервере и не снимается включением кнопки через инструменты браузера.</td></tr>
+<tr><td><a href="../assets/filters.js"><code>assets/filters.js</code></a></td><td>Сворачивает и раскрывает GET-фильтры, показывает применённые условия и сохраняет доступность с клавиатуры. Само сворачивание не сбрасывает выбранный поиск.</td></tr>
+<tr><td><a href="../assets/installer.js"><code>assets/installer.js</code></a></td><td>Улучшает формы мастера: показывает подходящий вариант пути хранилища и состояние ожидания при отправке. Основные шаги, секреты и разрешение установки контролируются PHP.</td></tr>
+<tr><td><a href="../assets/settings-dictionaries.js"><code>assets/settings-dictionaries.js</code></a></td><td>Добавляет строки справочников, открывает редактирование, сохраняет, отменяет и показывает ошибки запроса. Пока запрос идёт, предотвращает повторную отправку; при отмене возвращает прежние значения.</td></tr>
+<tr><td><a href="../assets/settings.js"><code>assets/settings.js</code></a></td><td>Отмечает несохранённые настройки и предупреждает об уходе на другую вкладку. После успешного сохранения снимает предупреждение; не создаёт отдельные маршруты вкладок.</td></tr>
+<tr><td><a href="../assets/tender-lookups.js"><code>assets/tender-lookups.js</code></a></td><td>Ищет заказчиков по ИНН/названию и действующие торговые площадки. Поддерживает согласованность видимой подписи и скрытого идентификатора выбранной записи.</td></tr>
 </tbody></table>
 
-<details><summary><strong>Все скрипты проверок и fixtures</strong></summary>
+<details><summary><strong>🔧 Все 80 сценариев и вспомогательных файлов проверки</strong></summary>
 
-Эти файлы не являются production-маршрутами или задачами cron. Работающие с БД сценарии требуют testing/_qa_/loopback и отдельного storage; их не запускают на демонстрационном или рабочем сайте. Конкретные команды и порядок — TESTING.md.
+Это инструменты сопровождающего, а не страницы приложения и не автоматические задания сервера. Сценарии с БД допускают только режим `testing`, имя базы вида `tendercrm_qa_…`, локальный сервер и отдельное хранилище. Некоторые создают и очищают собственные тестовые записи, поэтому их не запускают на рабочем сайте. Порядок подготовки, команды и условия совместного запуска приведены в [TESTING.md](TESTING.md). Вспомогательный модуль загружается сценарием, а не запускается отдельно.
 
-<table width="100%"><thead><tr><th align="left">Файл</th><th align="left">Классификация</th></tr></thead><tbody>
-<tr><td><a href="../tests/business_http_smoke.py"><code>tests/business_http_smoke.py</code></a></td><td>Изолированный QA / fixture / test: business_http_smoke</td></tr>
-<tr><td><a href="../tests/business_validation.php"><code>tests/business_validation.php</code></a></td><td>Изолированный QA / fixture / test: business_validation</td></tr>
-<tr><td><a href="../tests/business_workflow.php"><code>tests/business_workflow.php</code></a></td><td>Изолированный QA / fixture / test: business_workflow</td></tr>
-<tr><td><a href="../tests/create_baseline.js"><code>tests/create_baseline.js</code></a></td><td>Изолированный QA / fixture / test: create_baseline</td></tr>
-<tr><td><a href="../tests/dashboard-pressed-contrast.cjs"><code>tests/dashboard-pressed-contrast.cjs</code></a></td><td>Изолированный QA / fixture / test: dashboard-pressed-contrast</td></tr>
-<tr><td><a href="../tests/dashboard-stat-states.cjs"><code>tests/dashboard-stat-states.cjs</code></a></td><td>Изолированный QA / fixture / test: dashboard-stat-states</td></tr>
-<tr><td><a href="../tests/dashboard_state.php"><code>tests/dashboard_state.php</code></a></td><td>Изолированный QA / fixture / test: dashboard_state</td></tr>
-<tr><td><a href="../tests/db.php"><code>tests/db.php</code></a></td><td>Изолированный QA / fixture / test: db</td></tr>
-<tr><td><a href="../tests/deploy_routes.py"><code>tests/deploy_routes.py</code></a></td><td>Изолированный QA / fixture / test: deploy_routes</td></tr>
-<tr><td><a href="../tests/documentation-consistency.py"><code>tests/documentation-consistency.py</code></a></td><td>Изолированный QA / fixture / test: documentation-consistency</td></tr>
-<tr><td><a href="../tests/e2e/accounts-v3.spec.js"><code>tests/e2e/accounts-v3.spec.js</code></a></td><td>Изолированный QA / fixture / test: accounts-v3.spec</td></tr>
-<tr><td><a href="../tests/e2e/attachment-labels.spec.js"><code>tests/e2e/attachment-labels.spec.js</code></a></td><td>Изолированный QA / fixture / test: attachment-labels.spec</td></tr>
-<tr><td><a href="../tests/e2e/browser.spec.js"><code>tests/e2e/browser.spec.js</code></a></td><td>Изолированный QA / fixture / test: browser.spec</td></tr>
-<tr><td><a href="../tests/e2e/business.spec.js"><code>tests/e2e/business.spec.js</code></a></td><td>Изолированный QA / fixture / test: business.spec</td></tr>
-<tr><td><a href="../tests/e2e/contact-browser.spec.js"><code>tests/e2e/contact-browser.spec.js</code></a></td><td>Изолированный QA / fixture / test: contact-browser.spec</td></tr>
-<tr><td><a href="../tests/e2e/deadline-boundary.spec.js"><code>tests/e2e/deadline-boundary.spec.js</code></a></td><td>Изолированный QA / fixture / test: deadline-boundary.spec</td></tr>
-<tr><td><a href="../tests/e2e/fixtures.js"><code>tests/e2e/fixtures.js</code></a></td><td>Изолированный QA / fixture / test: fixtures</td></tr>
-<tr><td><a href="../tests/e2e/form-state.spec.js"><code>tests/e2e/form-state.spec.js</code></a></td><td>Изолированный QA / fixture / test: form-state.spec</td></tr>
-<tr><td><a href="../tests/e2e/form-ui.spec.js"><code>tests/e2e/form-ui.spec.js</code></a></td><td>Изолированный QA / fixture / test: form-ui.spec</td></tr>
-<tr><td><a href="../tests/e2e/foundation.spec.js"><code>tests/e2e/foundation.spec.js</code></a></td><td>Изолированный QA / fixture / test: foundation.spec</td></tr>
-<tr><td><a href="../tests/e2e/helpers.js"><code>tests/e2e/helpers.js</code></a></td><td>Изолированный QA / fixture / test: helpers</td></tr>
-<tr><td><a href="../tests/e2e/lookup-keyboard.spec.js"><code>tests/e2e/lookup-keyboard.spec.js</code></a></td><td>Изолированный QA / fixture / test: lookup-keyboard.spec</td></tr>
-<tr><td><a href="../tests/e2e/maintenance.spec.js"><code>tests/e2e/maintenance.spec.js</code></a></td><td>Изолированный QA / fixture / test: maintenance.spec</td></tr>
-<tr><td><a href="../tests/e2e/native-filters.spec.js"><code>tests/e2e/native-filters.spec.js</code></a></td><td>Изолированный QA / fixture / test: native-filters.spec</td></tr>
-<tr><td><a href="../tests/e2e/platform-v3.spec.js"><code>tests/e2e/platform-v3.spec.js</code></a></td><td>Изолированный QA / fixture / test: platform-v3.spec</td></tr>
-<tr><td><a href="../tests/e2e/product-ux.spec.js"><code>tests/e2e/product-ux.spec.js</code></a></td><td>Изолированный QA / fixture / test: product-ux.spec</td></tr>
-<tr><td><a href="../tests/e2e/profile-v3.spec.js"><code>tests/e2e/profile-v3.spec.js</code></a></td><td>Изолированный QA / fixture / test: profile-v3.spec</td></tr>
-<tr><td><a href="../tests/e2e/relations.spec.js"><code>tests/e2e/relations.spec.js</code></a></td><td>Изолированный QA / fixture / test: relations.spec</td></tr>
-<tr><td><a href="../tests/e2e/security-extra.spec.js"><code>tests/e2e/security-extra.spec.js</code></a></td><td>Изолированный QA / fixture / test: security-extra.spec</td></tr>
-<tr><td><a href="../tests/e2e/security.spec.js"><code>tests/e2e/security.spec.js</code></a></td><td>Изолированный QA / fixture / test: security.spec</td></tr>
-<tr><td><a href="../tests/e2e/seo.spec.js"><code>tests/e2e/seo.spec.js</code></a></td><td>Изолированный QA / fixture / test: seo.spec</td></tr>
-<tr><td><a href="../tests/e2e/settings-extra.spec.js"><code>tests/e2e/settings-extra.spec.js</code></a></td><td>Изолированный QA / fixture / test: settings-extra.spec</td></tr>
-<tr><td><a href="../tests/e2e/settings.spec.js"><code>tests/e2e/settings.spec.js</code></a></td><td>Изолированный QA / fixture / test: settings.spec</td></tr>
-<tr><td><a href="../tests/e2e/uploads.spec.js"><code>tests/e2e/uploads.spec.js</code></a></td><td>Изолированный QA / fixture / test: uploads.spec</td></tr>
-<tr><td><a href="../tests/e2e/users.spec.js"><code>tests/e2e/users.spec.js</code></a></td><td>Изолированный QA / fixture / test: users.spec</td></tr>
-<tr><td><a href="../tests/filters-dom.cjs"><code>tests/filters-dom.cjs</code></a></td><td>Изолированный QA / fixture / test: filters-dom</td></tr>
-<tr><td><a href="../tests/foundation_security.php"><code>tests/foundation_security.php</code></a></td><td>Изолированный QA / fixture / test: foundation_security</td></tr>
-<tr><td><a href="../tests/foundation_transactions.php"><code>tests/foundation_transactions.php</code></a></td><td>Изолированный QA / fixture / test: foundation_transactions</td></tr>
-<tr><td><a href="../tests/hosting-package.py"><code>tests/hosting-package.py</code></a></td><td>Изолированный QA / fixture / test: hosting-package</td></tr>
-<tr><td><a href="../tests/installer-browser.cjs"><code>tests/installer-browser.cjs</code></a></td><td>Изолированный QA / fixture / test: installer-browser</td></tr>
-<tr><td><a href="../tests/installer-db.php"><code>tests/installer-db.php</code></a></td><td>Изолированный QA / fixture / test: installer-db</td></tr>
-<tr><td><a href="../tests/installer-router.php"><code>tests/installer-router.php</code></a></td><td>Изолированный QA / fixture / test: installer-router</td></tr>
-<tr><td><a href="../tests/installer.php"><code>tests/installer.php</code></a></td><td>Изолированный QA / fixture / test: installer</td></tr>
-<tr><td><a href="../tests/layout-five-fixes.cjs"><code>tests/layout-five-fixes.cjs</code></a></td><td>Изолированный QA / fixture / test: layout-five-fixes</td></tr>
-<tr><td><a href="../tests/monitor.py"><code>tests/monitor.py</code></a></td><td>Изолированный QA / fixture / test: monitor</td></tr>
-<tr><td><a href="../tests/pagination-browser.cjs"><code>tests/pagination-browser.cjs</code></a></td><td>Изолированный QA / fixture / test: pagination-browser</td></tr>
-<tr><td><a href="../tests/pagination-qa.cjs"><code>tests/pagination-qa.cjs</code></a></td><td>Изолированный QA / fixture / test: pagination-qa</td></tr>
-<tr><td><a href="../tests/pagination.php"><code>tests/pagination.php</code></a></td><td>Изолированный QA / fixture / test: pagination</td></tr>
-<tr><td><a href="../tests/release-build.py"><code>tests/release-build.py</code></a></td><td>Изолированный QA / fixture / test: release-build</td></tr>
-<tr><td><a href="../tests/restore.php"><code>tests/restore.php</code></a></td><td>Изолированный QA / fixture / test: restore</td></tr>
-<tr><td><a href="../tests/run-quality.cjs"><code>tests/run-quality.cjs</code></a></td><td>Изолированный QA / fixture / test: run-quality</td></tr>
-<tr><td><a href="../tests/security_helpers.php"><code>tests/security_helpers.php</code></a></td><td>Изолированный QA / fixture / test: security_helpers</td></tr>
-<tr><td><a href="../tests/seed.php"><code>tests/seed.php</code></a></td><td>Изолированный QA / fixture / test: seed</td></tr>
-<tr><td><a href="../tests/seo-visual-fixture.php"><code>tests/seo-visual-fixture.php</code></a></td><td>Изолированный QA / fixture / test: seo-visual-fixture</td></tr>
-<tr><td><a href="../tests/ui-refresh-focused.cjs"><code>tests/ui-refresh-focused.cjs</code></a></td><td>Изолированный QA / fixture / test: ui-refresh-focused</td></tr>
-<tr><td><a href="../tests/ui_assets.php"><code>tests/ui_assets.php</code></a></td><td>Изолированный QA / fixture / test: ui_assets</td></tr>
-<tr><td><a href="../tests/ux-audit.cjs"><code>tests/ux-audit.cjs</code></a></td><td>Изолированный QA / fixture / test: ux-audit</td></tr>
-<tr><td><a href="../tests/ux-engines.cjs"><code>tests/ux-engines.cjs</code></a></td><td>Изолированный QA / fixture / test: ux-engines</td></tr>
-<tr><td><a href="../tests/ux-fixtures.cjs"><code>tests/ux-fixtures.cjs</code></a></td><td>Изолированный QA / fixture / test: ux-fixtures</td></tr>
-<tr><td><a href="../tests/ux-interactions.cjs"><code>tests/ux-interactions.cjs</code></a></td><td>Изолированный QA / fixture / test: ux-interactions</td></tr>
-<tr><td><a href="../tests/ux-login-audit.cjs"><code>tests/ux-login-audit.cjs</code></a></td><td>Изолированный QA / fixture / test: ux-login-audit</td></tr>
-<tr><td><a href="../tests/ux-print-audit.cjs"><code>tests/ux-print-audit.cjs</code></a></td><td>Изолированный QA / fixture / test: ux-print-audit</td></tr>
-<tr><td><a href="../tests/visual-accessibility.cjs"><code>tests/visual-accessibility.cjs</code></a></td><td>Изолированный QA / fixture / test: visual-accessibility</td></tr>
-<tr><td><a href="../tests/visual-baseline.cjs"><code>tests/visual-baseline.cjs</code></a></td><td>Изолированный QA / fixture / test: visual-baseline</td></tr>
-<tr><td><a href="../tests/visual-contact-gallery.cjs"><code>tests/visual-contact-gallery.cjs</code></a></td><td>Изолированный QA / fixture / test: visual-contact-gallery</td></tr>
-<tr><td><a href="../tests/visual-fixtures.cjs"><code>tests/visual-fixtures.cjs</code></a></td><td>Изолированный QA / fixture / test: visual-fixtures</td></tr>
-<tr><td><a href="../tests/visual-geometry-selftest.cjs"><code>tests/visual-geometry-selftest.cjs</code></a></td><td>Изолированный QA / fixture / test: visual-geometry-selftest</td></tr>
-<tr><td><a href="../tests/visual-geometry.cjs"><code>tests/visual-geometry.cjs</code></a></td><td>Изолированный QA / fixture / test: visual-geometry</td></tr>
-<tr><td><a href="../tests/visual-matrix.cjs"><code>tests/visual-matrix.cjs</code></a></td><td>Изолированный QA / fixture / test: visual-matrix</td></tr>
-<tr><td><a href="../tests/visual-print-inspect.py"><code>tests/visual-print-inspect.py</code></a></td><td>Изолированный QA / fixture / test: visual-print-inspect</td></tr>
-<tr><td><a href="../tests/visual-print.cjs"><code>tests/visual-print.cjs</code></a></td><td>Изолированный QA / fixture / test: visual-print</td></tr>
-<tr><td><a href="../tests/visual-status.cjs"><code>tests/visual-status.cjs</code></a></td><td>Изолированный QA / fixture / test: visual-status</td></tr>
-<tr><td><a href="../tests/workflow-http.cjs"><code>tests/workflow-http.cjs</code></a></td><td>Изолированный QA / fixture / test: workflow-http</td></tr>
+<table width="100%"><thead><tr><th align="left" width="370">Файл</th><th align="left" width="630">Назначение и результат проверки</th></tr></thead><tbody>
+<tr><td><a href="../tests/attribution-browser.cjs"><code>tests/attribution-browser.cjs</code></a></td><td>Изолированный настоящий браузер: штатная подпись, скрытие/подмена/удаление, окно 1 px и возврат к обычной ширине. База и сеансы приложения не используются.</td></tr>
+<tr><td><a href="../tests/business_http_smoke.py"><code>tests/business_http_smoke.py</code></a></td><td>Серверный проход по основным бизнес-формам: создание, изменение и отклонение некорректных значений. Работает только с отдельными синтетическими данными стенда.</td></tr>
+<tr><td><a href="../tests/business_validation.php"><code>tests/business_validation.php</code></a></td><td>Проверка полей, дат, сумм, реквизитов и ссылок через общий PHP-проверяющий компонент с настоящей тестовой БД.</td></tr>
+<tr><td><a href="../tests/business_workflow.php"><code>tests/business_workflow.php</code></a></td><td>Проверка черновиков, связей тендер/предложение/договор/гарантия, выдачи доступа сотруднику и смены собственного пароля в изолированной БД.</td></tr>
+<tr><td><a href="../tests/create_baseline.js"><code>tests/create_baseline.js</code></a></td><td>Создаёт небольшой синтетический набор для браузерных проверок и сохраняет идентификаторы в игнорируемом файле. Запускается при подготовке, не сбрасывает рабочие данные.</td></tr>
+<tr><td><a href="../tests/dashboard-pressed-contrast.cjs"><code>tests/dashboard-pressed-contrast.cjs</code></a></td><td>Измеряет читаемость виджетов главной страницы при наведении, фокусе и нажатии; сохраняет визуальные подтверждения на стенде.</td></tr>
+<tr><td><a href="../tests/dashboard-stat-states.cjs"><code>tests/dashboard-stat-states.cjs</code></a></td><td>Проверяет состояния плиток статистики, фон, рамку и читаемость текста в темах оформления.</td></tr>
+<tr><td><a href="../tests/dashboard_state.php"><code>tests/dashboard_state.php</code></a></td><td>Проверяет выбранный год, месячные диапазоны и состояние данных главной страницы средствами PHP.</td></tr>
+<tr><td><a href="../tests/db.php"><code>tests/db.php</code></a></td><td>Проверяет соединение, схему, ключи и допустимость тестового окружения перед сценариями с БД.</td></tr>
+<tr><td><a href="../tests/deploy_routes.py"><code>tests/deploy_routes.py</code></a></td><td>Сверяет правила разрешённых и запрещённых HTTP-путей в конфигурациях веб-сервера и локального маршрутизатора.</td></tr>
+<tr><td><a href="../tests/distribution-privacy.py"><code>tests/distribution-privacy.py</code></a></td><td>Проверяет состав подготовленной поставки на запрещённые каталоги, выгрузки и совпадения с переданными закрытыми образцами. Содержимое секретов в отчёт не выводится.</td></tr>
+<tr><td><a href="../tests/documentation-consistency.py"><code>tests/documentation-consistency.py</code></a></td><td>Сверяет относительные ссылки, якоря, SVG, перечни маршрутов/таблиц и 113 пунктов оформления. Успех этой проверки не подтверждает работу бизнес-операций.</td></tr>
+<tr><td><a href="../tests/e2e/accounts-v3.spec.js"><code>tests/e2e/accounts-v3.spec.js</code></a></td><td>Проверяет сохранение/снятие связи с сотрудником, версии учётной записи, конфликт 409 и раздельные права; подтверждает, что старые поля сотрудника не меняют авторизацию.</td></tr>
+<tr><td><a href="../tests/e2e/attachment-labels.spec.js"><code>tests/e2e/attachment-labels.spec.js</code></a></td><td>Создаёт по два вложения для трёх редакторов и проверяет уникальность идентификаторов, независимость флажков удаления и нейтральный заголовок группы.</td></tr>
+<tr><td><a href="../tests/e2e/browser.spec.js"><code>tests/e2e/browser.spec.js</code></a></td><td>Проверяет реальные браузерные страницы, навигацию, формы и ошибки JavaScript на подготовленном стенде.</td></tr>
+<tr><td><a href="../tests/e2e/business.spec.js"><code>tests/e2e/business.spec.js</code></a></td><td>Проходит создание и изменение семи разделов, ошибки дат/сумм/дубликатов/связей, сохранение цепочки при архивировании и явную выдачу доступа сотруднику.</td></tr>
+<tr><td><a href="../tests/e2e/contact-browser.spec.js"><code>tests/e2e/contact-browser.spec.js</code></a></td><td>Проверяет в браузере форму ответственного лица, связанные поля и подтверждённый перенос контакта.</td></tr>
+<tr><td><a href="../tests/e2e/deadline-boundary.spec.js"><code>tests/e2e/deadline-boundary.spec.js</code></a></td><td>Создаёт сроки по обе стороны текущего времени и проверяет совпадение главной страницы и отфильтрованного списка без пересечения диапазонов.</td></tr>
+<tr><td><a href="../tests/e2e/fixtures.js"><code>tests/e2e/fixtures.js</code></a></td><td>Общие синтетические данные для браузерных сценариев: согласованные заказчики, профили, тендеры и документы. Это вспомогательный модуль, не отдельный тест.</td></tr>
+<tr><td><a href="../tests/e2e/form-state.spec.js"><code>tests/e2e/form-state.spec.js</code></a></td><td>Проверяет, что ответ 422 сохраняет подпись выбранного заказчика и его идентификатор в новой и изменяемой форме.</td></tr>
+<tr><td><a href="../tests/e2e/form-ui.spec.js"><code>tests/e2e/form-ui.spec.js</code></a></td><td>Проверяет клавиатуру и отмену редактора справочника, подписи полей без JavaScript и безопасное отображение текста сотрудника в списке выбора.</td></tr>
+<tr><td><a href="../tests/e2e/foundation.spec.js"><code>tests/e2e/foundation.spec.js</code></a></td><td>Два независимых клиента, конфликт версий, исторические вложения, архив/восстановление, раздельные права, CSRF и запреты демонстрационного режима.</td></tr>
+<tr><td><a href="../tests/e2e/helpers.js"><code>tests/e2e/helpers.js</code></a></td><td>Общие функции входа, HTTP-запросов, чтения тестовой БД и очистки принадлежащих сценарию данных. Подключается тестами, самостоятельно не запускается.</td></tr>
+<tr><td><a href="../tests/e2e/lookup-keyboard.spec.js"><code>tests/e2e/lookup-keyboard.spec.js</code></a></td><td>Проверяет стрелки/Enter/Escape/Tab в поиске заказчика и тендера, устаревшие ответы и сброс дочерней связи после смены заказчика.</td></tr>
+<tr><td><a href="../tests/e2e/maintenance.spec.js"><code>tests/e2e/maintenance.spec.js</code></a></td><td>Проверяет, что исключительная блокировка копирования приостанавливает запись, но сохраняет вход и чтение; очистка отвергает чужие, свежие и используемые документы.</td></tr>
+<tr><td><a href="../tests/e2e/native-filters.spec.js"><code>tests/e2e/native-filters.spec.js</code></a></td><td>Отправляет настоящие GET-формы фильтров и сверяет применённые значения, сброс, переходы и сохранение контекста.</td></tr>
+<tr><td><a href="../tests/e2e/platform-v3.spec.js"><code>tests/e2e/platform-v3.spec.js</code></a></td><td>Проверяет общий health GET/HEAD без сессии, фильтры истории, доступную диагностику и совпадение сроков/графиков со списками.</td></tr>
+<tr><td><a href="../tests/e2e/product-ux.spec.js"><code>tests/e2e/product-ux.spec.js</code></a></td><td>Пустые результаты и сброс, HTTP-ошибки карточек, архив по версии, возврат того же ID и сохранение текста устаревшего редактора.</td></tr>
+<tr><td><a href="../tests/e2e/profile-v3.spec.js"><code>tests/e2e/profile-v3.spec.js</code></a></td><td>Проверяет смену собственного пароля с текущим паролем, ограничения режима чтения/демо и отзыв старой сессии.</td></tr>
+<tr><td><a href="../tests/e2e/relations.spec.js"><code>tests/e2e/relations.spec.js</code></a></td><td>Проверяет запрет противоречащей смены заказчика тендера при существующих гарантиях, включая сохранённые архивные связи.</td></tr>
+<tr><td><a href="../tests/e2e/security-extra.spec.js"><code>tests/e2e/security-extra.spec.js</code></a></td><td>Проверяет право и принадлежность документов, немедленный отзыв сессии после сброса пароля и отсутствие обратной синхронизации старых полей сотрудника.</td></tr>
+<tr><td><a href="../tests/e2e/security.spec.js"><code>tests/e2e/security.spec.js</code></a></td><td>Проверяет анонимный доступ, подмену метода, отсутствие/ошибку CSRF и попытки пользователя без прав открыть разделы и административные действия.</td></tr>
+<tr><td><a href="../tests/e2e/seo.spec.js"><code>tests/e2e/seo.spec.js</code></a></td><td>Проверяет существующие ключи страниц и отказ некорректным метаданным без повреждения прежних настроек.</td></tr>
+<tr><td><a href="../tests/e2e/settings-extra.spec.js"><code>tests/e2e/settings-extra.spec.js</code></a></td><td>Настоящий PNG принимается как значок сайта; SVG, подмена содержимого, чрезмерный размер и габариты отвергаются с сохранением прежнего значка.</td></tr>
+<tr><td><a href="../tests/e2e/settings.spec.js"><code>tests/e2e/settings.spec.js</code></a></td><td>Проверяет поля настроек, смену темы, действия справочников и создание/проверку/замену/удаление снимков целостности.</td></tr>
+<tr><td><a href="../tests/e2e/uploads.spec.js"><code>tests/e2e/uploads.spec.js</code></a></td><td>Проверяет группы ZIP тендера и документы других разделов, совпадение скачанных байтов, неверный формат/размер/имя, замену и сохранение файлов для истории.</td></tr>
+<tr><td><a href="../tests/e2e/users.spec.js"><code>tests/e2e/users.spec.js</code></a></td><td>Создаёт отдельный доступ, меняет шесть групп прав, отключает/включает, сбрасывает пароль и удаляет его; проверяет дубликаты, массивы и длину пароля в байтах.</td></tr>
+<tr><td><a href="../tests/filters-dom.cjs"><code>tests/filters-dom.cjs</code></a></td><td>Автономно проверяет раскрытие фильтров и счётчик применённых значений на браузерных HTML-примерах, без подключения к БД.</td></tr>
+<tr><td><a href="../tests/foundation_security.php"><code>tests/foundation_security.php</code></a></td><td>Проверяет роли и действия, режим чтения/демо, безопасные адреса возврата и очистку секретов в данных истории средствами PHP.</td></tr>
+<tr><td><a href="../tests/foundation_transactions.php"><code>tests/foundation_transactions.php</code></a></td><td>В настоящей тестовой БД проверяет целостность транзакций, версии, историю, архив, откат ошибок и сохранение документов.</td></tr>
+<tr><td><a href="../tests/hosting-package.py"><code>tests/hosting-package.py</code></a></td><td>Распаковывает архив в отдельную папку, сверяет все файлы и контрольные суммы, синтаксис PHP и подпись; не выполняет установку в рабочую БД.</td></tr>
+<tr><td><a href="../tests/installer-browser.cjs"><code>tests/installer-browser.cjs</code></a></td><td>Проходит настоящий мастер на копии исходников или распакованного архива: чистая/учебная установка, непустая база и отказ DDL, экран 320 px и очистка собственных временных баз.</td></tr>
+<tr><td><a href="../tests/installer-db.php"><code>tests/installer-db.php</code></a></td><td>Служебный JSON-мост браузерного теста: создаёт, проверяет и удаляет только базы со строго ограниченными случайными именами; отдельно проверяет подключение учётной записи только для чтения.</td></tr>
+<tr><td><a href="../tests/installer-router.php"><code>tests/installer-router.php</code></a></td><td>Только локальный маршрутизатор тестового PHP-сервера, использующий корень скопированной поставки. Закрывает служебные пути; в архиве для хостинга не нужен.</td></tr>
+<tr><td><a href="../tests/installer-storage-qa.py"><code>tests/installer-storage-qa.py</code></a></td><td>На собственном локальном HTTP-сервере проверяет закрытое хранилище и отказ до записи секретов при доступном приватном файле, перенаправлении или неверном контрольном ответе.</td></tr>
+<tr><td><a href="../tests/installer.php"><code>tests/installer.php</code></a></td><td>Проверяет правила мастера без БД: конфигурацию, пароль, указатель установленной системы, блокировки, PDF и ZIP.</td></tr>
+<tr><td><a href="../tests/layout-five-fixes.cjs"><code>tests/layout-five-fixes.cjs</code></a></td><td>Узкий браузерный набор для исправлений компоновки, размеров управляющих элементов и текста в обеих темах.</td></tr>
+<tr><td><a href="../tests/monitor.py"><code>tests/monitor.py</code></a></td><td>Проверяет обработку состояний локального монитора, пороги, ошибки и формирование безопасного результата на тестовых входах.</td></tr>
+<tr><td><a href="../tests/nginx-config.py"><code>tests/nginx-config.py</code></a></td><td>Проверяет пример Nginx на изолированной конфигурации, разрешённые маршруты и запреты служебных путей; рабочую службу не перезапускает.</td></tr>
+<tr><td><a href="../tests/pagination-browser.cjs"><code>tests/pagination-browser.cjs</code></a></td><td>PHP формирует настоящие управляющие элементы страниц; браузер проверяет их обработчики на перехваченных локальных страницах без БД и учётных данных.</td></tr>
+<tr><td><a href="../tests/pagination-qa.cjs"><code>tests/pagination-qa.cjs</code></a></td><td>Читает ожидаемый порядок ID из локальной тестовой БД и обходит все страницы семи списков по 10/25 строк; не скрывает повторные строки глобальным удалением дубликатов.</td></tr>
+<tr><td><a href="../tests/pagination.php"><code>tests/pagination.php</code></a></td><td>Проверяет размер 10/25, пустые списки, границы страниц, независимые параметры, сохранение фильтров и экранирование ссылок без подключения к БД.</td></tr>
+<tr><td><a href="../tests/public-demo.php"><code>tests/public-demo.php</code></a></td><td>Проверяет отдельные публичные роли и общие серверные запреты режима демонстрации; не переносит общий пароль в пользовательскую установку.</td></tr>
+<tr><td><a href="../tests/qa-environment.php"><code>tests/qa-environment.php</code></a></td><td>Проверяет допустимые и недопустимые параметры тестового окружения, чтобы сценарии не приняли рабочую БД за стенд.</td></tr>
+<tr><td><a href="../tests/qa_guard.php"><code>tests/qa_guard.php</code></a></td><td>Общая проверка режима testing, имени базы и локального сервера. Подключается сценариями, не меняет данные и не является обходом ограничений.</td></tr>
+<tr><td><a href="../tests/release-build.py"><code>tests/release-build.py</code></a></td><td>Временные копии репозитория: состав двух архивов, повторяемость сборки, исключения и сверка реестра/Git-индекса; сеть и публикация не выполняются.</td></tr>
+<tr><td><a href="../tests/restore.php"><code>tests/restore.php</code></a></td><td>Восстанавливает SQL-копию в явно указанную отдельную тестовую БД и сравнивает таблицы, строки и содержимое. Целевая база обязана отличаться от исходной.</td></tr>
+<tr><td><a href="../tests/run-quality.cjs"><code>tests/run-quality.cjs</code></a></td><td>Последовательно запускает наборы без БД, с БД и через HTTP; сохраняет итоговые статусы. Не создаёт окружение, не запускает сервер и не меняет пароли подготовки.</td></tr>
+<tr><td><a href="../tests/security_helpers.php"><code>tests/security_helpers.php</code></a></td><td>Проверяет безопасные пути документов, HTTP-методы, CSRF и вспомогательные функции защиты средствами PHP.</td></tr>
+<tr><td><a href="../tests/seed.php"><code>tests/seed.php</code></a></td><td>Подготавливает тестовые роли, права и случайные пароли в изолированной БД; секреты сохраняет в игнорируемом файле. Нельзя выполнять одновременно с другими сценариями.</td></tr>
+<tr><td><a href="../tests/seo-visual-fixture.php"><code>tests/seo-visual-fixture.php</code></a></td><td>Добавляет несколько синтетических SEO-строк только в пустую таблицу локального стенда. Существующие записи не обновляет и не удаляет.</td></tr>
+<tr><td><a href="../tests/ui-refresh-focused.cjs"><code>tests/ui-refresh-focused.cjs</code></a></td><td>Снимает состояния плиток, строк, навигации и фильтров для узкой проверки оформления на синтетическом локальном стенде.</td></tr>
+<tr><td><a href="../tests/ui_assets.php"><code>tests/ui_assets.php</code></a></td><td>Проверяет общие иконки, адреса CSS/JavaScript и управление версиями ресурсов без обращения к БД.</td></tr>
+<tr><td><a href="../tests/ux-audit.cjs"><code>tests/ux-audit.cjs</code></a></td><td>Обходит доступные страницы в браузере и записывает размеры, ошибки и снимки для визуального просмотра на стенде.</td></tr>
+<tr><td><a href="../tests/ux-engines.cjs"><code>tests/ux-engines.cjs</code></a></td><td>Сравнивает выбранные браузерные движки на существующих страницах стенда; успех одного движка не означает поддержку всех браузеров.</td></tr>
+<tr><td><a href="../tests/ux-fixtures.cjs"><code>tests/ux-fixtures.cjs</code></a></td><td>Подготавливает синтетические примеры для старшего набора визуальных проверок; не предназначен для рабочего сайта.</td></tr>
+<tr><td><a href="../tests/ux-interactions.cjs"><code>tests/ux-interactions.cjs</code></a></td><td>Проверяет настоящие пользовательские взаимодействия: навигацию, фокус и доступные управляющие элементы.</td></tr>
+<tr><td><a href="../tests/ux-login-audit.cjs"><code>tests/ux-login-audit.cjs</code></a></td><td>Проверяет страницу входа на разных ширинах, видимость полей, клавиатурный фокус и геометрию.</td></tr>
+<tr><td><a href="../tests/ux-print-audit.cjs"><code>tests/ux-print-audit.cjs</code></a></td><td>Проверяет печатные страницы, их ширину и обязательные сведения разработчика.</td></tr>
+<tr><td><a href="../tests/visual-accessibility.cjs"><code>tests/visual-accessibility.cjs</code></a></td><td>Измеряет доступные подписи, фокус и состояния полей в браузере; не заменяет ручную проверку экранным диктором.</td></tr>
+<tr><td><a href="../tests/visual-baseline.cjs"><code>tests/visual-baseline.cjs</code></a></td><td>Собирает исходные снимки и размеры страниц для сравнения последующих изменений оформления.</td></tr>
+<tr><td><a href="../tests/visual-contact-gallery.cjs"><code>tests/visual-contact-gallery.cjs</code></a></td><td>Создаёт обзорные листы из готовых снимков, сохраняя оригиналы; длинные страницы показывает верхним и нижним фрагментом.</td></tr>
+<tr><td><a href="../tests/visual-fixtures.cjs"><code>tests/visual-fixtures.cjs</code></a></td><td>Создаёт длинные синтетические записи и имена документов в локальной тестовой базе для проверки переносов и заполненных карточек.</td></tr>
+<tr><td><a href="../tests/visual-geometry-selftest.cjs"><code>tests/visual-geometry-selftest.cjs</code></a></td><td>Проверяет сам измеритель геометрии на намеренно правильных и сломанных примерах, чтобы исключить ложный успешный результат.</td></tr>
+<tr><td><a href="../tests/visual-geometry.cjs"><code>tests/visual-geometry.cjs</code></a></td><td>Общий измеритель переполнения, пересечений, таблиц, полей и действий. Подключается браузерными сценариями, сам не является полным обходом сайта.</td></tr>
+<tr><td><a href="../tests/visual-matrix.cjs"><code>tests/visual-matrix.cjs</code></a></td><td>Последовательно обходит набор страниц в двух темах и выбранных ширинах; сохраняет снимки и измерения. Переключение общей темы требует отдельного стенда.</td></tr>
+<tr><td><a href="../tests/visual-print-inspect.py"><code>tests/visual-print-inspect.py</code></a></td><td>Анализирует полученные печатные материалы и результат вывода; используется после браузерного формирования PDF.</td></tr>
+<tr><td><a href="../tests/visual-print.cjs"><code>tests/visual-print.cjs</code></a></td><td>Формирует настоящие браузерные PDF заполненных синтетических карточек; исходные сведения берёт только из разрешённого локального стенда.</td></tr>
+<tr><td><a href="../tests/visual-status.cjs"><code>tests/visual-status.cjs</code></a></td><td>Собирает заполненные состояния статусов для проверки подписей, переносов и размеров элементов.</td></tr>
+<tr><td><a href="../tests/workflow-http.cjs"><code>tests/workflow-http.cjs</code></a></td><td>Проверяет сквозные связи, черновики и права через настоящие HTTP-запросы на изолированном стенде; очищает собственные синтетические записи.</td></tr>
 </tbody></table>
 
 </details>
 
-## Документационный CLI
+## 🔧 Инструменты сопровождающего из командной строки
 
-<table width="100%"><thead><tr><th align="left">Команда</th><th align="left">Вход / результат</th></tr></thead><tbody>
-<tr><td><a href="../bin/docs-inventory.py"><code>bin/docs-inventory.py</code></a></td><td>python bin/docs-inventory.py --root PATH: public tree → REPOSITORY_INVENTORY.json и STRUCTURE.md. Только файловые чтения/документы, без БД или сети.</td></tr>
-<tr><td><a href="../bin/build-release.py"><code>bin/build-release.py</code></a></td><td>python bin/build-release.py --root PATH --output PATH: воспроизводимые hosting/архив исходников. --check только проверяет; --write-manifest обновляет корневой manifest; отдельные --verify-repository-manifest и --verify-git-index проверяют полную сверку. Не подписывает, не развёртывает и не публикует.</td></tr></tbody></table>
+<table width="100%"><thead><tr><th align="left" width="370">Команда</th><th align="left" width="630">Вход / результат</th></tr></thead><tbody>
+<tr><td><a href="../bin/docs-inventory.py"><code>bin/docs-inventory.py</code></a></td><td>python bin/docs-inventory.py --root PATH: отобранные файлы → REPOSITORY_INVENTORY.json и STRUCTURE.md. Только файловые чтения/документы, без БД или сети.</td></tr>
+<tr><td><a href="../bin/build-release.py"><code>bin/build-release.py</code></a></td><td>python bin/build-release.py --root PATH --output PATH: два воспроизводимых архива — для хостинга и с полными исходниками. --check только проверяет; --write-manifest обновляет корневой реестр файлов; отдельные --verify-repository-manifest и --verify-git-index проверяют полную сверку. Не подписывает, не развёртывает и не публикует.</td></tr></tbody></table>
 
-[Сервер и расписание](BACKEND.md) · [Все HTTP endpoints](ROUTES.md) · [Тестирование](TESTING.md) · [Индекс](INDEX.md)
+[Сервер и расписание](BACKEND.md) · [Все HTTP-адреса](ROUTES.md) · [Тестирование](TESTING.md) · [Индекс](INDEX.md)

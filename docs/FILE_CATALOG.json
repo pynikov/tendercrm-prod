@@ -1,0 +1,1948 @@
+{
+  "version": "0.4.0",
+  "source_branch": "main",
+  "count_scope": "Каждый файл публичного состава по правилам сборщика; рабочие данные, зависимости и секреты исключены.",
+  "files_count": 388,
+  "files": [
+    {
+      "path": ".env.example",
+      "kind": "Настройка / документ",
+      "purpose": "Шаблон переменных окружения без действующих паролей и подключений."
+    },
+    {
+      "path": ".gitattributes",
+      "kind": "Настройка / документ",
+      "purpose": "Правила Git для языков, окончаний строк и сохранения подписанных байтов."
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "kind": "CI / YAML",
+      "purpose": "Пять сочетаний PHP и MySQL/MariaDB: чистая установка, проверки и браузерные сценарии."
+    },
+    {
+      "path": ".github/workflows/documentation.yml",
+      "kind": "CI / YAML",
+      "purpose": "Проверка ссылок, каталогов, Nginx, подписи и воспроизводимости архивов."
+    },
+    {
+      "path": ".gitignore",
+      "kind": "Настройка / документ",
+      "purpose": "Исключает секреты, рабочие данные, зависимости и результаты проверок из Git."
+    },
+    {
+      "path": ".htaccess",
+      "kind": "Настройка / документ",
+      "purpose": "Правила Apache: маршруты и запрет прямого доступа к служебным файлам."
+    },
+    {
+      "path": ".user.ini",
+      "kind": "Настройка / документ",
+      "purpose": "Локальные параметры PHP для каталогов приложения на совместимом хостинге."
+    },
+    {
+      "path": "CHANGELOG.md",
+      "kind": "Документ",
+      "purpose": "Изменения продукта по выпускам."
+    },
+    {
+      "path": "INSTALL.html",
+      "kind": "HTML",
+      "purpose": "Самостоятельная пошаговая инструкция для готового архива хостинга."
+    },
+    {
+      "path": "LICENSE",
+      "kind": "Настройка / документ",
+      "purpose": "Полный текст лицензии на использование и распространение исходников."
+    },
+    {
+      "path": "NOTICE",
+      "kind": "Настройка / документ",
+      "purpose": "Авторство WDSR и обязательные уведомления при распространении."
+    },
+    {
+      "path": "README.md",
+      "kind": "Документ",
+      "purpose": "Обзор продукта, ссылки на установку, разделы, схемы и галерею экранов."
+    },
+    {
+      "path": "RELEASE-MANIFEST.json",
+      "kind": "JSON",
+      "purpose": "Полный состав исходного выпуска с размерами и SHA-256 файлов."
+    },
+    {
+      "path": "SECURITY.md",
+      "kind": "Документ",
+      "purpose": "Поддерживаемые версии и порядок сообщения об уязвимости."
+    },
+    {
+      "path": "VERSION",
+      "kind": "Настройка / документ",
+      "purpose": "Точная версия продукта, используемая сборщиком выпуска."
+    },
+    {
+      "path": "app/accounts.php",
+      "kind": "PHP",
+      "purpose": "Проверяет роли, отдельные разрешения и поля учётной записи; сохраняет изменения с проверкой версии и не допускает потери последнего действующего администратора."
+    },
+    {
+      "path": "app/attribution.php",
+      "kind": "PHP",
+      "purpose": "До обращения к базе сверяет публичный ключ, RSA-подпись и контрольные суммы защищённых файлов; формирует обязательную подпись разработчика и проверяет HTML-ответ."
+    },
+    {
+      "path": "app/audit.php",
+      "kind": "PHP",
+      "purpose": "Внутри той же транзакции записывает автора, действие, поля до и после изменения; исключает пароли, хеши и токены."
+    },
+    {
+      "path": "app/bootstrap.php",
+      "kind": "PHP",
+      "purpose": "Общий порядок запуска: проверка целостности, загрузка внешней конфигурации или установочного указателя, проверка хранилища, заголовки, сессия и подключение к БД."
+    },
+    {
+      "path": "app/business_helpers.php",
+      "kind": "PHP",
+      "purpose": "Общие средства форм: разбор фильтров, денежных значений и дат, загрузка и имена документов, возврат введённых полей после ошибок."
+    },
+    {
+      "path": "app/business_mutations.php",
+      "kind": "PHP",
+      "purpose": "Создаёт и изменяет бизнес-записи в транзакции, проверяет версию, архивирует и возвращает их из архива, восстанавливает историческую версию."
+    },
+    {
+      "path": "app/business_ui.php",
+      "kind": "PHP",
+      "purpose": "Показывает списки, карточки и печатные виды, отображает неизвестные значения и суммы без потери точности."
+    },
+    {
+      "path": "app/business_workflow.php",
+      "kind": "PHP",
+      "purpose": "Определяет поля и полноту черновиков/рабочих записей, сверяет заказчика и связанные сделки, контрольные цифры реквизитов и исторические значения."
+    },
+    {
+      "path": "app/dashboard.php",
+      "kind": "PHP",
+      "purpose": "Собирает показатели главной страницы, месячные данные и ближайшие сроки в пределах доступных разделов."
+    },
+    {
+      "path": "app/demo_seed.php",
+      "kind": "PHP",
+      "purpose": "Заполняет новую учебную установку 273 вымышленными бизнес-записями и 284 PDF/ZIP-вложениями."
+    },
+    {
+      "path": "app/install_storage.php",
+      "kind": "PHP",
+      "purpose": "Выбирает закрытую папку вне сайта либо проверенную защищённую папку внутри сайта."
+    },
+    {
+      "path": "app/installer.php",
+      "kind": "PHP",
+      "purpose": "Управляет шестью шагами мастера, требованиями сервера, секретами в сессии, проверкой пустой базы и созданием схемы."
+    },
+    {
+      "path": "app/installer_view.php",
+      "kind": "PHP",
+      "purpose": "Формирует русские страницы начала, требований, подключения к БД, доступа администратора, подтверждения и результата."
+    },
+    {
+      "path": "app/maintenance.php",
+      "kind": "PHP",
+      "purpose": "Обеспечивает безопасные операции с приватными файлами, блокировку изменений и создание согласованной SQL-копии."
+    },
+    {
+      "path": "app/security.php",
+      "kind": "PHP",
+      "purpose": "Проверяет действующую сессию, пользователя и связанного сотрудника, права чтения/изменения/архива, CSRF и режим демонстрации."
+    },
+    {
+      "path": "app/settings_services.php",
+      "kind": "PHP",
+      "purpose": "Проверяет настройки, загружаемый значок сайта и снимки целостности, формирует SQL-копию."
+    },
+    {
+      "path": "app/ui_helpers.php",
+      "kind": "PHP",
+      "purpose": "Выдаёт общие SVG-иконки и версии CSS/JavaScript по содержимому файлов."
+    },
+    {
+      "path": "app/view_helpers.php",
+      "kind": "PHP",
+      "purpose": "Проверяет внутренние адреса возврата и показывает единые HTML-ошибки с правильным HTTP-кодом и обязательной подписью разработчика."
+    },
+    {
+      "path": "archive.php",
+      "kind": "PHP",
+      "purpose": "Просмотр архивных записей и разрешённое возвращение из архива."
+    },
+    {
+      "path": "assets/accessible-lookups.js",
+      "kind": "JavaScript",
+      "purpose": "Клавиатурное управление подсказками: стрелки, Enter, Escape, фокус и доступные состояния ARIA."
+    },
+    {
+      "path": "assets/app.css",
+      "kind": "CSS",
+      "purpose": "Общие размеры, таблицы, карточки, формы и навигация приложения."
+    },
+    {
+      "path": "assets/app.js",
+      "kind": "JavaScript",
+      "purpose": "Общая навигация, раскрытие мобильного меню и адаптация таблиц в карточки без потери полей."
+    },
+    {
+      "path": "assets/attribution.css",
+      "kind": "CSS",
+      "purpose": "Вид обязательной подписи разработчика и экрана нарушения целостности."
+    },
+    {
+      "path": "assets/attribution.js",
+      "kind": "JavaScript",
+      "purpose": "Проверяет текст, ссылку и видимость подписи разработчика."
+    },
+    {
+      "path": "assets/business-forms.js",
+      "kind": "JavaScript",
+      "purpose": "Меняет обязательность полей при выборе черновика, переносит разрешённые сведения выбранных связей и предупреждает об уходе с несохранённой формы."
+    },
+    {
+      "path": "assets/contact-form.js",
+      "kind": "JavaScript",
+      "purpose": "Проверяет поля ответственного лица, связывает ошибки с полями и подтверждает перенос между заказчиками."
+    },
+    {
+      "path": "assets/dashboard.css",
+      "kind": "CSS",
+      "purpose": "Оформление показателей, сроков и графиков главной страницы."
+    },
+    {
+      "path": "assets/demo-preview.js",
+      "kind": "JavaScript",
+      "purpose": "Отключает изменяющие поля и кнопки публичной демонстрации, сохраняя просмотр настоящих форм."
+    },
+    {
+      "path": "assets/docs/er.svg",
+      "kind": "SVG",
+      "purpose": "Основные связи девяти рабочих таблиц и перечень остальных семи."
+    },
+    {
+      "path": "assets/docs/platform.svg",
+      "kind": "SVG",
+      "purpose": "Схема ролей, рабочих разделов, операций и данных команды."
+    },
+    {
+      "path": "assets/docs/server.svg",
+      "kind": "SVG",
+      "purpose": "Схема HTTPS, веб-сервера, PHP, БД, хранилища и сопровождения."
+    },
+    {
+      "path": "assets/docs/structure.svg",
+      "kind": "SVG",
+      "purpose": "Графическая карта всех корневых каталогов с рекурсивными количествами."
+    },
+    {
+      "path": "assets/docs/technologies.svg",
+      "kind": "SVG",
+      "purpose": "Панель 13 подлинных логотипов технологий в общих карточках."
+    },
+    {
+      "path": "assets/docs/technology-logos/LICENSE",
+      "kind": "Настройка / документ",
+      "purpose": "Лицензия MIT для включённых логотипов Devicon."
+    },
+    {
+      "path": "assets/docs/technology-logos/SOURCE.json",
+      "kind": "JSON",
+      "purpose": "Проверяемые источники и SHA-256 оригинальных 13 логотипов."
+    },
+    {
+      "path": "assets/docs/technology-logos/apache.svg",
+      "kind": "SVG",
+      "purpose": "Оригинальный векторный логотип Apache из Devicon; источник и SHA-256 указаны в SOURCE.json."
+    },
+    {
+      "path": "assets/docs/technology-logos/css3.svg",
+      "kind": "SVG",
+      "purpose": "Оригинальный векторный логотип CSS3 из Devicon; источник и SHA-256 указаны в SOURCE.json."
+    },
+    {
+      "path": "assets/docs/technology-logos/git.svg",
+      "kind": "SVG",
+      "purpose": "Оригинальный векторный логотип Git из Devicon; источник и SHA-256 указаны в SOURCE.json."
+    },
+    {
+      "path": "assets/docs/technology-logos/github.svg",
+      "kind": "SVG",
+      "purpose": "Оригинальный векторный логотип GitHub из Devicon; источник и SHA-256 указаны в SOURCE.json."
+    },
+    {
+      "path": "assets/docs/technology-logos/githubactions.svg",
+      "kind": "SVG",
+      "purpose": "Оригинальный векторный логотип GitHub Actions из Devicon; источник и SHA-256 указаны в SOURCE.json."
+    },
+    {
+      "path": "assets/docs/technology-logos/html5.svg",
+      "kind": "SVG",
+      "purpose": "Оригинальный векторный логотип HTML5 из Devicon; источник и SHA-256 указаны в SOURCE.json."
+    },
+    {
+      "path": "assets/docs/technology-logos/javascript.svg",
+      "kind": "SVG",
+      "purpose": "Оригинальный векторный логотип JavaScript из Devicon; источник и SHA-256 указаны в SOURCE.json."
+    },
+    {
+      "path": "assets/docs/technology-logos/linux.svg",
+      "kind": "SVG",
+      "purpose": "Оригинальный векторный логотип Linux из Devicon; источник и SHA-256 указаны в SOURCE.json."
+    },
+    {
+      "path": "assets/docs/technology-logos/mysql.svg",
+      "kind": "SVG",
+      "purpose": "Оригинальный векторный логотип MySQL из Devicon; источник и SHA-256 указаны в SOURCE.json."
+    },
+    {
+      "path": "assets/docs/technology-logos/nginx.svg",
+      "kind": "SVG",
+      "purpose": "Оригинальный векторный логотип Nginx из Devicon; источник и SHA-256 указаны в SOURCE.json."
+    },
+    {
+      "path": "assets/docs/technology-logos/nodejs.svg",
+      "kind": "SVG",
+      "purpose": "Оригинальный векторный логотип Node.js из Devicon; источник и SHA-256 указаны в SOURCE.json."
+    },
+    {
+      "path": "assets/docs/technology-logos/php.svg",
+      "kind": "SVG",
+      "purpose": "Оригинальный векторный логотип PHP из Devicon; источник и SHA-256 указаны в SOURCE.json."
+    },
+    {
+      "path": "assets/docs/technology-logos/python.svg",
+      "kind": "SVG",
+      "purpose": "Оригинальный векторный логотип Python из Devicon; источник и SHA-256 указаны в SOURCE.json."
+    },
+    {
+      "path": "assets/docs/tendercrm-mark.svg",
+      "kind": "SVG",
+      "purpose": "Векторный знак продукта: молоток закупок и документ."
+    },
+    {
+      "path": "assets/filters.js",
+      "kind": "JavaScript",
+      "purpose": "Сворачивает и раскрывает GET-фильтры, показывает применённые условия и сохраняет доступность с клавиатуры."
+    },
+    {
+      "path": "assets/installer.css",
+      "kind": "CSS",
+      "purpose": "Единое оформление шагов, форм и итогов браузерной установки."
+    },
+    {
+      "path": "assets/installer.js",
+      "kind": "JavaScript",
+      "purpose": "Улучшает формы мастера: показывает подходящий вариант пути хранилища и состояние ожидания при отправке."
+    },
+    {
+      "path": "assets/print.css",
+      "kind": "CSS",
+      "purpose": "Предпросмотр и печать карточек с сохранением всех доступных полей."
+    },
+    {
+      "path": "assets/settings-dictionaries.js",
+      "kind": "JavaScript",
+      "purpose": "Добавляет строки справочников, открывает редактирование, сохраняет, отменяет и показывает ошибки запроса."
+    },
+    {
+      "path": "assets/settings.css",
+      "kind": "CSS",
+      "purpose": "Оформление вкладок, таблиц, форм и служебных состояний настроек."
+    },
+    {
+      "path": "assets/settings.js",
+      "kind": "JavaScript",
+      "purpose": "Отмечает несохранённые настройки и предупреждает об уходе на другую вкладку."
+    },
+    {
+      "path": "assets/tender-lookups.js",
+      "kind": "JavaScript",
+      "purpose": "Ищет заказчиков по ИНН/названию и действующие торговые площадки."
+    },
+    {
+      "path": "bank_guarantees/card.php",
+      "kind": "PHP",
+      "purpose": "Банковские гарантии: Полная карточка со связями, документами и доступными действиями."
+    },
+    {
+      "path": "bank_guarantees/card_print.php",
+      "kind": "PHP",
+      "purpose": "Банковские гарантии: Полный печатный вид карточки в пределах прав пользователя."
+    },
+    {
+      "path": "bank_guarantees/config.php",
+      "kind": "PHP",
+      "purpose": "Банковские гарантии: Подключение общего запуска из каталога раздела."
+    },
+    {
+      "path": "bank_guarantees/create.php",
+      "kind": "PHP",
+      "purpose": "Банковские гарантии: Форма новой записи или черновика и проверка сохранения."
+    },
+    {
+      "path": "bank_guarantees/customer_search.php",
+      "kind": "PHP",
+      "purpose": "Банковские гарантии: поиск доступных связанных заказчиков или площадок для формы."
+    },
+    {
+      "path": "bank_guarantees/delete.php",
+      "kind": "PHP",
+      "purpose": "Банковские гарантии: Архивирование записи после проверки права и версии."
+    },
+    {
+      "path": "bank_guarantees/edit.php",
+      "kind": "PHP",
+      "purpose": "Банковские гарантии: Редактирование с сохранением введённых полей и контролем версии."
+    },
+    {
+      "path": "bank_guarantees/index.php",
+      "kind": "PHP",
+      "purpose": "Банковские гарантии: Реестр с фильтрами и серверными страницами до 25 записей."
+    },
+    {
+      "path": "bin/build-release.py",
+      "kind": "Python",
+      "purpose": "Собирает отдельные source/hosting ZIP, проверяет подпись, состав и SHA-256."
+    },
+    {
+      "path": "bin/docs-inventory.py",
+      "kind": "Python",
+      "purpose": "Создаёт точные каталоги файлов и папок, русские описания и схему структуры."
+    },
+    {
+      "path": "bin/install.php",
+      "kind": "PHP",
+      "purpose": "Командная установка пустой базы через общий механизм браузерного мастера."
+    },
+    {
+      "path": "bin/migrate.php",
+      "kind": "PHP",
+      "purpose": "Проверка и применение обновлений схемы с аудитом данных и повторным запуском."
+    },
+    {
+      "path": "commercial_offers/card.php",
+      "kind": "PHP",
+      "purpose": "Коммерческие предложения: Полная карточка со связями, документами и доступными действиями."
+    },
+    {
+      "path": "commercial_offers/card_print.php",
+      "kind": "PHP",
+      "purpose": "Коммерческие предложения: Полный печатный вид карточки в пределах прав пользователя."
+    },
+    {
+      "path": "commercial_offers/config.php",
+      "kind": "PHP",
+      "purpose": "Коммерческие предложения: Подключение общего запуска из каталога раздела."
+    },
+    {
+      "path": "commercial_offers/create.php",
+      "kind": "PHP",
+      "purpose": "Коммерческие предложения: Форма новой записи или черновика и проверка сохранения."
+    },
+    {
+      "path": "commercial_offers/customer_search.php",
+      "kind": "PHP",
+      "purpose": "Коммерческие предложения: поиск доступных связанных заказчиков или площадок для формы."
+    },
+    {
+      "path": "commercial_offers/delete.php",
+      "kind": "PHP",
+      "purpose": "Коммерческие предложения: Архивирование записи после проверки права и версии."
+    },
+    {
+      "path": "commercial_offers/edit.php",
+      "kind": "PHP",
+      "purpose": "Коммерческие предложения: Редактирование с сохранением введённых полей и контролем версии."
+    },
+    {
+      "path": "commercial_offers/index.php",
+      "kind": "PHP",
+      "purpose": "Коммерческие предложения: Реестр с фильтрами и серверными страницами до 25 записей."
+    },
+    {
+      "path": "config.php",
+      "kind": "PHP",
+      "purpose": "Подключает общий запуск приложения и внешнюю конфигурацию."
+    },
+    {
+      "path": "contracts/card.php",
+      "kind": "PHP",
+      "purpose": "Договоры: Полная карточка со связями, документами и доступными действиями."
+    },
+    {
+      "path": "contracts/card_print.php",
+      "kind": "PHP",
+      "purpose": "Договоры: Полный печатный вид карточки в пределах прав пользователя."
+    },
+    {
+      "path": "contracts/config.php",
+      "kind": "PHP",
+      "purpose": "Договоры: Подключение общего запуска из каталога раздела."
+    },
+    {
+      "path": "contracts/create.php",
+      "kind": "PHP",
+      "purpose": "Договоры: Форма новой записи или черновика и проверка сохранения."
+    },
+    {
+      "path": "contracts/customer_search.php",
+      "kind": "PHP",
+      "purpose": "Договоры: поиск доступных связанных заказчиков или площадок для формы."
+    },
+    {
+      "path": "contracts/delete.php",
+      "kind": "PHP",
+      "purpose": "Договоры: Архивирование записи после проверки права и версии."
+    },
+    {
+      "path": "contracts/edit.php",
+      "kind": "PHP",
+      "purpose": "Договоры: Редактирование с сохранением введённых полей и контролем версии."
+    },
+    {
+      "path": "contracts/index.php",
+      "kind": "PHP",
+      "purpose": "Договоры: Реестр с фильтрами и серверными страницами до 25 записей."
+    },
+    {
+      "path": "customers/card.php",
+      "kind": "PHP",
+      "purpose": "Заказчики: Полная карточка со связями, документами и доступными действиями."
+    },
+    {
+      "path": "customers/card_print.php",
+      "kind": "PHP",
+      "purpose": "Заказчики: Полный печатный вид карточки в пределах прав пользователя."
+    },
+    {
+      "path": "customers/config.php",
+      "kind": "PHP",
+      "purpose": "Заказчики: Подключение общего запуска из каталога раздела."
+    },
+    {
+      "path": "customers/create.php",
+      "kind": "PHP",
+      "purpose": "Заказчики: Форма новой записи или черновика и проверка сохранения."
+    },
+    {
+      "path": "customers/delete.php",
+      "kind": "PHP",
+      "purpose": "Заказчики: Архивирование записи после проверки права и версии."
+    },
+    {
+      "path": "customers/edit.php",
+      "kind": "PHP",
+      "purpose": "Заказчики: Редактирование с сохранением введённых полей и контролем версии."
+    },
+    {
+      "path": "customers/index.php",
+      "kind": "PHP",
+      "purpose": "Заказчики: Реестр с фильтрами и серверными страницами до 25 записей."
+    },
+    {
+      "path": "database/migrations/20261031_workflow.php",
+      "kind": "PHP",
+      "purpose": "Миграция версий записей, истории, архива, прав и связей рабочих сделок."
+    },
+    {
+      "path": "database/schema.sql",
+      "kind": "SQL",
+      "purpose": "Начальная схема 16 таблиц, индексов и связей; рабочих записей не содержит."
+    },
+    {
+      "path": "deploy/attribution-prepend.php.example",
+      "kind": "Настройка / документ",
+      "purpose": "Пример доверенного серверного запуска проверки подписи до приложения."
+    },
+    {
+      "path": "deploy/monitor-config.example.json",
+      "kind": "JSON",
+      "purpose": "Шаблон параметров локального эксплуатационного монитора."
+    },
+    {
+      "path": "deploy/monitor.py",
+      "kind": "Python",
+      "purpose": "Проверяет HTTPS, службы, диск, ошибки и свежесть копии; пишет локальный результат."
+    },
+    {
+      "path": "deploy/nginx.conf.example",
+      "kind": "Настройка / документ",
+      "purpose": "Пример разрешённых маршрутов Nginx и закрытых внутренних каталогов."
+    },
+    {
+      "path": "deploy/php-fpm.conf.example",
+      "kind": "Настройка / документ",
+      "purpose": "Пример PHP-FPM: внешняя конфигурация, лимиты загрузки и журнал ошибок."
+    },
+    {
+      "path": "deploy/router.php",
+      "kind": "PHP",
+      "purpose": "Локальный роутер PHP для разработки с закрытием приватных путей."
+    },
+    {
+      "path": "deploy/tendercrm-monitor.service",
+      "kind": "Служба",
+      "purpose": "Пример службы systemd для одного запуска монитора."
+    },
+    {
+      "path": "deploy/tendercrm-monitor.timer",
+      "kind": "Таймер",
+      "purpose": "Пример таймера systemd, периодически запускающего монитор."
+    },
+    {
+      "path": "docs/ATTRIBUTION.md",
+      "kind": "Документ",
+      "purpose": "Авторство WDSR, подпись файлов и порядок подготовки изменённого выпуска."
+    },
+    {
+      "path": "docs/BACKEND.md",
+      "kind": "Документ",
+      "purpose": "Компоненты серверной обработки, транзакции и движение данных."
+    },
+    {
+      "path": "docs/BRANDING.md",
+      "kind": "Документ",
+      "purpose": "Правила знака продукта и источники графических материалов."
+    },
+    {
+      "path": "docs/BROWSER-JSON.md",
+      "kind": "Документ",
+      "purpose": "Что хранит браузер и в каких случаях приложение возвращает JSON."
+    },
+    {
+      "path": "docs/CHECKLIST.md",
+      "kind": "Документ",
+      "purpose": "Все 113 требований к README, применимость и подтверждения проверки."
+    },
+    {
+      "path": "docs/DATABASE.md",
+      "kind": "Документ",
+      "purpose": "Назначение 16 таблиц и связи; переход к полному машинному каталогу схемы."
+    },
+    {
+      "path": "docs/DEMO.md",
+      "kind": "Документ",
+      "purpose": "Вымышленные данные демонстрации, публичные роли и запрет изменений."
+    },
+    {
+      "path": "docs/DOCUMENTATION-VALIDATION.md",
+      "kind": "Документ",
+      "purpose": "Какие документы, схемы, ссылки и изображения проверены и чем подтверждены."
+    },
+    {
+      "path": "docs/FILE_CATALOG.json",
+      "kind": "JSON",
+      "purpose": "Машинная версия полного каталога путей и русских описаний файлов."
+    },
+    {
+      "path": "docs/FILE_CATALOG.md",
+      "kind": "Документ",
+      "purpose": "Полный русскоязычный каталог каждого поставляемого файла с ссылкой и назначением."
+    },
+    {
+      "path": "docs/HISTORY-SOURCES.json",
+      "kind": "JSON",
+      "purpose": "Источники сведений об истории версий без копирования старого Git-репозитория."
+    },
+    {
+      "path": "docs/HOSTING-README.md",
+      "kind": "Документ",
+      "purpose": "Самостоятельная инструкция README, помещаемая в корень архива хостинга."
+    },
+    {
+      "path": "docs/INDEX.md",
+      "kind": "Документ",
+      "purpose": "Навигация по полному комплекту документации проекта."
+    },
+    {
+      "path": "docs/INSTALL.md",
+      "kind": "Документ",
+      "purpose": "Пошаговая установка, требования хостинга и безопасное размещение хранилища."
+    },
+    {
+      "path": "docs/OPERATIONS.md",
+      "kind": "Документ",
+      "purpose": "Эксплуатация, резервирование, восстановление, обновление и мониторинг."
+    },
+    {
+      "path": "docs/QUALITY-GATES.md",
+      "kind": "Документ",
+      "purpose": "Обязательные границы проверок перед выпуском и условия их запуска."
+    },
+    {
+      "path": "docs/REFERENCE-REVIEW.md",
+      "kind": "Документ",
+      "purpose": "Сопоставление README с образцом и границы переноса его оформления."
+    },
+    {
+      "path": "docs/REFERENCE_INVENTORY.json",
+      "kind": "JSON",
+      "purpose": "Зафиксированный состав исследованного образца для сравнения документации."
+    },
+    {
+      "path": "docs/RELEASE-0.4.0.md",
+      "kind": "Документ",
+      "purpose": "Состав и подтверждённые проверки выпуска 0.4.0."
+    },
+    {
+      "path": "docs/REPOSITORY_INVENTORY.json",
+      "kind": "JSON",
+      "purpose": "Точный публичный состав: пути, размеры, SHA-256 и прямые/рекурсивные количества."
+    },
+    {
+      "path": "docs/ROUTES.md",
+      "kind": "Документ",
+      "purpose": "Понятное описание доступных HTTP-маршрутов и проверок доступа."
+    },
+    {
+      "path": "docs/ROUTE_CATALOG.json",
+      "kind": "JSON",
+      "purpose": "Машинный каталог маршрутов, методов, PHP-файлов и их назначения."
+    },
+    {
+      "path": "docs/SCHEMA_CATALOG.json",
+      "kind": "JSON",
+      "purpose": "Полный каталог колонок, индексов, внешних ключей и ограничений БД."
+    },
+    {
+      "path": "docs/SCREENSHOTS.md",
+      "kind": "Документ",
+      "purpose": "Полная галерея экранов с ролями, состояниями и происхождением снимков."
+    },
+    {
+      "path": "docs/SCRIPTS.md",
+      "kind": "Документ",
+      "purpose": "Назначение внутренних PHP/JS-компонентов, тестов и вспомогательных инструментов."
+    },
+    {
+      "path": "docs/SECURITY-ARCHITECTURE.md",
+      "kind": "Документ",
+      "purpose": "Границы доверия, права, CSRF, сессии, загрузки и приватные документы."
+    },
+    {
+      "path": "docs/STRUCTURE.md",
+      "kind": "Документ",
+      "purpose": "Все каталоги, их назначение и прямые количества файлов и подкаталогов."
+    },
+    {
+      "path": "docs/TECHNOLOGIES.md",
+      "kind": "Документ",
+      "purpose": "Используемые технологии, зависимости, лицензии и точные ограничения совместимости."
+    },
+    {
+      "path": "docs/TESTING.md",
+      "kind": "Документ",
+      "purpose": "Подготовка изолированного стенда и команды запуска проверок."
+    },
+    {
+      "path": "docs/UI_MAP.md",
+      "kind": "Документ",
+      "purpose": "Карта пользовательских экранов, форм, карточек и действий."
+    },
+    {
+      "path": "docs/UI_SCREENS.json",
+      "kind": "JSON",
+      "purpose": "Машинный перечень физических экранов и дополнительных состояний интерфейса."
+    },
+    {
+      "path": "docs/WORKFLOWS.md",
+      "kind": "Документ",
+      "purpose": "Последовательные сценарии семи реестров, связей, документов, истории и настроек."
+    },
+    {
+      "path": "download.php",
+      "kind": "PHP",
+      "purpose": "Выдаёт доступное пользователю вложение по безопасной ссылке."
+    },
+    {
+      "path": "download_backup.php",
+      "kind": "PHP",
+      "purpose": "Выдаёт SQL-копию только при разрешённом административном доступе."
+    },
+    {
+      "path": "executors/card.php",
+      "kind": "PHP",
+      "purpose": "Сотрудники: Полная карточка со связями, документами и доступными действиями."
+    },
+    {
+      "path": "executors/card_print.php",
+      "kind": "PHP",
+      "purpose": "Сотрудники: Полный печатный вид карточки в пределах прав пользователя."
+    },
+    {
+      "path": "executors/config.php",
+      "kind": "PHP",
+      "purpose": "Сотрудники: Подключение общего запуска из каталога раздела."
+    },
+    {
+      "path": "executors/create.php",
+      "kind": "PHP",
+      "purpose": "Сотрудники: Форма новой записи или черновика и проверка сохранения."
+    },
+    {
+      "path": "executors/delete.php",
+      "kind": "PHP",
+      "purpose": "Сотрудники: Архивирование записи после проверки права и версии."
+    },
+    {
+      "path": "executors/edit.php",
+      "kind": "PHP",
+      "purpose": "Сотрудники: Редактирование с сохранением введённых полей и контролем версии."
+    },
+    {
+      "path": "executors/index.php",
+      "kind": "PHP",
+      "purpose": "Сотрудники: Реестр с фильтрами и серверными страницами до 25 записей."
+    },
+    {
+      "path": "favicon.php",
+      "kind": "PHP",
+      "purpose": "Возвращает разрешённый значок сайта из приватного хранилища."
+    },
+    {
+      "path": "favicon.png",
+      "kind": "PNG",
+      "purpose": "Стандартный значок сайта, используемый без загруженного брендинга."
+    },
+    {
+      "path": "fix-permissions.php",
+      "kind": "PHP",
+      "purpose": "Закрытый старый служебный адрес, не меняющий права сервера."
+    },
+    {
+      "path": "footer.php",
+      "kind": "PHP",
+      "purpose": "Общий низ страницы, подключение сценариев и обязательное авторство."
+    },
+    {
+      "path": "header.php",
+      "kind": "PHP",
+      "purpose": "Общая шапка, навигация, оформление и контекст текущего раздела."
+    },
+    {
+      "path": "health.php",
+      "kind": "PHP",
+      "purpose": "Минимальный безопасный ответ для разрешённой проверки работоспособности."
+    },
+    {
+      "path": "history.php",
+      "kind": "PHP",
+      "purpose": "Сравнение изменений и восстановление разрешённой исторической версии записи."
+    },
+    {
+      "path": "index.php",
+      "kind": "PHP",
+      "purpose": "Главная страница с показателями, сроками, историей и шестью месячными графиками."
+    },
+    {
+      "path": "install.php",
+      "kind": "PHP",
+      "purpose": "Браузерный мастер новой пустой установки; после завершения закрывается."
+    },
+    {
+      "path": "instruction.php",
+      "kind": "PHP",
+      "purpose": "Пользовательское руководство внутри рабочего пространства."
+    },
+    {
+      "path": "login.php",
+      "kind": "PHP",
+      "purpose": "Совместимый адрес входа и форма авторизации с ограничением попыток."
+    },
+    {
+      "path": "logout.php",
+      "kind": "PHP",
+      "purpose": "Выход с завершением сессии по подтверждённому POST-запросу."
+    },
+    {
+      "path": "package-lock.json",
+      "kind": "JSON",
+      "purpose": "Точные версии npm-зависимостей для воспроизводимой установки тестов."
+    },
+    {
+      "path": "package.json",
+      "kind": "JSON",
+      "purpose": "Команды разработки и тестирования, а также версии npm-зависимостей."
+    },
+    {
+      "path": "pagination.php",
+      "kind": "PHP",
+      "purpose": "Общая пагинация: 10 или 25 записей, параметры списка и границы страниц."
+    },
+    {
+      "path": "playwright.config.js",
+      "kind": "JavaScript",
+      "purpose": "Настройка браузера, последовательного запуска и безопасности E2E-стенда."
+    },
+    {
+      "path": "profile.php",
+      "kind": "PHP",
+      "purpose": "Собственный аккаунт и смена пароля с проверкой текущего секрета."
+    },
+    {
+      "path": "resources/attribution-public.pem",
+      "kind": "Открытый ключ",
+      "purpose": "Открытый RSA-ключ; не даёт возможности подписать изменённое приложение."
+    },
+    {
+      "path": "resources/attribution.json",
+      "kind": "JSON",
+      "purpose": "Подписанный перечень защищённых файлов и данных авторства."
+    },
+    {
+      "path": "resources/attribution.sig",
+      "kind": "Подпись",
+      "purpose": "RSA-подпись перечня защищённых файлов."
+    },
+    {
+      "path": "resources/attribution.template.json",
+      "kind": "JSON",
+      "purpose": "Исходный шаблон перечня авторства для подготовки владельцем нового выпуска."
+    },
+    {
+      "path": "responsible_persons/card.php",
+      "kind": "PHP",
+      "purpose": "Ответственные заказчиков: Полная карточка со связями, документами и доступными действиями."
+    },
+    {
+      "path": "responsible_persons/card_print.php",
+      "kind": "PHP",
+      "purpose": "Ответственные заказчиков: Полный печатный вид карточки в пределах прав пользователя."
+    },
+    {
+      "path": "responsible_persons/config.php",
+      "kind": "PHP",
+      "purpose": "Ответственные заказчиков: Подключение общего запуска из каталога раздела."
+    },
+    {
+      "path": "responsible_persons/create.php",
+      "kind": "PHP",
+      "purpose": "Ответственные заказчиков: Форма новой записи или черновика и проверка сохранения."
+    },
+    {
+      "path": "responsible_persons/delete.php",
+      "kind": "PHP",
+      "purpose": "Ответственные заказчиков: Архивирование записи после проверки права и версии."
+    },
+    {
+      "path": "responsible_persons/edit.php",
+      "kind": "PHP",
+      "purpose": "Ответственные заказчиков: Редактирование с сохранением введённых полей и контролем версии."
+    },
+    {
+      "path": "responsible_persons/index.php",
+      "kind": "PHP",
+      "purpose": "Ответственные заказчиков: Реестр с фильтрами и серверными страницами до 25 записей."
+    },
+    {
+      "path": "robots.txt",
+      "kind": "Настройка / документ",
+      "purpose": "Правила индексации служебного приложения поисковыми роботами."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/bank_guarantees-card-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Банковские гарантии»: карточка, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/bank_guarantees-create-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Банковские гарантии»: форма создания, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/bank_guarantees-print-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Банковские гарантии»: печатная карточка, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/commercial_offers-card-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Коммерческие предложения»: карточка, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/commercial_offers-create-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Коммерческие предложения»: форма создания, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/commercial_offers-print-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Коммерческие предложения»: печатная карточка, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/contracts-card-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Договоры»: карточка, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/contracts-create-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Договоры»: форма создания, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/contracts-print-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Договоры»: печатная карточка, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/customers-card-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Заказчики»: карточка, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/customers-card-390.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Заказчики»: карточка, ширина 390 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/customers-create-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Заказчики»: форма создания, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/customers-create-390.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Заказчики»: форма создания, ширина 390 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/customers-print-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Заказчики»: печатная карточка, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/dashboard-manager-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Главная»: роль «Руководитель», ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/dashboard-user-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Главная»: роль «Пользователь», ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/executors-card-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Сотрудники»: карточка, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/executors-create-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Сотрудники»: форма создания, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/executors-print-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Сотрудники»: печатная карточка, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/login-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Вход»: экран, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/login-390.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Вход»: экран, ширина 390 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/responsible_persons-card-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Ответственные заказчиков»: карточка, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/responsible_persons-create-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Ответственные заказчиков»: форма создания, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/responsible_persons-print-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Ответственные заказчиков»: печатная карточка, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/tenders-card-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Тендеры»: карточка, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/tenders-card-390.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Тендеры»: карточка, ширина 390 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/tenders-create-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Тендеры»: форма создания, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/tenders-create-390.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Тендеры»: форма создания, ширина 390 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/catalog/tenders-print-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Тендеры»: печатная карточка, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/contacts-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Ответственные заказчиков»: реестр, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/contracts-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Договоры»: реестр, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/customers-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Заказчики»: реестр, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/dashboard-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Главная»: экран, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/dashboard-390.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Главная»: экран, ширина 390 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/dictionaries-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Справочники»: экран, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/employees-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Сотрудники»: реестр, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/guarantees-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Банковские гарантии»: реестр, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/manifest.json",
+      "kind": "JSON",
+      "purpose": "Состав галереи и происхождение снимков рабочего приложения."
+    },
+    {
+      "path": "screenshots/0.4.0/application/offers-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Коммерческие предложения»: реестр, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/tender-create-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Тендеры»: форма создания, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/application/tenders-1440.png",
+      "kind": "PNG",
+      "purpose": "Раздел «Тендеры»: реестр, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/installer/installer-administrator-1440.png",
+      "kind": "PNG",
+      "purpose": "Мастер установки: доступ администратора, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/installer/installer-administrator-390.png",
+      "kind": "PNG",
+      "purpose": "Мастер установки: доступ администратора, ширина 390 px."
+    },
+    {
+      "path": "screenshots/0.4.0/installer/installer-database-1440.png",
+      "kind": "PNG",
+      "purpose": "Мастер установки: параметры базы, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/installer/installer-database-390.png",
+      "kind": "PNG",
+      "purpose": "Мастер установки: параметры базы, ширина 390 px."
+    },
+    {
+      "path": "screenshots/0.4.0/installer/installer-requirements-1440.png",
+      "kind": "PNG",
+      "purpose": "Мастер установки: проверка требований, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/installer/installer-requirements-390.png",
+      "kind": "PNG",
+      "purpose": "Мастер установки: проверка требований, ширина 390 px."
+    },
+    {
+      "path": "screenshots/0.4.0/installer/installer-review-1440.png",
+      "kind": "PNG",
+      "purpose": "Мастер установки: подтверждение, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/installer/installer-review-390.png",
+      "kind": "PNG",
+      "purpose": "Мастер установки: подтверждение, ширина 390 px."
+    },
+    {
+      "path": "screenshots/0.4.0/installer/installer-success-1440.png",
+      "kind": "PNG",
+      "purpose": "Мастер установки: готовая установка, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/installer/installer-success-390.png",
+      "kind": "PNG",
+      "purpose": "Мастер установки: готовая установка, ширина 390 px."
+    },
+    {
+      "path": "screenshots/0.4.0/installer/installer-welcome-1440.png",
+      "kind": "PNG",
+      "purpose": "Мастер установки: начало, ширина 1440 px."
+    },
+    {
+      "path": "screenshots/0.4.0/installer/installer-welcome-390.png",
+      "kind": "PNG",
+      "purpose": "Мастер установки: начало, ширина 390 px."
+    },
+    {
+      "path": "screenshots/0.4.0/installer/manifest.json",
+      "kind": "JSON",
+      "purpose": "Состав галереи и происхождение снимков мастера установки."
+    },
+    {
+      "path": "settings.php",
+      "kind": "PHP",
+      "purpose": "Общий контейнер восьми административных вкладок настроек."
+    },
+    {
+      "path": "settings/check_orphaned_files.php",
+      "kind": "PHP",
+      "purpose": "Находит старые приватные файлы без текущих и исторических ссылок."
+    },
+    {
+      "path": "settings/clean_orphaned_files.php",
+      "kind": "PHP",
+      "purpose": "Повторно проверяет выбранные кандидаты и безопасно удаляет только сироты."
+    },
+    {
+      "path": "settings/data_loader.php",
+      "kind": "PHP",
+      "purpose": "Загружает данные вкладок, количества и независимые страницы списков настроек."
+    },
+    {
+      "path": "settings/dict_handler.php",
+      "kind": "PHP",
+      "purpose": "Добавляет, изменяет и удаляет элементы только разрешённых справочников."
+    },
+    {
+      "path": "settings/handlers.php",
+      "kind": "PHP",
+      "purpose": "Принимает разрешённые операции настроек с проверкой CSRF и прав."
+    },
+    {
+      "path": "settings/tab_backup.php",
+      "kind": "PHP",
+      "purpose": "Создание и список SQL-копий, восстановление и проверка целостности файлов."
+    },
+    {
+      "path": "settings/tab_dictionaries.php",
+      "kind": "PHP",
+      "purpose": "Таблицы пяти справочников и встроенные формы добавления и изменения."
+    },
+    {
+      "path": "settings/tab_history.php",
+      "kind": "PHP",
+      "purpose": "Общий журнал аудита с фильтрами и переходами к истории записи."
+    },
+    {
+      "path": "settings/tab_permissions.php",
+      "kind": "PHP",
+      "purpose": "Состояние PHP и хранилища, проверка и очистка неиспользуемых файлов."
+    },
+    {
+      "path": "settings/tab_platform.php",
+      "kind": "PHP",
+      "purpose": "Название организации и загрузка значка рабочего пространства."
+    },
+    {
+      "path": "settings/tab_seo.php",
+      "kind": "PHP",
+      "purpose": "Формы заголовков и описаний страниц с контролем доступных ключей."
+    },
+    {
+      "path": "settings/tab_support.php",
+      "kind": "PHP",
+      "purpose": "Сохранённый отключённый фрагмент прежней вкладки помощи; в меню не выводится."
+    },
+    {
+      "path": "settings/tab_templates.php",
+      "kind": "PHP",
+      "purpose": "Выбор и предпросмотр тем оформления рабочего пространства."
+    },
+    {
+      "path": "settings/tab_users.php",
+      "kind": "PHP",
+      "purpose": "Список аккаунтов с отдельными правами, состоянием и действиями администратора."
+    },
+    {
+      "path": "setup.php",
+      "kind": "PHP",
+      "purpose": "Закрытый совместимый адрес старого установщика, не запускающий настройку БД."
+    },
+    {
+      "path": "sitemap.xml",
+      "kind": "XML",
+      "purpose": "Публичные адреса, перечисленные для поисковых систем."
+    },
+    {
+      "path": "sync_executors.php",
+      "kind": "PHP",
+      "purpose": "Совместимый переход к явному созданию аккаунта без массовой синхронизации."
+    },
+    {
+      "path": "tenders/card.php",
+      "kind": "PHP",
+      "purpose": "Тендеры: Полная карточка со связями, документами и доступными действиями."
+    },
+    {
+      "path": "tenders/card_print.php",
+      "kind": "PHP",
+      "purpose": "Тендеры: Полный печатный вид карточки в пределах прав пользователя."
+    },
+    {
+      "path": "tenders/config.php",
+      "kind": "PHP",
+      "purpose": "Тендеры: Подключение общего запуска из каталога раздела."
+    },
+    {
+      "path": "tenders/create.php",
+      "kind": "PHP",
+      "purpose": "Тендеры: Форма новой записи или черновика и проверка сохранения."
+    },
+    {
+      "path": "tenders/delete.php",
+      "kind": "PHP",
+      "purpose": "Тендеры: Архивирование записи после проверки права и версии."
+    },
+    {
+      "path": "tenders/edit.php",
+      "kind": "PHP",
+      "purpose": "Тендеры: Редактирование с сохранением введённых полей и контролем версии."
+    },
+    {
+      "path": "tenders/index.php",
+      "kind": "PHP",
+      "purpose": "Тендеры: Реестр с фильтрами и серверными страницами до 25 записей."
+    },
+    {
+      "path": "tenders/search_customers.php",
+      "kind": "PHP",
+      "purpose": "Тендеры: поиск доступных связанных заказчиков или площадок для формы."
+    },
+    {
+      "path": "tenders/search_platforms.php",
+      "kind": "PHP",
+      "purpose": "Тендеры: поиск доступных связанных заказчиков или площадок для формы."
+    },
+    {
+      "path": "tests/attribution-browser.cjs",
+      "kind": "JavaScript",
+      "purpose": "Изолированный настоящий браузер: штатная подпись, скрытие/подмена/удаление, окно 1 px и возврат к обычной ширине."
+    },
+    {
+      "path": "tests/business_http_smoke.py",
+      "kind": "Python",
+      "purpose": "Серверный проход по основным бизнес-формам: создание, изменение и отклонение некорректных значений."
+    },
+    {
+      "path": "tests/business_validation.php",
+      "kind": "PHP",
+      "purpose": "Проверка полей, дат, сумм, реквизитов и ссылок через общий PHP-проверяющий компонент с настоящей тестовой БД."
+    },
+    {
+      "path": "tests/business_workflow.php",
+      "kind": "PHP",
+      "purpose": "Проверка черновиков, связей тендер/предложение/договор/гарантия, выдачи доступа сотруднику и смены собственного пароля в изолированной БД."
+    },
+    {
+      "path": "tests/create_baseline.js",
+      "kind": "JavaScript",
+      "purpose": "Создаёт небольшой синтетический набор для браузерных проверок и сохраняет идентификаторы в игнорируемом файле."
+    },
+    {
+      "path": "tests/dashboard-pressed-contrast.cjs",
+      "kind": "JavaScript",
+      "purpose": "Измеряет читаемость виджетов главной страницы при наведении, фокусе и нажатии; сохраняет визуальные подтверждения на стенде."
+    },
+    {
+      "path": "tests/dashboard-stat-states.cjs",
+      "kind": "JavaScript",
+      "purpose": "Проверяет состояния плиток статистики, фон, рамку и читаемость текста в темах оформления."
+    },
+    {
+      "path": "tests/dashboard_state.php",
+      "kind": "PHP",
+      "purpose": "Проверяет выбранный год, месячные диапазоны и состояние данных главной страницы средствами PHP."
+    },
+    {
+      "path": "tests/db.php",
+      "kind": "PHP",
+      "purpose": "Проверяет соединение, схему, ключи и допустимость тестового окружения перед сценариями с БД."
+    },
+    {
+      "path": "tests/deploy_routes.py",
+      "kind": "Python",
+      "purpose": "Сверяет правила разрешённых и запрещённых HTTP-путей в конфигурациях веб-сервера и локального маршрутизатора."
+    },
+    {
+      "path": "tests/distribution-privacy.py",
+      "kind": "Python",
+      "purpose": "Проверяет состав подготовленной поставки на запрещённые каталоги, выгрузки и совпадения с переданными закрытыми образцами."
+    },
+    {
+      "path": "tests/documentation-consistency.py",
+      "kind": "Python",
+      "purpose": "Сверяет относительные ссылки, якоря, SVG, перечни маршрутов/таблиц и 113 пунктов оформления."
+    },
+    {
+      "path": "tests/e2e/accounts-v3.spec.js",
+      "kind": "JavaScript",
+      "purpose": "Проверяет сохранение/снятие связи с сотрудником, версии учётной записи, конфликт 409 и раздельные права; подтверждает, что старые поля сотрудника не меняют авторизацию."
+    },
+    {
+      "path": "tests/e2e/attachment-labels.spec.js",
+      "kind": "JavaScript",
+      "purpose": "Создаёт по два вложения для трёх редакторов и проверяет уникальность идентификаторов, независимость флажков удаления и нейтральный заголовок группы."
+    },
+    {
+      "path": "tests/e2e/browser.spec.js",
+      "kind": "JavaScript",
+      "purpose": "Проверяет реальные браузерные страницы, навигацию, формы и ошибки JavaScript на подготовленном стенде."
+    },
+    {
+      "path": "tests/e2e/business.spec.js",
+      "kind": "JavaScript",
+      "purpose": "Проходит создание и изменение семи разделов, ошибки дат/сумм/дубликатов/связей, сохранение цепочки при архивировании и явную выдачу доступа сотруднику."
+    },
+    {
+      "path": "tests/e2e/contact-browser.spec.js",
+      "kind": "JavaScript",
+      "purpose": "Проверяет в браузере форму ответственного лица, связанные поля и подтверждённый перенос контакта."
+    },
+    {
+      "path": "tests/e2e/deadline-boundary.spec.js",
+      "kind": "JavaScript",
+      "purpose": "Создаёт сроки по обе стороны текущего времени и проверяет совпадение главной страницы и отфильтрованного списка без пересечения диапазонов."
+    },
+    {
+      "path": "tests/e2e/fixtures.js",
+      "kind": "JavaScript",
+      "purpose": "Общие синтетические данные для браузерных сценариев: согласованные заказчики, профили, тендеры и документы."
+    },
+    {
+      "path": "tests/e2e/form-state.spec.js",
+      "kind": "JavaScript",
+      "purpose": "Проверяет, что ответ 422 сохраняет подпись выбранного заказчика и его идентификатор в новой и изменяемой форме."
+    },
+    {
+      "path": "tests/e2e/form-ui.spec.js",
+      "kind": "JavaScript",
+      "purpose": "Проверяет клавиатуру и отмену редактора справочника, подписи полей без JavaScript и безопасное отображение текста сотрудника в списке выбора."
+    },
+    {
+      "path": "tests/e2e/foundation.spec.js",
+      "kind": "JavaScript",
+      "purpose": "Два независимых клиента, конфликт версий, исторические вложения, архив/восстановление, раздельные права, CSRF и запреты демонстрационного режима."
+    },
+    {
+      "path": "tests/e2e/helpers.js",
+      "kind": "JavaScript",
+      "purpose": "Общие функции входа, HTTP-запросов, чтения тестовой БД и очистки принадлежащих сценарию данных."
+    },
+    {
+      "path": "tests/e2e/lookup-keyboard.spec.js",
+      "kind": "JavaScript",
+      "purpose": "Проверяет стрелки/Enter/Escape/Tab в поиске заказчика и тендера, устаревшие ответы и сброс дочерней связи после смены заказчика."
+    },
+    {
+      "path": "tests/e2e/maintenance.spec.js",
+      "kind": "JavaScript",
+      "purpose": "Проверяет, что исключительная блокировка копирования приостанавливает запись, но сохраняет вход и чтение; очистка отвергает чужие, свежие и используемые документы."
+    },
+    {
+      "path": "tests/e2e/native-filters.spec.js",
+      "kind": "JavaScript",
+      "purpose": "Отправляет настоящие GET-формы фильтров и сверяет применённые значения, сброс, переходы и сохранение контекста."
+    },
+    {
+      "path": "tests/e2e/platform-v3.spec.js",
+      "kind": "JavaScript",
+      "purpose": "Проверяет общий health GET/HEAD без сессии, фильтры истории, доступную диагностику и совпадение сроков/графиков со списками."
+    },
+    {
+      "path": "tests/e2e/product-ux.spec.js",
+      "kind": "JavaScript",
+      "purpose": "Пустые результаты и сброс, HTTP-ошибки карточек, архив по версии, возврат того же ID и сохранение текста устаревшего редактора."
+    },
+    {
+      "path": "tests/e2e/profile-v3.spec.js",
+      "kind": "JavaScript",
+      "purpose": "Проверяет смену собственного пароля с текущим паролем, ограничения режима чтения/демо и отзыв старой сессии."
+    },
+    {
+      "path": "tests/e2e/relations.spec.js",
+      "kind": "JavaScript",
+      "purpose": "Проверяет запрет противоречащей смены заказчика тендера при существующих гарантиях, включая сохранённые архивные связи."
+    },
+    {
+      "path": "tests/e2e/security-extra.spec.js",
+      "kind": "JavaScript",
+      "purpose": "Проверяет право и принадлежность документов, немедленный отзыв сессии после сброса пароля и отсутствие обратной синхронизации старых полей сотрудника."
+    },
+    {
+      "path": "tests/e2e/security.spec.js",
+      "kind": "JavaScript",
+      "purpose": "Проверяет анонимный доступ, подмену метода, отсутствие/ошибку CSRF и попытки пользователя без прав открыть разделы и административные действия."
+    },
+    {
+      "path": "tests/e2e/seo.spec.js",
+      "kind": "JavaScript",
+      "purpose": "Проверяет существующие ключи страниц и отказ некорректным метаданным без повреждения прежних настроек."
+    },
+    {
+      "path": "tests/e2e/settings-extra.spec.js",
+      "kind": "JavaScript",
+      "purpose": "Настоящий PNG принимается как значок сайта; SVG, подмена содержимого, чрезмерный размер и габариты отвергаются с сохранением прежнего значка."
+    },
+    {
+      "path": "tests/e2e/settings.spec.js",
+      "kind": "JavaScript",
+      "purpose": "Проверяет поля настроек, смену темы, действия справочников и создание/проверку/замену/удаление снимков целостности."
+    },
+    {
+      "path": "tests/e2e/uploads.spec.js",
+      "kind": "JavaScript",
+      "purpose": "Проверяет группы ZIP тендера и документы других разделов, совпадение скачанных байтов, неверный формат/размер/имя, замену и сохранение файлов для истории."
+    },
+    {
+      "path": "tests/e2e/users.spec.js",
+      "kind": "JavaScript",
+      "purpose": "Создаёт отдельный доступ, меняет шесть групп прав, отключает/включает, сбрасывает пароль и удаляет его; проверяет дубликаты, массивы и длину пароля в байтах."
+    },
+    {
+      "path": "tests/filters-dom.cjs",
+      "kind": "JavaScript",
+      "purpose": "Автономно проверяет раскрытие фильтров и счётчик применённых значений на браузерных HTML-примерах, без подключения к БД."
+    },
+    {
+      "path": "tests/foundation_security.php",
+      "kind": "PHP",
+      "purpose": "Проверяет роли и действия, режим чтения/демо, безопасные адреса возврата и очистку секретов в данных истории средствами PHP."
+    },
+    {
+      "path": "tests/foundation_transactions.php",
+      "kind": "PHP",
+      "purpose": "В настоящей тестовой БД проверяет целостность транзакций, версии, историю, архив, откат ошибок и сохранение документов."
+    },
+    {
+      "path": "tests/hosting-package.py",
+      "kind": "Python",
+      "purpose": "Распаковывает архив в отдельную папку, сверяет все файлы и контрольные суммы, синтаксис PHP и подпись; не выполняет установку в рабочую БД."
+    },
+    {
+      "path": "tests/installer-browser.cjs",
+      "kind": "JavaScript",
+      "purpose": "Проходит настоящий мастер на копии исходников или распакованного архива: чистая/учебная установка, непустая база и отказ DDL, экран 320 px и очистка собственных временных баз."
+    },
+    {
+      "path": "tests/installer-db.php",
+      "kind": "PHP",
+      "purpose": "Служебный JSON-мост браузерного теста: создаёт, проверяет и удаляет только базы со строго ограниченными случайными именами; отдельно проверяет подключение учётной записи только для чтения."
+    },
+    {
+      "path": "tests/installer-router.php",
+      "kind": "PHP",
+      "purpose": "Только локальный маршрутизатор тестового PHP-сервера, использующий корень скопированной поставки."
+    },
+    {
+      "path": "tests/installer-storage-qa.py",
+      "kind": "Python",
+      "purpose": "На собственном локальном HTTP-сервере проверяет закрытое хранилище и отказ до записи секретов при доступном приватном файле, перенаправлении или неверном контрольном ответе."
+    },
+    {
+      "path": "tests/installer.php",
+      "kind": "PHP",
+      "purpose": "Проверяет правила мастера без БД: конфигурацию, пароль, указатель установленной системы, блокировки, PDF и ZIP."
+    },
+    {
+      "path": "tests/layout-five-fixes.cjs",
+      "kind": "JavaScript",
+      "purpose": "Узкий браузерный набор для исправлений компоновки, размеров управляющих элементов и текста в обеих темах."
+    },
+    {
+      "path": "tests/monitor.py",
+      "kind": "Python",
+      "purpose": "Проверяет обработку состояний локального монитора, пороги, ошибки и формирование безопасного результата на тестовых входах."
+    },
+    {
+      "path": "tests/nginx-config.py",
+      "kind": "Python",
+      "purpose": "Проверяет пример Nginx на изолированной конфигурации, разрешённые маршруты и запреты служебных путей; рабочую службу не перезапускает."
+    },
+    {
+      "path": "tests/pagination-browser.cjs",
+      "kind": "JavaScript",
+      "purpose": "PHP формирует настоящие управляющие элементы страниц; браузер проверяет их обработчики на перехваченных локальных страницах без БД и учётных данных."
+    },
+    {
+      "path": "tests/pagination-qa.cjs",
+      "kind": "JavaScript",
+      "purpose": "Читает ожидаемый порядок ID из локальной тестовой БД и обходит все страницы семи списков по 10/25 строк; не скрывает повторные строки глобальным удалением дубликатов."
+    },
+    {
+      "path": "tests/pagination.php",
+      "kind": "PHP",
+      "purpose": "Проверяет размер 10/25, пустые списки, границы страниц, независимые параметры, сохранение фильтров и экранирование ссылок без подключения к БД."
+    },
+    {
+      "path": "tests/public-demo.php",
+      "kind": "PHP",
+      "purpose": "Проверяет отдельные публичные роли и общие серверные запреты режима демонстрации; не переносит общий пароль в пользовательскую установку."
+    },
+    {
+      "path": "tests/qa-environment.php",
+      "kind": "PHP",
+      "purpose": "Проверяет допустимые и недопустимые параметры тестового окружения, чтобы сценарии не приняли рабочую БД за стенд."
+    },
+    {
+      "path": "tests/qa_guard.php",
+      "kind": "PHP",
+      "purpose": "Общая проверка режима testing, имени базы и локального сервера."
+    },
+    {
+      "path": "tests/release-build.py",
+      "kind": "Python",
+      "purpose": "Временные копии репозитория: состав двух архивов, повторяемость сборки, исключения и сверка реестра/Git-индекса; сеть и публикация не выполняются."
+    },
+    {
+      "path": "tests/restore.php",
+      "kind": "PHP",
+      "purpose": "Восстанавливает SQL-копию в явно указанную отдельную тестовую БД и сравнивает таблицы, строки и содержимое."
+    },
+    {
+      "path": "tests/run-quality.cjs",
+      "kind": "JavaScript",
+      "purpose": "Последовательно запускает наборы без БД, с БД и через HTTP; сохраняет итоговые статусы."
+    },
+    {
+      "path": "tests/security_helpers.php",
+      "kind": "PHP",
+      "purpose": "Проверяет безопасные пути документов, HTTP-методы, CSRF и вспомогательные функции защиты средствами PHP."
+    },
+    {
+      "path": "tests/seed.php",
+      "kind": "PHP",
+      "purpose": "Подготавливает тестовые роли, права и случайные пароли в изолированной БД; секреты сохраняет в игнорируемом файле."
+    },
+    {
+      "path": "tests/seo-visual-fixture.php",
+      "kind": "PHP",
+      "purpose": "Добавляет несколько синтетических SEO-строк только в пустую таблицу локального стенда."
+    },
+    {
+      "path": "tests/ui-refresh-focused.cjs",
+      "kind": "JavaScript",
+      "purpose": "Снимает состояния плиток, строк, навигации и фильтров для узкой проверки оформления на синтетическом локальном стенде."
+    },
+    {
+      "path": "tests/ui_assets.php",
+      "kind": "PHP",
+      "purpose": "Проверяет общие иконки, адреса CSS/JavaScript и управление версиями ресурсов без обращения к БД."
+    },
+    {
+      "path": "tests/ux-audit.cjs",
+      "kind": "JavaScript",
+      "purpose": "Обходит доступные страницы в браузере и записывает размеры, ошибки и снимки для визуального просмотра на стенде."
+    },
+    {
+      "path": "tests/ux-engines.cjs",
+      "kind": "JavaScript",
+      "purpose": "Сравнивает выбранные браузерные движки на существующих страницах стенда; успех одного движка не означает поддержку всех браузеров."
+    },
+    {
+      "path": "tests/ux-fixtures.cjs",
+      "kind": "JavaScript",
+      "purpose": "Подготавливает синтетические примеры для старшего набора визуальных проверок; не предназначен для рабочего сайта."
+    },
+    {
+      "path": "tests/ux-interactions.cjs",
+      "kind": "JavaScript",
+      "purpose": "Проверяет настоящие пользовательские взаимодействия: навигацию, фокус и доступные управляющие элементы."
+    },
+    {
+      "path": "tests/ux-login-audit.cjs",
+      "kind": "JavaScript",
+      "purpose": "Проверяет страницу входа на разных ширинах, видимость полей, клавиатурный фокус и геометрию."
+    },
+    {
+      "path": "tests/ux-print-audit.cjs",
+      "kind": "JavaScript",
+      "purpose": "Проверяет печатные страницы, их ширину и обязательные сведения разработчика."
+    },
+    {
+      "path": "tests/visual-accessibility.cjs",
+      "kind": "JavaScript",
+      "purpose": "Измеряет доступные подписи, фокус и состояния полей в браузере; не заменяет ручную проверку экранным диктором."
+    },
+    {
+      "path": "tests/visual-baseline.cjs",
+      "kind": "JavaScript",
+      "purpose": "Собирает исходные снимки и размеры страниц для сравнения последующих изменений оформления."
+    },
+    {
+      "path": "tests/visual-contact-gallery.cjs",
+      "kind": "JavaScript",
+      "purpose": "Создаёт обзорные листы из готовых снимков, сохраняя оригиналы; длинные страницы показывает верхним и нижним фрагментом."
+    },
+    {
+      "path": "tests/visual-fixtures.cjs",
+      "kind": "JavaScript",
+      "purpose": "Создаёт длинные синтетические записи и имена документов в локальной тестовой базе для проверки переносов и заполненных карточек."
+    },
+    {
+      "path": "tests/visual-geometry-selftest.cjs",
+      "kind": "JavaScript",
+      "purpose": "Проверяет сам измеритель геометрии на намеренно правильных и сломанных примерах, чтобы исключить ложный успешный результат."
+    },
+    {
+      "path": "tests/visual-geometry.cjs",
+      "kind": "JavaScript",
+      "purpose": "Общий измеритель переполнения, пересечений, таблиц, полей и действий."
+    },
+    {
+      "path": "tests/visual-matrix.cjs",
+      "kind": "JavaScript",
+      "purpose": "Последовательно обходит набор страниц в двух темах и выбранных ширинах; сохраняет снимки и измерения."
+    },
+    {
+      "path": "tests/visual-print-inspect.py",
+      "kind": "Python",
+      "purpose": "Анализирует полученные печатные материалы и результат вывода; используется после браузерного формирования PDF."
+    },
+    {
+      "path": "tests/visual-print.cjs",
+      "kind": "JavaScript",
+      "purpose": "Формирует настоящие браузерные PDF заполненных синтетических карточек; исходные сведения берёт только из разрешённого локального стенда."
+    },
+    {
+      "path": "tests/visual-status.cjs",
+      "kind": "JavaScript",
+      "purpose": "Собирает заполненные состояния статусов для проверки подписей, переносов и размеров элементов."
+    },
+    {
+      "path": "tests/workflow-http.cjs",
+      "kind": "JavaScript",
+      "purpose": "Проверяет сквозные связи, черновики и права через настоящие HTTP-запросы на изолированном стенде; очищает собственные синтетические записи."
+    },
+    {
+      "path": "theme_config.php",
+      "kind": "PHP",
+      "purpose": "Загрузка доступных тем и выбор активного оформления."
+    },
+    {
+      "path": "themes/default/bank_guarantees.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «Банковские гарантии» для темы «Классическая»."
+    },
+    {
+      "path": "themes/default/charts.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «месячных графиков» для темы «Классическая»."
+    },
+    {
+      "path": "themes/default/commercial_offers.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «Коммерческие предложения» для темы «Классическая»."
+    },
+    {
+      "path": "themes/default/contracts.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «Договоры» для темы «Классическая»."
+    },
+    {
+      "path": "themes/default/customers.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «Заказчики» для темы «Классическая»."
+    },
+    {
+      "path": "themes/default/executors.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «Сотрудники» для темы «Классическая»."
+    },
+    {
+      "path": "themes/default/filters.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «фильтров реестра» для темы «Классическая»."
+    },
+    {
+      "path": "themes/default/home.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «главной страницы» для темы «Классическая»."
+    },
+    {
+      "path": "themes/default/instruction.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «пользовательского руководства» для темы «Классическая»."
+    },
+    {
+      "path": "themes/default/login.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «формы входа» для темы «Классическая»."
+    },
+    {
+      "path": "themes/default/main.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «общей навигации и страниц» для темы «Классическая»."
+    },
+    {
+      "path": "themes/default/pagination.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «навигации по страницам» для темы «Классическая»."
+    },
+    {
+      "path": "themes/default/responsible_persons.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «Ответственные заказчиков» для темы «Классическая»."
+    },
+    {
+      "path": "themes/default/settings.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «настроек» для темы «Классическая»."
+    },
+    {
+      "path": "themes/default/tenders.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «Тендеры» для темы «Классическая»."
+    },
+    {
+      "path": "themes/default/theme_info.json",
+      "kind": "JSON",
+      "purpose": "Название, версия и описание темы «Классическая»."
+    },
+    {
+      "path": "themes/minimal/bank_guarantees.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «Банковские гарантии» для темы «Минимальная»."
+    },
+    {
+      "path": "themes/minimal/charts.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «месячных графиков» для темы «Минимальная»."
+    },
+    {
+      "path": "themes/minimal/commercial_offers.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «Коммерческие предложения» для темы «Минимальная»."
+    },
+    {
+      "path": "themes/minimal/contracts.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «Договоры» для темы «Минимальная»."
+    },
+    {
+      "path": "themes/minimal/customers.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «Заказчики» для темы «Минимальная»."
+    },
+    {
+      "path": "themes/minimal/executors.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «Сотрудники» для темы «Минимальная»."
+    },
+    {
+      "path": "themes/minimal/filters.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «фильтров реестра» для темы «Минимальная»."
+    },
+    {
+      "path": "themes/minimal/home.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «главной страницы» для темы «Минимальная»."
+    },
+    {
+      "path": "themes/minimal/instruction.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «пользовательского руководства» для темы «Минимальная»."
+    },
+    {
+      "path": "themes/minimal/login.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «формы входа» для темы «Минимальная»."
+    },
+    {
+      "path": "themes/minimal/main.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «общей навигации и страниц» для темы «Минимальная»."
+    },
+    {
+      "path": "themes/minimal/pagination.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «навигации по страницам» для темы «Минимальная»."
+    },
+    {
+      "path": "themes/minimal/responsible_persons.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «Ответственные заказчиков» для темы «Минимальная»."
+    },
+    {
+      "path": "themes/minimal/settings.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «настроек» для темы «Минимальная»."
+    },
+    {
+      "path": "themes/minimal/tenders.css",
+      "kind": "CSS",
+      "purpose": "Стили раздела «Тендеры» для темы «Минимальная»."
+    },
+    {
+      "path": "themes/minimal/theme_info.json",
+      "kind": "JSON",
+      "purpose": "Название, версия и описание темы «Минимальная»."
+    },
+    {
+      "path": "users/add.php",
+      "kind": "PHP",
+      "purpose": "Явное создание аккаунта и назначение отдельных прав администратором."
+    },
+    {
+      "path": "users/delete.php",
+      "kind": "PHP",
+      "purpose": "Удаление разрешённого аккаунта с защитой последнего администратора."
+    },
+    {
+      "path": "users/edit.php",
+      "kind": "PHP",
+      "purpose": "Изменение аккаунта с проверкой версии, полей и последнего администратора."
+    },
+    {
+      "path": "users/toggle.php",
+      "kind": "PHP",
+      "purpose": "Изменение активности аккаунта с проверкой прав и допустимого состояния."
+    },
+    {
+      "path": "ЛИЦЕНЗИЯ.md",
+      "kind": "Документ",
+      "purpose": "Русское пояснение условий использования и сохранения авторства."
+    },
+    {
+      "path": "ОПИСАНИЕ.md",
+      "kind": "Документ",
+      "purpose": "Краткое русское описание назначения и состава системы."
+    }
+  ]
+}

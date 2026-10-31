@@ -1,11 +1,11 @@
-# Все маршруты TenderCRM 0.4.0
+# 🌐 Все маршруты TenderCRM 0.4.0
 
 Каталог построен по явным точкам входа и обработчикам. GET и сохранение формы — разные операции. `HEAD` выдаёт заголовки соответствующего GET, без тела. Права повторно проверяются сервером; скрытая кнопка не является защитой.
 
-## Страницы
+## 🌐 Страницы
 
 <table width="100%">
-<thead><tr><th align="left">Метод / адрес</th><th align="left">Результат</th><th align="left">Доступ</th><th align="left">Исходник</th></tr></thead>
+<thead><tr><th align="left" width="230">Метод / адрес</th><th align="left" width="390">Результат</th><th align="left" width="150">Доступ</th><th align="left" width="230">Исходник</th></tr></thead>
 <tbody>
 <tr><td><code>GET /</code></td><td>Канонический вход для гостя; переход в рабочее пространство после входа</td><td>Гость</td><td><a href="../index.php">index.php</a></td></tr>
 <tr><td><code>GET /login.php</code></td><td>Совместимый адрес входа; нормализация на канонический URL</td><td>Гость</td><td><a href="../login.php">login.php</a></td></tr>
@@ -54,32 +54,32 @@
 </tbody>
 </table>
 
-## Действия
+## 🌐 Действия
 
 <table width="100%">
-<thead><tr><th align="left">Метод / адрес</th><th align="left">Результат</th><th align="left">Доступ</th><th align="left">Исходник</th></tr></thead>
+<thead><tr><th align="left" width="230">Метод / адрес</th><th align="left" width="390">Результат</th><th align="left" width="150">Доступ</th><th align="left" width="230">Исходник</th></tr></thead>
 <tbody>
-<tr><td><code>POST /tenders/create.php</code></td><td>Тендеры: Сохранить новую запись/черновик</td><td>Право изменения или архива; CSRF; режим «Только чтение» запрещает</td><td><a href="../tenders/create.php">tenders/create.php</a></td></tr>
-<tr><td><code>POST /tenders/edit.php</code></td><td>Тендеры: Сохранить правку с _revision; конфликт 409</td><td>Право изменения или архива; CSRF; режим «Только чтение» запрещает</td><td><a href="../tenders/edit.php">tenders/edit.php</a></td></tr>
-<tr><td><code>POST /tenders/delete.php</code></td><td>Тендеры: Перенести запись в архив, сохранить ID/документы/связи</td><td>Право изменения или архива; CSRF; режим «Только чтение» запрещает</td><td><a href="../tenders/delete.php">tenders/delete.php</a></td></tr>
-<tr><td><code>POST /customers/create.php</code></td><td>Заказчики: Сохранить новую запись/черновик</td><td>Право изменения или архива; CSRF; режим «Только чтение» запрещает</td><td><a href="../customers/create.php">customers/create.php</a></td></tr>
-<tr><td><code>POST /customers/edit.php</code></td><td>Заказчики: Сохранить правку с _revision; конфликт 409</td><td>Право изменения или архива; CSRF; режим «Только чтение» запрещает</td><td><a href="../customers/edit.php">customers/edit.php</a></td></tr>
-<tr><td><code>POST /customers/delete.php</code></td><td>Заказчики: Перенести запись в архив, сохранить ID/документы/связи</td><td>Право изменения или архива; CSRF; режим «Только чтение» запрещает</td><td><a href="../customers/delete.php">customers/delete.php</a></td></tr>
-<tr><td><code>POST /responsible_persons/create.php</code></td><td>Ответственные: Сохранить новую запись/черновик</td><td>Право изменения или архива; CSRF; режим «Только чтение» запрещает</td><td><a href="../responsible_persons/create.php">responsible_persons/create.php</a></td></tr>
-<tr><td><code>POST /responsible_persons/edit.php</code></td><td>Ответственные: Сохранить правку с _revision; конфликт 409</td><td>Право изменения или архива; CSRF; режим «Только чтение» запрещает</td><td><a href="../responsible_persons/edit.php">responsible_persons/edit.php</a></td></tr>
-<tr><td><code>POST /responsible_persons/delete.php</code></td><td>Ответственные: Перенести запись в архив, сохранить ID/документы/связи</td><td>Право изменения или архива; CSRF; режим «Только чтение» запрещает</td><td><a href="../responsible_persons/delete.php">responsible_persons/delete.php</a></td></tr>
-<tr><td><code>POST /executors/create.php</code></td><td>Сотрудники: Сохранить новую запись/черновик</td><td>Право изменения или архива; CSRF; режим «Только чтение» запрещает</td><td><a href="../executors/create.php">executors/create.php</a></td></tr>
-<tr><td><code>POST /executors/edit.php</code></td><td>Сотрудники: Сохранить правку с _revision; конфликт 409</td><td>Право изменения или архива; CSRF; режим «Только чтение» запрещает</td><td><a href="../executors/edit.php">executors/edit.php</a></td></tr>
-<tr><td><code>POST /executors/delete.php</code></td><td>Сотрудники: Перенести запись в архив, сохранить ID/документы/связи</td><td>Право изменения или архива; CSRF; режим «Только чтение» запрещает</td><td><a href="../executors/delete.php">executors/delete.php</a></td></tr>
-<tr><td><code>POST /contracts/create.php</code></td><td>Договоры: Сохранить новую запись/черновик</td><td>Право изменения или архива; CSRF; режим «Только чтение» запрещает</td><td><a href="../contracts/create.php">contracts/create.php</a></td></tr>
-<tr><td><code>POST /contracts/edit.php</code></td><td>Договоры: Сохранить правку с _revision; конфликт 409</td><td>Право изменения или архива; CSRF; режим «Только чтение» запрещает</td><td><a href="../contracts/edit.php">contracts/edit.php</a></td></tr>
-<tr><td><code>POST /contracts/delete.php</code></td><td>Договоры: Перенести запись в архив, сохранить ID/документы/связи</td><td>Право изменения или архива; CSRF; режим «Только чтение» запрещает</td><td><a href="../contracts/delete.php">contracts/delete.php</a></td></tr>
-<tr><td><code>POST /bank_guarantees/create.php</code></td><td>Банковские гарантии: Сохранить новую запись/черновик</td><td>Право изменения или архива; CSRF; режим «Только чтение» запрещает</td><td><a href="../bank_guarantees/create.php">bank_guarantees/create.php</a></td></tr>
-<tr><td><code>POST /bank_guarantees/edit.php</code></td><td>Банковские гарантии: Сохранить правку с _revision; конфликт 409</td><td>Право изменения или архива; CSRF; режим «Только чтение» запрещает</td><td><a href="../bank_guarantees/edit.php">bank_guarantees/edit.php</a></td></tr>
-<tr><td><code>POST /bank_guarantees/delete.php</code></td><td>Банковские гарантии: Перенести запись в архив, сохранить ID/документы/связи</td><td>Право изменения или архива; CSRF; режим «Только чтение» запрещает</td><td><a href="../bank_guarantees/delete.php">bank_guarantees/delete.php</a></td></tr>
-<tr><td><code>POST /commercial_offers/create.php</code></td><td>Коммерческие предложения: Сохранить новую запись/черновик</td><td>Право изменения или архива; CSRF; режим «Только чтение» запрещает</td><td><a href="../commercial_offers/create.php">commercial_offers/create.php</a></td></tr>
-<tr><td><code>POST /commercial_offers/edit.php</code></td><td>Коммерческие предложения: Сохранить правку с _revision; конфликт 409</td><td>Право изменения или архива; CSRF; режим «Только чтение» запрещает</td><td><a href="../commercial_offers/edit.php">commercial_offers/edit.php</a></td></tr>
-<tr><td><code>POST /commercial_offers/delete.php</code></td><td>Коммерческие предложения: Перенести запись в архив, сохранить ID/документы/связи</td><td>Право изменения или архива; CSRF; режим «Только чтение» запрещает</td><td><a href="../commercial_offers/delete.php">commercial_offers/delete.php</a></td></tr>
+<tr><td><code>POST /tenders/create.php</code></td><td>Тендеры: Сохранить новую запись/черновик</td><td>Право изменения соответствующего раздела; CSRF; режим «Только чтение» запрещает</td><td><a href="../tenders/create.php">tenders/create.php</a></td></tr>
+<tr><td><code>POST /tenders/edit.php</code></td><td>Тендеры: Сохранить правку с _revision; конфликт 409</td><td>Право изменения соответствующего раздела; CSRF; режим «Только чтение» запрещает</td><td><a href="../tenders/edit.php">tenders/edit.php</a></td></tr>
+<tr><td><code>POST /tenders/delete.php</code></td><td>Тендеры: Перенести запись в архив, сохранить ID/документы/связи</td><td>Право архива соответствующего раздела; CSRF; режим «Только чтение» запрещает</td><td><a href="../tenders/delete.php">tenders/delete.php</a></td></tr>
+<tr><td><code>POST /customers/create.php</code></td><td>Заказчики: Сохранить новую запись/черновик</td><td>Право изменения соответствующего раздела; CSRF; режим «Только чтение» запрещает</td><td><a href="../customers/create.php">customers/create.php</a></td></tr>
+<tr><td><code>POST /customers/edit.php</code></td><td>Заказчики: Сохранить правку с _revision; конфликт 409</td><td>Право изменения соответствующего раздела; CSRF; режим «Только чтение» запрещает</td><td><a href="../customers/edit.php">customers/edit.php</a></td></tr>
+<tr><td><code>POST /customers/delete.php</code></td><td>Заказчики: Перенести запись в архив, сохранить ID/документы/связи</td><td>Право архива соответствующего раздела; CSRF; режим «Только чтение» запрещает</td><td><a href="../customers/delete.php">customers/delete.php</a></td></tr>
+<tr><td><code>POST /responsible_persons/create.php</code></td><td>Ответственные: Сохранить новую запись/черновик</td><td>Право изменения соответствующего раздела; CSRF; режим «Только чтение» запрещает</td><td><a href="../responsible_persons/create.php">responsible_persons/create.php</a></td></tr>
+<tr><td><code>POST /responsible_persons/edit.php</code></td><td>Ответственные: Сохранить правку с _revision; конфликт 409</td><td>Право изменения соответствующего раздела; CSRF; режим «Только чтение» запрещает</td><td><a href="../responsible_persons/edit.php">responsible_persons/edit.php</a></td></tr>
+<tr><td><code>POST /responsible_persons/delete.php</code></td><td>Ответственные: Перенести запись в архив, сохранить ID/документы/связи</td><td>Право архива соответствующего раздела; CSRF; режим «Только чтение» запрещает</td><td><a href="../responsible_persons/delete.php">responsible_persons/delete.php</a></td></tr>
+<tr><td><code>POST /executors/create.php</code></td><td>Сотрудники: Сохранить новую запись/черновик</td><td>Право изменения соответствующего раздела; CSRF; режим «Только чтение» запрещает</td><td><a href="../executors/create.php">executors/create.php</a></td></tr>
+<tr><td><code>POST /executors/edit.php</code></td><td>Сотрудники: Сохранить правку с _revision; конфликт 409</td><td>Право изменения соответствующего раздела; CSRF; режим «Только чтение» запрещает</td><td><a href="../executors/edit.php">executors/edit.php</a></td></tr>
+<tr><td><code>POST /executors/delete.php</code></td><td>Сотрудники: Перенести запись в архив, сохранить ID/документы/связи</td><td>Право архива соответствующего раздела; CSRF; режим «Только чтение» запрещает</td><td><a href="../executors/delete.php">executors/delete.php</a></td></tr>
+<tr><td><code>POST /contracts/create.php</code></td><td>Договоры: Сохранить новую запись/черновик</td><td>Право изменения соответствующего раздела; CSRF; режим «Только чтение» запрещает</td><td><a href="../contracts/create.php">contracts/create.php</a></td></tr>
+<tr><td><code>POST /contracts/edit.php</code></td><td>Договоры: Сохранить правку с _revision; конфликт 409</td><td>Право изменения соответствующего раздела; CSRF; режим «Только чтение» запрещает</td><td><a href="../contracts/edit.php">contracts/edit.php</a></td></tr>
+<tr><td><code>POST /contracts/delete.php</code></td><td>Договоры: Перенести запись в архив, сохранить ID/документы/связи</td><td>Право архива соответствующего раздела; CSRF; режим «Только чтение» запрещает</td><td><a href="../contracts/delete.php">contracts/delete.php</a></td></tr>
+<tr><td><code>POST /bank_guarantees/create.php</code></td><td>Банковские гарантии: Сохранить новую запись/черновик</td><td>Право изменения соответствующего раздела; CSRF; режим «Только чтение» запрещает</td><td><a href="../bank_guarantees/create.php">bank_guarantees/create.php</a></td></tr>
+<tr><td><code>POST /bank_guarantees/edit.php</code></td><td>Банковские гарантии: Сохранить правку с _revision; конфликт 409</td><td>Право изменения соответствующего раздела; CSRF; режим «Только чтение» запрещает</td><td><a href="../bank_guarantees/edit.php">bank_guarantees/edit.php</a></td></tr>
+<tr><td><code>POST /bank_guarantees/delete.php</code></td><td>Банковские гарантии: Перенести запись в архив, сохранить ID/документы/связи</td><td>Право архива соответствующего раздела; CSRF; режим «Только чтение» запрещает</td><td><a href="../bank_guarantees/delete.php">bank_guarantees/delete.php</a></td></tr>
+<tr><td><code>POST /commercial_offers/create.php</code></td><td>Коммерческие предложения: Сохранить новую запись/черновик</td><td>Право изменения соответствующего раздела; CSRF; режим «Только чтение» запрещает</td><td><a href="../commercial_offers/create.php">commercial_offers/create.php</a></td></tr>
+<tr><td><code>POST /commercial_offers/edit.php</code></td><td>Коммерческие предложения: Сохранить правку с _revision; конфликт 409</td><td>Право изменения соответствующего раздела; CSRF; режим «Только чтение» запрещает</td><td><a href="../commercial_offers/edit.php">commercial_offers/edit.php</a></td></tr>
+<tr><td><code>POST /commercial_offers/delete.php</code></td><td>Коммерческие предложения: Перенести запись в архив, сохранить ID/документы/связи</td><td>Право архива соответствующего раздела; CSRF; режим «Только чтение» запрещает</td><td><a href="../commercial_offers/delete.php">commercial_offers/delete.php</a></td></tr>
 <tr><td><code>POST /users/add.php</code></td><td>Сохранить учётную запись и права; не создавать профиль автоматически</td><td>Администратор с правом записи; CSRF</td><td><a href="../users/add.php">users/add.php</a></td></tr>
 <tr><td><code>POST /users/edit.php</code></td><td>Сохранить учётную запись и права; не создавать профиль автоматически</td><td>Администратор с правом записи; CSRF</td><td><a href="../users/edit.php">users/edit.php</a></td></tr>
 <tr><td><code>POST /</code></td><td>Войти по логину и паролю</td><td>Сессия/право действия/CSRF; вход — публичный, демонстрация запрещает изменения</td><td><a href="../index.php">index.php</a></td></tr>
@@ -95,10 +95,10 @@
 </tbody>
 </table>
 
-## JSON обработчики
+## 🌐 JSON обработчики
 
 <table width="100%">
-<thead><tr><th align="left">Метод / адрес</th><th align="left">Результат</th><th align="left">Доступ</th><th align="left">Исходник</th></tr></thead>
+<thead><tr><th align="left" width="230">Метод / адрес</th><th align="left" width="390">Результат</th><th align="left" width="150">Доступ</th><th align="left" width="230">Исходник</th></tr></thead>
 <tbody>
 <tr><td><code>GET /tenders/search_customers.php</code></td><td>Поиск организаций для формы тендера</td><td>Сессия и право раздела; health — общий служебный статус</td><td><a href="../tenders/search_customers.php">tenders/search_customers.php</a></td></tr>
 <tr><td><code>GET /tenders/search_platforms.php</code></td><td>Поиск активной торговой площадки</td><td>Сессия и право раздела; health — общий служебный статус</td><td><a href="../tenders/search_platforms.php">tenders/search_platforms.php</a></td></tr>
@@ -112,10 +112,10 @@
 </tbody>
 </table>
 
-## Файлы и служебные ответы
+## 🌐 Файлы и служебные ответы
 
 <table width="100%">
-<thead><tr><th align="left">Метод / адрес</th><th align="left">Результат</th><th align="left">Доступ</th><th align="left">Исходник</th></tr></thead>
+<thead><tr><th align="left" width="230">Метод / адрес</th><th align="left" width="390">Результат</th><th align="left" width="150">Доступ</th><th align="left" width="230">Исходник</th></tr></thead>
 <tbody>
 <tr><td><code>GET/HEAD /download.php</code></td><td>Скачать текущий либо точно связанный исторический документ</td><td>Чтение раздела + принадлежность записи/событию</td><td><a href="../download.php">download.php</a></td></tr>
 <tr><td><code>GET/HEAD /download_backup.php</code></td><td>Скачать приватную SQL-копию</td><td>Администратор</td><td><a href="../download_backup.php">download_backup.php</a></td></tr>
@@ -123,155 +123,155 @@
 </tbody>
 </table>
 
-## Установка и совместимость
+## 🌐 Установка и совместимость
 
 <table width="100%">
-<thead><tr><th align="left">Метод / адрес</th><th align="left">Результат</th><th align="left">Доступ</th><th align="left">Исходник</th></tr></thead>
+<thead><tr><th align="left" width="230">Метод / адрес</th><th align="left" width="390">Результат</th><th align="left" width="150">Доступ</th><th align="left" width="230">Исходник</th></tr></thead>
 <tbody>
 <tr><td><code>GET/POST /install.php</code></td><td>Шестишаговый браузерный мастер новой пустой установки</td><td>До завершения установки; после успеха 410</td><td><a href="../install.php">install.php</a></td></tr>
-<tr><td><code>WEB /setup.php</code></td><td>Устаревшая установка: через веб недоступна</td><td>CLI-установка — bin/install.php</td><td><a href="../setup.php">setup.php</a></td></tr>
+<tr><td><code>WEB /setup.php</code></td><td>Устаревшая установка: через веб недоступна</td><td>Установка из командной строки — bin/install.php</td><td><a href="../setup.php">setup.php</a></td></tr>
 <tr><td><code>WEB /fix-permissions.php</code></td><td>Устаревшая утилита: через веб недоступна</td><td>Администратор сервера настраивает права отдельно</td><td><a href="../fix-permissions.php">fix-permissions.php</a></td></tr>
 </tbody>
 </table>
 
 
 <details>
-<summary><strong>Все PHP-файлы: endpoint, include, CLI или test</strong></summary>
+<summary><strong>🌐 Все PHP-файлы: веб-обработчики, общие компоненты и инструменты</strong></summary>
 
-<table width="100%"><thead><tr><th align="left">Файл</th><th align="left">Классификация</th></tr></thead><tbody>
-<tr><td><a href="../app/accounts.php">app/accounts.php</a></td><td>include</td></tr>
-<tr><td><a href="../app/attribution.php">app/attribution.php</a></td><td>include</td></tr>
-<tr><td><a href="../app/audit.php">app/audit.php</a></td><td>include</td></tr>
-<tr><td><a href="../app/bootstrap.php">app/bootstrap.php</a></td><td>include</td></tr>
-<tr><td><a href="../app/business_helpers.php">app/business_helpers.php</a></td><td>include</td></tr>
-<tr><td><a href="../app/business_mutations.php">app/business_mutations.php</a></td><td>include</td></tr>
-<tr><td><a href="../app/business_ui.php">app/business_ui.php</a></td><td>include</td></tr>
-<tr><td><a href="../app/business_workflow.php">app/business_workflow.php</a></td><td>include</td></tr>
-<tr><td><a href="../app/dashboard.php">app/dashboard.php</a></td><td>include</td></tr>
-<tr><td><a href="../app/demo_seed.php">app/demo_seed.php</a></td><td>include</td></tr>
-<tr><td><a href="../app/install_storage.php">app/install_storage.php</a></td><td>include</td></tr>
-<tr><td><a href="../app/installer.php">app/installer.php</a></td><td>include</td></tr>
-<tr><td><a href="../app/installer_view.php">app/installer_view.php</a></td><td>include</td></tr>
-<tr><td><a href="../app/maintenance.php">app/maintenance.php</a></td><td>include</td></tr>
-<tr><td><a href="../app/security.php">app/security.php</a></td><td>include</td></tr>
-<tr><td><a href="../app/settings_services.php">app/settings_services.php</a></td><td>include</td></tr>
-<tr><td><a href="../app/ui_helpers.php">app/ui_helpers.php</a></td><td>include</td></tr>
-<tr><td><a href="../app/view_helpers.php">app/view_helpers.php</a></td><td>include</td></tr>
-<tr><td><a href="../archive.php">archive.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../bank_guarantees/card.php">bank_guarantees/card.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../bank_guarantees/card_print.php">bank_guarantees/card_print.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../bank_guarantees/config.php">bank_guarantees/config.php</a></td><td>include</td></tr>
-<tr><td><a href="../bank_guarantees/create.php">bank_guarantees/create.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../bank_guarantees/customer_search.php">bank_guarantees/customer_search.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../bank_guarantees/delete.php">bank_guarantees/delete.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../bank_guarantees/edit.php">bank_guarantees/edit.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../bank_guarantees/index.php">bank_guarantees/index.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../bin/install.php">bin/install.php</a></td><td>CLI</td></tr>
-<tr><td><a href="../bin/migrate.php">bin/migrate.php</a></td><td>CLI</td></tr>
-<tr><td><a href="../commercial_offers/card.php">commercial_offers/card.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../commercial_offers/card_print.php">commercial_offers/card_print.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../commercial_offers/config.php">commercial_offers/config.php</a></td><td>include</td></tr>
-<tr><td><a href="../commercial_offers/create.php">commercial_offers/create.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../commercial_offers/customer_search.php">commercial_offers/customer_search.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../commercial_offers/delete.php">commercial_offers/delete.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../commercial_offers/edit.php">commercial_offers/edit.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../commercial_offers/index.php">commercial_offers/index.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../config.php">config.php</a></td><td>include</td></tr>
-<tr><td><a href="../contracts/card.php">contracts/card.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../contracts/card_print.php">contracts/card_print.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../contracts/config.php">contracts/config.php</a></td><td>include</td></tr>
-<tr><td><a href="../contracts/create.php">contracts/create.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../contracts/customer_search.php">contracts/customer_search.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../contracts/delete.php">contracts/delete.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../contracts/edit.php">contracts/edit.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../contracts/index.php">contracts/index.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../customers/card.php">customers/card.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../customers/card_print.php">customers/card_print.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../customers/config.php">customers/config.php</a></td><td>include</td></tr>
-<tr><td><a href="../customers/create.php">customers/create.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../customers/delete.php">customers/delete.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../customers/edit.php">customers/edit.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../customers/index.php">customers/index.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../database/migrations/20261031_workflow.php">database/migrations/20261031_workflow.php</a></td><td>include</td></tr>
-<tr><td><a href="../deploy/router.php">deploy/router.php</a></td><td>include</td></tr>
-<tr><td><a href="../download.php">download.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../download_backup.php">download_backup.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../executors/card.php">executors/card.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../executors/card_print.php">executors/card_print.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../executors/config.php">executors/config.php</a></td><td>include</td></tr>
-<tr><td><a href="../executors/create.php">executors/create.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../executors/delete.php">executors/delete.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../executors/edit.php">executors/edit.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../executors/index.php">executors/index.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../favicon.php">favicon.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../fix-permissions.php">fix-permissions.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../footer.php">footer.php</a></td><td>include</td></tr>
-<tr><td><a href="../header.php">header.php</a></td><td>include</td></tr>
-<tr><td><a href="../health.php">health.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../history.php">history.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../index.php">index.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../install.php">install.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../instruction.php">instruction.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../login.php">login.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../logout.php">logout.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../pagination.php">pagination.php</a></td><td>include</td></tr>
-<tr><td><a href="../profile.php">profile.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../responsible_persons/card.php">responsible_persons/card.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../responsible_persons/card_print.php">responsible_persons/card_print.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../responsible_persons/config.php">responsible_persons/config.php</a></td><td>include</td></tr>
-<tr><td><a href="../responsible_persons/create.php">responsible_persons/create.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../responsible_persons/delete.php">responsible_persons/delete.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../responsible_persons/edit.php">responsible_persons/edit.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../responsible_persons/index.php">responsible_persons/index.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../settings.php">settings.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../settings/check_orphaned_files.php">settings/check_orphaned_files.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../settings/clean_orphaned_files.php">settings/clean_orphaned_files.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../settings/data_loader.php">settings/data_loader.php</a></td><td>include</td></tr>
-<tr><td><a href="../settings/dict_handler.php">settings/dict_handler.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../settings/handlers.php">settings/handlers.php</a></td><td>include</td></tr>
-<tr><td><a href="../settings/tab_backup.php">settings/tab_backup.php</a></td><td>include</td></tr>
-<tr><td><a href="../settings/tab_dictionaries.php">settings/tab_dictionaries.php</a></td><td>include</td></tr>
-<tr><td><a href="../settings/tab_history.php">settings/tab_history.php</a></td><td>include</td></tr>
-<tr><td><a href="../settings/tab_permissions.php">settings/tab_permissions.php</a></td><td>include</td></tr>
-<tr><td><a href="../settings/tab_platform.php">settings/tab_platform.php</a></td><td>include</td></tr>
-<tr><td><a href="../settings/tab_seo.php">settings/tab_seo.php</a></td><td>include</td></tr>
-<tr><td><a href="../settings/tab_support.php">settings/tab_support.php</a></td><td>include</td></tr>
-<tr><td><a href="../settings/tab_templates.php">settings/tab_templates.php</a></td><td>include</td></tr>
-<tr><td><a href="../settings/tab_users.php">settings/tab_users.php</a></td><td>include</td></tr>
-<tr><td><a href="../setup.php">setup.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../sync_executors.php">sync_executors.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../tenders/card.php">tenders/card.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../tenders/card_print.php">tenders/card_print.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../tenders/config.php">tenders/config.php</a></td><td>include</td></tr>
-<tr><td><a href="../tenders/create.php">tenders/create.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../tenders/delete.php">tenders/delete.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../tenders/edit.php">tenders/edit.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../tenders/index.php">tenders/index.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../tenders/search_customers.php">tenders/search_customers.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../tenders/search_platforms.php">tenders/search_platforms.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../tests/business_validation.php">tests/business_validation.php</a></td><td>test</td></tr>
-<tr><td><a href="../tests/business_workflow.php">tests/business_workflow.php</a></td><td>test</td></tr>
-<tr><td><a href="../tests/dashboard_state.php">tests/dashboard_state.php</a></td><td>test</td></tr>
-<tr><td><a href="../tests/db.php">tests/db.php</a></td><td>test</td></tr>
-<tr><td><a href="../tests/foundation_security.php">tests/foundation_security.php</a></td><td>test</td></tr>
-<tr><td><a href="../tests/foundation_transactions.php">tests/foundation_transactions.php</a></td><td>test</td></tr>
-<tr><td><a href="../tests/installer-db.php">tests/installer-db.php</a></td><td>test</td></tr>
-<tr><td><a href="../tests/installer-router.php">tests/installer-router.php</a></td><td>test</td></tr>
-<tr><td><a href="../tests/installer.php">tests/installer.php</a></td><td>test</td></tr>
-<tr><td><a href="../tests/pagination.php">tests/pagination.php</a></td><td>test</td></tr>
-<tr><td><a href="../tests/public-demo.php">tests/public-demo.php</a></td><td>test</td></tr>
-<tr><td><a href="../tests/qa-environment.php">tests/qa-environment.php</a></td><td>test</td></tr>
-<tr><td><a href="../tests/qa_guard.php">tests/qa_guard.php</a></td><td>test</td></tr>
-<tr><td><a href="../tests/restore.php">tests/restore.php</a></td><td>test</td></tr>
-<tr><td><a href="../tests/security_helpers.php">tests/security_helpers.php</a></td><td>test</td></tr>
-<tr><td><a href="../tests/seed.php">tests/seed.php</a></td><td>test</td></tr>
-<tr><td><a href="../tests/seo-visual-fixture.php">tests/seo-visual-fixture.php</a></td><td>test</td></tr>
-<tr><td><a href="../tests/ui_assets.php">tests/ui_assets.php</a></td><td>test</td></tr>
-<tr><td><a href="../theme_config.php">theme_config.php</a></td><td>include</td></tr>
-<tr><td><a href="../users/add.php">users/add.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../users/delete.php">users/delete.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../users/edit.php">users/edit.php</a></td><td>endpoint</td></tr>
-<tr><td><a href="../users/toggle.php">users/toggle.php</a></td><td>endpoint</td></tr>
+<table width="100%"><thead><tr><th align="left" width="330">Файл</th><th align="left" width="670">Классификация</th></tr></thead><tbody>
+<tr><td><a href="../app/accounts.php">app/accounts.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../app/attribution.php">app/attribution.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../app/audit.php">app/audit.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../app/bootstrap.php">app/bootstrap.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../app/business_helpers.php">app/business_helpers.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../app/business_mutations.php">app/business_mutations.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../app/business_ui.php">app/business_ui.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../app/business_workflow.php">app/business_workflow.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../app/dashboard.php">app/dashboard.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../app/demo_seed.php">app/demo_seed.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../app/install_storage.php">app/install_storage.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../app/installer.php">app/installer.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../app/installer_view.php">app/installer_view.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../app/maintenance.php">app/maintenance.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../app/security.php">app/security.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../app/settings_services.php">app/settings_services.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../app/ui_helpers.php">app/ui_helpers.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../app/view_helpers.php">app/view_helpers.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../archive.php">archive.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../bank_guarantees/card.php">bank_guarantees/card.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../bank_guarantees/card_print.php">bank_guarantees/card_print.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../bank_guarantees/config.php">bank_guarantees/config.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../bank_guarantees/create.php">bank_guarantees/create.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../bank_guarantees/customer_search.php">bank_guarantees/customer_search.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../bank_guarantees/delete.php">bank_guarantees/delete.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../bank_guarantees/edit.php">bank_guarantees/edit.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../bank_guarantees/index.php">bank_guarantees/index.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../bin/install.php">bin/install.php</a></td><td>Командная строка</td></tr>
+<tr><td><a href="../bin/migrate.php">bin/migrate.php</a></td><td>Командная строка</td></tr>
+<tr><td><a href="../commercial_offers/card.php">commercial_offers/card.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../commercial_offers/card_print.php">commercial_offers/card_print.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../commercial_offers/config.php">commercial_offers/config.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../commercial_offers/create.php">commercial_offers/create.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../commercial_offers/customer_search.php">commercial_offers/customer_search.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../commercial_offers/delete.php">commercial_offers/delete.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../commercial_offers/edit.php">commercial_offers/edit.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../commercial_offers/index.php">commercial_offers/index.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../config.php">config.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../contracts/card.php">contracts/card.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../contracts/card_print.php">contracts/card_print.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../contracts/config.php">contracts/config.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../contracts/create.php">contracts/create.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../contracts/customer_search.php">contracts/customer_search.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../contracts/delete.php">contracts/delete.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../contracts/edit.php">contracts/edit.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../contracts/index.php">contracts/index.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../customers/card.php">customers/card.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../customers/card_print.php">customers/card_print.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../customers/config.php">customers/config.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../customers/create.php">customers/create.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../customers/delete.php">customers/delete.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../customers/edit.php">customers/edit.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../customers/index.php">customers/index.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../database/migrations/20261031_workflow.php">database/migrations/20261031_workflow.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../deploy/router.php">deploy/router.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../download.php">download.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../download_backup.php">download_backup.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../executors/card.php">executors/card.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../executors/card_print.php">executors/card_print.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../executors/config.php">executors/config.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../executors/create.php">executors/create.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../executors/delete.php">executors/delete.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../executors/edit.php">executors/edit.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../executors/index.php">executors/index.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../favicon.php">favicon.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../fix-permissions.php">fix-permissions.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../footer.php">footer.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../header.php">header.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../health.php">health.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../history.php">history.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../index.php">index.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../install.php">install.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../instruction.php">instruction.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../login.php">login.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../logout.php">logout.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../pagination.php">pagination.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../profile.php">profile.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../responsible_persons/card.php">responsible_persons/card.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../responsible_persons/card_print.php">responsible_persons/card_print.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../responsible_persons/config.php">responsible_persons/config.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../responsible_persons/create.php">responsible_persons/create.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../responsible_persons/delete.php">responsible_persons/delete.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../responsible_persons/edit.php">responsible_persons/edit.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../responsible_persons/index.php">responsible_persons/index.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../settings.php">settings.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../settings/check_orphaned_files.php">settings/check_orphaned_files.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../settings/clean_orphaned_files.php">settings/clean_orphaned_files.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../settings/data_loader.php">settings/data_loader.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../settings/dict_handler.php">settings/dict_handler.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../settings/handlers.php">settings/handlers.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../settings/tab_backup.php">settings/tab_backup.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../settings/tab_dictionaries.php">settings/tab_dictionaries.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../settings/tab_history.php">settings/tab_history.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../settings/tab_permissions.php">settings/tab_permissions.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../settings/tab_platform.php">settings/tab_platform.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../settings/tab_seo.php">settings/tab_seo.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../settings/tab_support.php">settings/tab_support.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../settings/tab_templates.php">settings/tab_templates.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../settings/tab_users.php">settings/tab_users.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../setup.php">setup.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../sync_executors.php">sync_executors.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../tenders/card.php">tenders/card.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../tenders/card_print.php">tenders/card_print.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../tenders/config.php">tenders/config.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../tenders/create.php">tenders/create.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../tenders/delete.php">tenders/delete.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../tenders/edit.php">tenders/edit.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../tenders/index.php">tenders/index.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../tenders/search_customers.php">tenders/search_customers.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../tenders/search_platforms.php">tenders/search_platforms.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../tests/business_validation.php">tests/business_validation.php</a></td><td>Проверочный сценарий</td></tr>
+<tr><td><a href="../tests/business_workflow.php">tests/business_workflow.php</a></td><td>Проверочный сценарий</td></tr>
+<tr><td><a href="../tests/dashboard_state.php">tests/dashboard_state.php</a></td><td>Проверочный сценарий</td></tr>
+<tr><td><a href="../tests/db.php">tests/db.php</a></td><td>Проверочный сценарий</td></tr>
+<tr><td><a href="../tests/foundation_security.php">tests/foundation_security.php</a></td><td>Проверочный сценарий</td></tr>
+<tr><td><a href="../tests/foundation_transactions.php">tests/foundation_transactions.php</a></td><td>Проверочный сценарий</td></tr>
+<tr><td><a href="../tests/installer-db.php">tests/installer-db.php</a></td><td>Проверочный сценарий</td></tr>
+<tr><td><a href="../tests/installer-router.php">tests/installer-router.php</a></td><td>Проверочный сценарий</td></tr>
+<tr><td><a href="../tests/installer.php">tests/installer.php</a></td><td>Проверочный сценарий</td></tr>
+<tr><td><a href="../tests/pagination.php">tests/pagination.php</a></td><td>Проверочный сценарий</td></tr>
+<tr><td><a href="../tests/public-demo.php">tests/public-demo.php</a></td><td>Проверочный сценарий</td></tr>
+<tr><td><a href="../tests/qa-environment.php">tests/qa-environment.php</a></td><td>Проверочный сценарий</td></tr>
+<tr><td><a href="../tests/qa_guard.php">tests/qa_guard.php</a></td><td>Проверочный сценарий</td></tr>
+<tr><td><a href="../tests/restore.php">tests/restore.php</a></td><td>Проверочный сценарий</td></tr>
+<tr><td><a href="../tests/security_helpers.php">tests/security_helpers.php</a></td><td>Проверочный сценарий</td></tr>
+<tr><td><a href="../tests/seed.php">tests/seed.php</a></td><td>Проверочный сценарий</td></tr>
+<tr><td><a href="../tests/seo-visual-fixture.php">tests/seo-visual-fixture.php</a></td><td>Проверочный сценарий</td></tr>
+<tr><td><a href="../tests/ui_assets.php">tests/ui_assets.php</a></td><td>Проверочный сценарий</td></tr>
+<tr><td><a href="../theme_config.php">theme_config.php</a></td><td>Подключаемый компонент</td></tr>
+<tr><td><a href="../users/add.php">users/add.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../users/delete.php">users/delete.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../users/edit.php">users/edit.php</a></td><td>HTTP-обработчик</td></tr>
+<tr><td><a href="../users/toggle.php">users/toggle.php</a></td><td>HTTP-обработчик</td></tr>
 </tbody></table>
 
 </details>
