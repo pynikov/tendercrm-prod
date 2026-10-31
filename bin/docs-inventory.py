@@ -3,6 +3,30 @@
 import argparse,datetime,hashlib,json,subprocess,re,importlib.util
 from pathlib import Path
 
+def git_identity(root, public_files):
+    """Name HEAD only when every public path and raw byte equals that commit."""
+    branch=None
+    def git(*args, input=None):
+        return subprocess.run(['git',*args],cwd=root,input=input,capture_output=True,check=True,timeout=30).stdout
+    try:
+        if Path(git('rev-parse','--show-toplevel').decode().strip()).resolve()!=root.resolve():return None,None
+        branch=git('branch','--show-current').decode().strip() or None
+        commit=git('rev-parse','HEAD').decode().strip()
+        names=set(git('ls-tree','-r','--name-only','-z','HEAD').decode('utf-8').split('\0'))-{''}
+        if names!=set(public_files):return branch,None
+        output=git('cat-file','--batch',input=''.join('HEAD:'+name+'\n' for name in public_files).encode('utf-8'))
+        offset=0
+        for name,data in public_files.items():
+            end=output.index(b'\n',offset);header=output[offset:end].split()
+            if len(header)!=3 or header[1]!=b'blob':return branch,None
+            size=int(header[2]);offset=end+1
+            if output[offset:offset+size]!=data:return branch,None
+            offset+=size
+            if output[offset:offset+1]!=b'\n':return branch,None
+            offset+=1
+        return (branch,commit) if offset==len(output) else (branch,None)
+    except (OSError,ValueError,subprocess.CalledProcessError,subprocess.TimeoutExpired):return branch,None
+
 def inventory(root):
     self_excluded=['docs/REPOSITORY_INVENTORY.json','RELEASE-MANIFEST.json']
     target=root/self_excluded[0];target.parent.mkdir(exist_ok=True);target.touch(exist_ok=True)
@@ -23,13 +47,7 @@ def inventory(root):
     rows=[]
     for d in [Path('.'),*directories]:
         rows.append({'path':d.as_posix(),'files_direct':sum(p.relative_to(root).parent==d for p in paths),'subdirectories_direct':sum(x.parent==d for x in directories),'files_recursive':sum(d==Path('.')or d in p.relative_to(root).parents for p in paths),'subdirectories_recursive':sum(d==Path('.')or d in x.parents for x in directories)})
-    branch=None
-    try:
-        git_root=subprocess.run(['git','rev-parse','--show-toplevel'],cwd=root,text=True,capture_output=True,check=True,timeout=15).stdout.strip()
-        if Path(git_root).resolve()==root:
-            branch=subprocess.run(['git','branch','--show-current'],cwd=root,text=True,capture_output=True,check=True,timeout=15).stdout.strip() or None
-        commit=subprocess.run(['git','rev-parse','HEAD'],cwd=root,text=True,capture_output=True,check=True,timeout=15).stdout.strip() if Path(git_root).resolve()==root else None
-    except (OSError,subprocess.CalledProcessError,subprocess.TimeoutExpired):commit=None
+    branch,commit=git_identity(root,{p.relative_to(root).as_posix():p.read_bytes() for p in paths})
     version=(root/'VERSION').read_text(encoding='utf-8').strip()
     data={'version':version,'source_branch':branch,'source_commit':commit,'count_scope':'Exact bin/build-release.py inventory(root) allowlist plus existing RELEASE-MANIFEST.json. Includes source tests, CI, docs and screenshots; private/ignored paths follow the builder policy. Git tracked equivalence is checked separately after staging. Root is a separate row, not an extra directory.','excluded_directories':sorted(excluded_dirs),'excluded_filenames':sorted(excluded_files),'self_excluded_paths':self_excluded,'files_count':len(files),'directories_count':len(directories),'files':files,'directories':rows}
     target.write_bytes((json.dumps(data,ensure_ascii=False,indent=2)+'\n').encode('utf-8'))

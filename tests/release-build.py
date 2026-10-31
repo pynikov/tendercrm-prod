@@ -1,6 +1,7 @@
 """Pure distribution boundaries and reproducibility; never touches DB or signing keys."""
 import importlib.util
 import json
+import subprocess
 from pathlib import Path
 import tempfile
 import unittest
@@ -17,9 +18,28 @@ privacy_spec.loader.exec_module(privacy)
 docs_spec = importlib.util.spec_from_file_location('documentation', Path(__file__).with_name('documentation-consistency.py'))
 documentation = importlib.util.module_from_spec(docs_spec)
 docs_spec.loader.exec_module(documentation)
+inventory_spec = importlib.util.spec_from_file_location('inventory', Path(__file__).resolve().parents[1]/'bin/docs-inventory.py')
+inventory = importlib.util.module_from_spec(inventory_spec)
+inventory_spec.loader.exec_module(inventory)
 
 
 class Distribution(unittest.TestCase):
+    def test_inventory_commit_identifies_only_exact_public_head(self):
+        with tempfile.TemporaryDirectory(prefix='tendercrm-head-unit-') as directory:
+            root=Path(directory);files={'VERSION':b'0.4.0\n','.gitattributes':b'* -text\n'}
+            for name,data in files.items():(root/name).write_bytes(data)
+            def git(*args):
+                return subprocess.run(['git','-c','user.name=Release unit','-c','user.email=unit@example.invalid',
+                                       '-C',str(root),*args],capture_output=True,check=True).stdout
+            git('init','--quiet','--initial-branch=main');git('add','--all');git('commit','--quiet','-m','Synthetic fixture')
+            head=git('rev-parse','HEAD').decode().strip()
+            self.assertEqual(inventory.git_identity(root,files),('main',head))
+            (root/'.env').write_bytes(b'SYNTHETIC_PRIVATE=fixture\n')
+            self.assertEqual(inventory.git_identity(root,files),('main',head))
+            changed={**files,'VERSION':b'0.4.1\n'};(root/'VERSION').write_bytes(changed['VERSION']);git('add','VERSION')
+            self.assertEqual(inventory.git_identity(root,changed),('main',None))
+            self.assertEqual(inventory.git_identity(root,{**files,'docs/new.md':b'New public file\n'}),('main',None))
+
     def test_repository_inventory_counts_and_hashes_are_verified(self):
         with tempfile.TemporaryDirectory(prefix='tendercrm-inventory-unit-') as directory:
             root=Path(directory);(root/'docs').mkdir();(root/'VERSION').write_bytes(b'0.4.0\n');(root/'RELEASE-MANIFEST.json').write_bytes(b'{}\n')

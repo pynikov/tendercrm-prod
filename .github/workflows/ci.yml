@@ -55,10 +55,12 @@ jobs:
       TENDERCRM_DB_USER: root
       TENDERCRM_DB_PASS: ''
       TENDERCRM_TEST_RESTORE_DB: tendercrm_qa_restore_ci
-      TENDERCRM_STORAGE_DIR: ${{ runner.temp }}/tendercrm-storage-${{ matrix.php }}
       TENDERCRM_BROWSER_CHANNEL: chromium
       TENDERCRM_TEST_RUN_NAME: ci-php-${{ matrix.php }}
     steps:
+      - name: Initialize isolated runner storage
+        shell: bash
+        run: echo "TENDERCRM_STORAGE_DIR=$RUNNER_TEMP/tendercrm-storage" >> "$GITHUB_ENV"
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           persist-credentials: false
