@@ -120,6 +120,7 @@ header('X-Robots-Tag: '.($publicEntry ? 'index, follow' : 'noindex, nofollow, no
 <main class="login-page">
     <div class="login-card<?= is_public_demo() ? ' login-card--demo' : '' ?>">
         <div class="login-header">
+            <img src="<?= htmlspecialchars($baseUrl) ?>/assets/tendercrm-mark.svg?v=<?= ui_asset_version(__DIR__ . '/assets/tendercrm-mark.svg') ?>" width="80" height="80" alt="TenderCRM">
             <h1>TenderCRM</h1>
             <p>Авторизация в системе<br><small>Версия <?= htmlspecialchars(trim((string) file_get_contents(__DIR__ . '/VERSION')), ENT_QUOTES, 'UTF-8') ?></small></p>
         </div>

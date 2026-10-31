@@ -2,7 +2,7 @@
   "version": "0.4.0",
   "source_branch": "main",
   "count_scope": "Каждый файл публичного состава по правилам сборщика; рабочие данные, зависимости и секреты исключены.",
-  "files_count": 388,
+  "files_count": 389,
   "files": [
     {
       "path": ".env.example",
@@ -363,6 +363,11 @@
       "path": "assets/tender-lookups.js",
       "kind": "JavaScript",
       "purpose": "Ищет заказчиков по ИНН/названию и действующие торговые площадки."
+    },
+    {
+      "path": "assets/tendercrm-mark.svg",
+      "kind": "SVG",
+      "purpose": "Фирменный знак на странице входа; точная копия векторного знака документации."
     },
     {
       "path": "bank_guarantees/card.php",

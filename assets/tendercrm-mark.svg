@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" fill="none" role="img" aria-labelledby="title desc">
+<title id="title">TenderCRM</title><desc id="desc">Молоток закупок и документ в едином стиле схем TenderCRM.</desc>
+<rect x="2" y="2" width="76" height="76" rx="21" fill="#EAF7F6"/>
+<path d="M44 15H59L68 24V56C68 58 66 60 64 60H44C42 60 40 58 40 56V19C40 17 42 15 44 15Z" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<path d="M58 15V25H68" stroke="#83C6C6" stroke-width="2"/>
+<path d="M47 33H60M47 39H60M47 45H56" stroke="#83C6C6" stroke-width="2" stroke-linecap="round"/>
+<g transform="rotate(-35 32 38)"><rect x="28" y="34" width="9" height="30" rx="3" fill="#087B83"/><rect x="15" y="24" width="35" height="13" rx="3" fill="#087B83"/><path d="M18 24V37M47 24V37" stroke="#26B5B0" stroke-width="5" stroke-linecap="round"/></g>
+<rect x="13" y="63" width="39" height="6" rx="3" fill="#255066"/><rect x="20" y="58" width="25" height="6" rx="2" fill="#26B5B0"/>
+</svg>

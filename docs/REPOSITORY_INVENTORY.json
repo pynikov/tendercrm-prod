@@ -37,7 +37,7 @@
     "docs/REPOSITORY_INVENTORY.json",
     "RELEASE-MANIFEST.json"
   ],
-  "files_count": 388,
+  "files_count": 389,
   "directories_count": 31,
   "files": [
     {
@@ -121,8 +121,8 @@
       "path": "README.md",
       "kind": "Документ",
       "purpose": "Обзор продукта, ссылки на установку, разделы, схемы и галерею экранов.",
-      "bytes": 150262,
-      "sha256": "028429565642f366667e2b2b22db97d25374d745e551e663cd51c1180279b43e"
+      "bytes": 150086,
+      "sha256": "76d60e36ea6c3157ed08a2d8cdd0399d8ded81ecdab8ae9730be0059b52ec9bc"
     },
     {
       "path": "RELEASE-MANIFEST.json",
@@ -367,7 +367,7 @@
       "kind": "SVG",
       "purpose": "Графическая карта всех корневых каталогов с рекурсивными количествами.",
       "bytes": 8497,
-      "sha256": "997c1ace8c566cef3311e6166dbb8ced363112bd96208638a0af9fe4a1db2003"
+      "sha256": "c6128d9f816a4affaff87d195f52c2f821f1d3bbabdd71c9524268cf2cfb92f6"
     },
     {
       "path": "assets/docs/technologies.svg",
@@ -545,6 +545,13 @@
       "sha256": "a8cd4ae788ec060c4a7ba0f09c8d76cafe8e73e33f5136e061d64118a9a975bf"
     },
     {
+      "path": "assets/tendercrm-mark.svg",
+      "kind": "SVG",
+      "purpose": "Фирменный знак на странице входа; точная копия векторного знака документации.",
+      "bytes": 1048,
+      "sha256": "86bce01ce8bc44144c2888ae703745cebd22b9ae68931af6dbe4c6a9cf40ff40"
+    },
+    {
       "path": "bank_guarantees/card.php",
       "kind": "PHP",
       "purpose": "Банковские гарантии: Полная карточка со связями, документами и доступными действиями.",
@@ -611,8 +618,8 @@
       "path": "bin/docs-inventory.py",
       "kind": "Python",
       "purpose": "Создаёт точные каталоги файлов и папок, русские описания и схему структуры.",
-      "bytes": 40995,
-      "sha256": "93495d534acc3fa17436cb0daf7c827377a87d67b22faa29199aaeba59ee060e"
+      "bytes": 41165,
+      "sha256": "999db47c52f7a757ce18f020b3dbb9d035e366db3fde1d7d5111e374c09def56"
     },
     {
       "path": "bin/install.php",
@@ -926,15 +933,15 @@
       "path": "docs/FILE_CATALOG.json",
       "kind": "JSON",
       "purpose": "Машинная версия полного каталога путей и русских описаний файлов.",
-      "bytes": 96542,
-      "sha256": "29386fbcf99a19dad83c9be3a45e073afbe27340375309b505d8cacf058e6b0d"
+      "bytes": 96782,
+      "sha256": "376cf22c3dde691412b278e358c522c206b705bad688a59a42d5d2400170a7ad"
     },
     {
       "path": "docs/FILE_CATALOG.md",
       "kind": "Документ",
       "purpose": "Полный русскоязычный каталог каждого поставляемого файла с ссылкой и назначением.",
-      "bytes": 111963,
-      "sha256": "e780c091f7f2b4551ac103c8a72ee72b03fb026a2974cd7513f3f28a15324e1e"
+      "bytes": 112227,
+      "sha256": "e5c0653d9383ba14d46a79faf9c142ac8542c70d1aa5b732b6492c92000471ec"
     },
     {
       "path": "docs/HISTORY-SOURCES.json",
@@ -1053,7 +1060,7 @@
       "kind": "Документ",
       "purpose": "Все каталоги, их назначение и прямые количества файлов и подкаталогов.",
       "bytes": 7814,
-      "sha256": "4e0afc731dd33d804cb1860e81c2e3d10a2289738db6526c27b8b666c5abd14c"
+      "sha256": "5929fb5c2fc5dd972595400683c563efb8b49525d7c0f2af26c1d94122b6a29e"
     },
     {
       "path": "docs/TECHNOLOGIES.md",
@@ -1227,8 +1234,8 @@
       "path": "login.php",
       "kind": "PHP",
       "purpose": "Совместимый адрес входа и форма авторизации с ограничением попыток.",
-      "bytes": 11339,
-      "sha256": "11fbe6dba15da4d791fcd27a31b64a4762270f424cfdae05fdad292e47cef016"
+      "bytes": 11529,
+      "sha256": "f2a627058a43044f4eee97955c049010c41cc5e2291f6dc072e7e6553509eb5a"
     },
     {
       "path": "logout.php",
@@ -1284,14 +1291,14 @@
       "kind": "JSON",
       "purpose": "Подписанный перечень защищённых файлов и данных авторства.",
       "bytes": 16975,
-      "sha256": "d5b8f578da500b235d7d68759a46e7a63858b67f9cf2e3f714f954cb7e9378b1"
+      "sha256": "94f54cfdb88149882e89d152c55cc22d1acd3c4770a4aa3e7b67890bb05f74d7"
     },
     {
       "path": "resources/attribution.sig",
       "kind": "Подпись",
       "purpose": "RSA-подпись перечня защищённых файлов.",
       "bytes": 685,
-      "sha256": "23f70efb9fdf0b2a845cf14fde36a98164d969e7c594ca8a402f24d1cd10ddfe"
+      "sha256": "a30358570dc263afe65dd51301de283599f39ec54691ff80870132066cae515c"
     },
     {
       "path": "resources/attribution.template.json",
@@ -2763,7 +2770,7 @@
       "purpose": "Корневые страницы, общая настройка, установка и документы выпуска.",
       "files_direct": 42,
       "subdirectories_direct": 20,
-      "files_recursive": 388,
+      "files_recursive": 389,
       "subdirectories_recursive": 31
     },
     {
@@ -2793,9 +2800,9 @@
     {
       "path": "assets",
       "purpose": "Локальные стили и браузерные сценарии приложения.",
-      "files_direct": 17,
+      "files_direct": 18,
       "subdirectories_direct": 1,
-      "files_recursive": 38,
+      "files_recursive": 39,
       "subdirectories_recursive": 2
     },
     {
