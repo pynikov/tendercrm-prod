@@ -289,7 +289,7 @@
 ## Структура проекта
 
 <p align="center"><a href="assets/docs/structure.svg"><img src="assets/docs/structure.svg" width="1000" alt="Группы исходников TenderCRM; точные файлы и каталоги приведены в генерируемом реестре"></a></p><!-- inventory-summary:start -->
-**Файлы: 385 · Каталоги: 31.** Корень учтён отдельно; границы подсчёта и SHA-256 приведены в реестре.
+<p><strong>Файлы: 385 · Каталоги: 31.</strong> Корень учтён отдельно; границы подсчёта и SHA-256 приведены в реестре.</p>
 <!-- inventory-summary:end -->
 
 [Полный реестр каталогов и точные количества](docs/STRUCTURE.md) · [Машинный inventory](docs/REPOSITORY_INVENTORY.json).
