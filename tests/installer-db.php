@@ -10,8 +10,16 @@ try{
  elseif($op==='drop')$pdo->exec("DROP DATABASE IF EXISTS `$database`");
  elseif(in_array($op,['restricted_create','restricted_drop'],true)){
   $user=$in['username']??'';if($user!=='qa_inst_'.substr($database,strlen('tendercrm_qa_install_')))throw new RuntimeException('account_scope');
-  if($op==='restricted_create'){$q=$pdo->prepare('SELECT COUNT(*) FROM mysql.user WHERE User=?');$q->execute([$user]);if($q->fetchColumn())throw new RuntimeException('account_collision');$pdo->exec('CREATE USER '.$pdo->quote($user)."@'localhost' IDENTIFIED BY ".$pdo->quote($in['password']));try{$scope=str_replace('_','\\_',$database);$pdo->exec("GRANT SELECT ON `$scope`.* TO ".$pdo->quote($user)."@'localhost'");}catch(Throwable $e){$pdo->exec('DROP USER '.$pdo->quote($user)."@'localhost'");throw $e;}}
-  else $pdo->exec('DROP USER IF EXISTS '.$pdo->quote($user)."@'localhost'");
+  if($op==='restricted_create'){$q=$pdo->prepare('SELECT COUNT(*) FROM mysql.user WHERE User=?');$q->execute([$user]);if($q->fetchColumn())throw new RuntimeException('account_collision');$pdo->exec('CREATE USER '.$pdo->quote($user)."@'%' IDENTIFIED BY ".$pdo->quote($in['password']));try{$scope=str_replace('_','\\_',$database);$pdo->exec("GRANT SELECT ON `$scope`.* TO ".$pdo->quote($user)."@'%'");}catch(Throwable $e){$pdo->exec('DROP USER '.$pdo->quote($user)."@'%'");throw $e;}}
+  else $pdo->exec('DROP USER IF EXISTS '.$pdo->quote($user)."@'%'");
+  $result['account_host']='%';
+ }
+ elseif($op==='restricted_probe'){
+  $user=$in['username']??'';if(!is_string($user)||!preg_match('/^[A-Za-z0-9_.@-]{1,50}$/D',$user))throw new RuntimeException('account_scope');
+  try{$restricted=new PDO('mysql:host='.$c['host'].';port='.(int)$c['port'].';dbname='.$database.';charset=utf8mb4',$user,$in['password'],[PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION]);}catch(PDOException $e){throw new RuntimeException('restricted_connection_failed',0,$e);}
+  if($restricted->query('SELECT DATABASE()')->fetchColumn()!==$database||(int)$restricted->query('SELECT 1')->fetchColumn()!==1)throw new RuntimeException('restricted_select_failed');
+  $current=(string)$restricted->query('SELECT CURRENT_USER()')->fetchColumn();
+  $result=['connected'=>true,'select_works'=>true,'selected_database_matches'=>true,'account_host'=>substr($current,strrpos($current,'@')+1)];
  }
  else{
   $pdo->exec("USE `$database`");
@@ -34,4 +42,8 @@ try{
   }else throw new RuntimeException('operation');
  }
  echo json_encode(['status'=>'passed']+$result,JSON_THROW_ON_ERROR);
-}catch(Throwable $e){fwrite(STDERR,"Isolated installer database fixture failed; no credentials printed.\n");exit(2);}
+}catch(Throwable $e){
+ $code=$e instanceof RuntimeException&&preg_match('/^[a-z_]{1,64}$/D',$e->getMessage())?$e->getMessage():'fixture_operation_failed';
+ $pdoError=$e instanceof PDOException?$e:($e->getPrevious() instanceof PDOException?$e->getPrevious():null);
+ fwrite(STDERR,json_encode(['status'=>'failed','error_code'=>$code,'driver_code'=>$pdoError?(int)($pdoError->errorInfo[1]??0):null,'credentials_printed'=>false],JSON_THROW_ON_ERROR).PHP_EOL);exit(2);
+}

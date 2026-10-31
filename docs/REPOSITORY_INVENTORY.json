@@ -52,13 +52,13 @@
     },
     {
       "path": ".github/workflows/ci.yml",
-      "bytes": 6129,
-      "sha256": "c18bed7d8cc30e553d7cd4bc5703b701368c2bfcb0ee6f48657cca30288f3eef"
+      "bytes": 6150,
+      "sha256": "3afc5f97582c67c0079a583ef854b7cd866b22c7e5ec96d9d8e7f9ace06dea4f"
     },
     {
       "path": ".github/workflows/documentation.yml",
-      "bytes": 2276,
-      "sha256": "c810bd0cf844adf69d04231d2e25d69eb916c400be935fb0634d07bce3b59a64"
+      "bytes": 2297,
+      "sha256": "f0e3eabfcc2eb9809526a428d16158f97571adb590e1eb0ebc0247a234875bf1"
     },
     {
       "path": ".gitignore",
@@ -762,8 +762,8 @@
     },
     {
       "path": "docs/TESTING.md",
-      "bytes": 9313,
-      "sha256": "ee30a67506dda30c69266bd8abac0d8da677747a4d61be9116a14e78f9aabdca"
+      "bytes": 9535,
+      "sha256": "d2f9b82144d5074457570ee1b8070887e60d80a00c1431fb0aa3f40933f5defe"
     },
     {
       "path": "docs/UI_MAP.md",
@@ -1577,13 +1577,13 @@
     },
     {
       "path": "tests/installer-browser.cjs",
-      "bytes": 24264,
-      "sha256": "0bc97359cd1181e1debbbeeac09be8e706d58a8800efc37403be2520263101ea"
+      "bytes": 25547,
+      "sha256": "f6711044181de1621c904c85358eba37c42a1f9dce334dd13d44894d40c3dcd2"
     },
     {
       "path": "tests/installer-db.php",
-      "bytes": 4916,
-      "sha256": "98ed661ad8ff602a24c9b9fa72f82f076bec9dd7a198b6157323857d3b5cca0d"
+      "bytes": 6123,
+      "sha256": "c8f8f87f05f6c7f510066957299d45a727b2d70596787d361238b800c919e828"
     },
     {
       "path": "tests/installer-router.php",
