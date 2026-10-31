@@ -1,6 +1,6 @@
 # Полный каталог файлов TenderCRM 0.4.0
 
-**Файлы: 389.** Каждый путь публичного состава приведён один раз. Назначение описано по компонентам, маршрутам и сценариям проверки; рабочие данные и установленные зависимости не входят в этот каталог.
+**Файлы: 385.** Здесь перечислены файлы репозитория, их назначение и тип. Каждый путь приведён один раз; рабочие данные и установленные зависимости в каталог не входят.
 
 [Все каталоги](STRUCTURE.md) · [Машинная версия](FILE_CATALOG.json)
 
@@ -17,7 +17,7 @@
 <tr><td><a href="../LICENSE"><code>LICENSE</code></a></td><td>Полный текст лицензии на использование и распространение исходников.</td><td>Настройка / документ</td></tr>
 <tr><td><a href="../NOTICE"><code>NOTICE</code></a></td><td>Авторство WDSR и обязательные уведомления при распространении.</td><td>Настройка / документ</td></tr>
 <tr><td><a href="../README.md"><code>README.md</code></a></td><td>Обзор продукта, ссылки на установку, разделы, схемы и галерею экранов.</td><td>Документ</td></tr>
-<tr><td><a href="../RELEASE-MANIFEST.json"><code>RELEASE-MANIFEST.json</code></a></td><td>Полный состав исходного выпуска с размерами и SHA-256 файлов.</td><td>JSON</td></tr>
+<tr><td><a href="../RELEASE-MANIFEST.json"><code>RELEASE-MANIFEST.json</code></a></td><td>Состав исходного выпуска и контрольные суммы SHA-256 файлов.</td><td>JSON</td></tr>
 <tr><td><a href="../SECURITY.md"><code>SECURITY.md</code></a></td><td>Поддерживаемые версии и порядок сообщения об уязвимости.</td><td>Документ</td></tr>
 <tr><td><a href="../VERSION"><code>VERSION</code></a></td><td>Точная версия продукта, используемая сборщиком выпуска.</td><td>Настройка / документ</td></tr>
 <tr><td><a href="../archive.php"><code>archive.php</code></a></td><td>Просмотр архивных записей и разрешённое возвращение из архива.</td><td>PHP</td></tr>
@@ -128,14 +128,14 @@
 ## bank_guarantees/
 
 <table width="100%"><thead><tr><th align="left" width="420">Файл</th><th align="left" width="500">Назначение</th><th align="left" width="100">Тип</th></tr></thead><tbody>
-<tr><td><a href="../bank_guarantees/card.php"><code>bank_guarantees/card.php</code></a></td><td>Банковские гарантии: Полная карточка со связями, документами и доступными действиями.</td><td>PHP</td></tr>
-<tr><td><a href="../bank_guarantees/card_print.php"><code>bank_guarantees/card_print.php</code></a></td><td>Банковские гарантии: Полный печатный вид карточки в пределах прав пользователя.</td><td>PHP</td></tr>
-<tr><td><a href="../bank_guarantees/config.php"><code>bank_guarantees/config.php</code></a></td><td>Банковские гарантии: Подключение общего запуска из каталога раздела.</td><td>PHP</td></tr>
-<tr><td><a href="../bank_guarantees/create.php"><code>bank_guarantees/create.php</code></a></td><td>Банковские гарантии: Форма новой записи или черновика и проверка сохранения.</td><td>PHP</td></tr>
-<tr><td><a href="../bank_guarantees/customer_search.php"><code>bank_guarantees/customer_search.php</code></a></td><td>Банковские гарантии: поиск доступных связанных заказчиков или площадок для формы.</td><td>PHP</td></tr>
-<tr><td><a href="../bank_guarantees/delete.php"><code>bank_guarantees/delete.php</code></a></td><td>Банковские гарантии: Архивирование записи после проверки права и версии.</td><td>PHP</td></tr>
-<tr><td><a href="../bank_guarantees/edit.php"><code>bank_guarantees/edit.php</code></a></td><td>Банковские гарантии: Редактирование с сохранением введённых полей и контролем версии.</td><td>PHP</td></tr>
-<tr><td><a href="../bank_guarantees/index.php"><code>bank_guarantees/index.php</code></a></td><td>Банковские гарантии: Реестр с фильтрами и серверными страницами до 25 записей.</td><td>PHP</td></tr>
+<tr><td><a href="../bank_guarantees/card.php"><code>bank_guarantees/card.php</code></a></td><td>Банковские гарантии: полная карточка со связями, документами и доступными действиями.</td><td>PHP</td></tr>
+<tr><td><a href="../bank_guarantees/card_print.php"><code>bank_guarantees/card_print.php</code></a></td><td>Банковские гарантии: полный печатный вид карточки в пределах прав пользователя.</td><td>PHP</td></tr>
+<tr><td><a href="../bank_guarantees/config.php"><code>bank_guarantees/config.php</code></a></td><td>Банковские гарантии: подключение общего запуска из каталога раздела.</td><td>PHP</td></tr>
+<tr><td><a href="../bank_guarantees/create.php"><code>bank_guarantees/create.php</code></a></td><td>Банковские гарантии: форма новой записи или черновика и проверка сохранения.</td><td>PHP</td></tr>
+<tr><td><a href="../bank_guarantees/customer_search.php"><code>bank_guarantees/customer_search.php</code></a></td><td>Банковские гарантии: поиск заказчиков для формы.</td><td>PHP</td></tr>
+<tr><td><a href="../bank_guarantees/delete.php"><code>bank_guarantees/delete.php</code></a></td><td>Банковские гарантии: архивирование записи после проверки права и версии.</td><td>PHP</td></tr>
+<tr><td><a href="../bank_guarantees/edit.php"><code>bank_guarantees/edit.php</code></a></td><td>Банковские гарантии: редактирование с сохранением введённых полей и контролем версии.</td><td>PHP</td></tr>
+<tr><td><a href="../bank_guarantees/index.php"><code>bank_guarantees/index.php</code></a></td><td>Банковские гарантии: реестр с фильтрами и серверными страницами до 25 записей.</td><td>PHP</td></tr>
 </tbody></table>
 
 ## bin/
@@ -150,39 +150,39 @@
 ## commercial_offers/
 
 <table width="100%"><thead><tr><th align="left" width="420">Файл</th><th align="left" width="500">Назначение</th><th align="left" width="100">Тип</th></tr></thead><tbody>
-<tr><td><a href="../commercial_offers/card.php"><code>commercial_offers/card.php</code></a></td><td>Коммерческие предложения: Полная карточка со связями, документами и доступными действиями.</td><td>PHP</td></tr>
-<tr><td><a href="../commercial_offers/card_print.php"><code>commercial_offers/card_print.php</code></a></td><td>Коммерческие предложения: Полный печатный вид карточки в пределах прав пользователя.</td><td>PHP</td></tr>
-<tr><td><a href="../commercial_offers/config.php"><code>commercial_offers/config.php</code></a></td><td>Коммерческие предложения: Подключение общего запуска из каталога раздела.</td><td>PHP</td></tr>
-<tr><td><a href="../commercial_offers/create.php"><code>commercial_offers/create.php</code></a></td><td>Коммерческие предложения: Форма новой записи или черновика и проверка сохранения.</td><td>PHP</td></tr>
-<tr><td><a href="../commercial_offers/customer_search.php"><code>commercial_offers/customer_search.php</code></a></td><td>Коммерческие предложения: поиск доступных связанных заказчиков или площадок для формы.</td><td>PHP</td></tr>
-<tr><td><a href="../commercial_offers/delete.php"><code>commercial_offers/delete.php</code></a></td><td>Коммерческие предложения: Архивирование записи после проверки права и версии.</td><td>PHP</td></tr>
-<tr><td><a href="../commercial_offers/edit.php"><code>commercial_offers/edit.php</code></a></td><td>Коммерческие предложения: Редактирование с сохранением введённых полей и контролем версии.</td><td>PHP</td></tr>
-<tr><td><a href="../commercial_offers/index.php"><code>commercial_offers/index.php</code></a></td><td>Коммерческие предложения: Реестр с фильтрами и серверными страницами до 25 записей.</td><td>PHP</td></tr>
+<tr><td><a href="../commercial_offers/card.php"><code>commercial_offers/card.php</code></a></td><td>Коммерческие предложения: полная карточка со связями, документами и доступными действиями.</td><td>PHP</td></tr>
+<tr><td><a href="../commercial_offers/card_print.php"><code>commercial_offers/card_print.php</code></a></td><td>Коммерческие предложения: полный печатный вид карточки в пределах прав пользователя.</td><td>PHP</td></tr>
+<tr><td><a href="../commercial_offers/config.php"><code>commercial_offers/config.php</code></a></td><td>Коммерческие предложения: подключение общего запуска из каталога раздела.</td><td>PHP</td></tr>
+<tr><td><a href="../commercial_offers/create.php"><code>commercial_offers/create.php</code></a></td><td>Коммерческие предложения: форма новой записи или черновика и проверка сохранения.</td><td>PHP</td></tr>
+<tr><td><a href="../commercial_offers/customer_search.php"><code>commercial_offers/customer_search.php</code></a></td><td>Коммерческие предложения: поиск заказчиков для формы.</td><td>PHP</td></tr>
+<tr><td><a href="../commercial_offers/delete.php"><code>commercial_offers/delete.php</code></a></td><td>Коммерческие предложения: архивирование записи после проверки права и версии.</td><td>PHP</td></tr>
+<tr><td><a href="../commercial_offers/edit.php"><code>commercial_offers/edit.php</code></a></td><td>Коммерческие предложения: редактирование с сохранением введённых полей и контролем версии.</td><td>PHP</td></tr>
+<tr><td><a href="../commercial_offers/index.php"><code>commercial_offers/index.php</code></a></td><td>Коммерческие предложения: реестр с фильтрами и серверными страницами до 25 записей.</td><td>PHP</td></tr>
 </tbody></table>
 
 ## contracts/
 
 <table width="100%"><thead><tr><th align="left" width="420">Файл</th><th align="left" width="500">Назначение</th><th align="left" width="100">Тип</th></tr></thead><tbody>
-<tr><td><a href="../contracts/card.php"><code>contracts/card.php</code></a></td><td>Договоры: Полная карточка со связями, документами и доступными действиями.</td><td>PHP</td></tr>
-<tr><td><a href="../contracts/card_print.php"><code>contracts/card_print.php</code></a></td><td>Договоры: Полный печатный вид карточки в пределах прав пользователя.</td><td>PHP</td></tr>
-<tr><td><a href="../contracts/config.php"><code>contracts/config.php</code></a></td><td>Договоры: Подключение общего запуска из каталога раздела.</td><td>PHP</td></tr>
-<tr><td><a href="../contracts/create.php"><code>contracts/create.php</code></a></td><td>Договоры: Форма новой записи или черновика и проверка сохранения.</td><td>PHP</td></tr>
-<tr><td><a href="../contracts/customer_search.php"><code>contracts/customer_search.php</code></a></td><td>Договоры: поиск доступных связанных заказчиков или площадок для формы.</td><td>PHP</td></tr>
-<tr><td><a href="../contracts/delete.php"><code>contracts/delete.php</code></a></td><td>Договоры: Архивирование записи после проверки права и версии.</td><td>PHP</td></tr>
-<tr><td><a href="../contracts/edit.php"><code>contracts/edit.php</code></a></td><td>Договоры: Редактирование с сохранением введённых полей и контролем версии.</td><td>PHP</td></tr>
-<tr><td><a href="../contracts/index.php"><code>contracts/index.php</code></a></td><td>Договоры: Реестр с фильтрами и серверными страницами до 25 записей.</td><td>PHP</td></tr>
+<tr><td><a href="../contracts/card.php"><code>contracts/card.php</code></a></td><td>Договоры: полная карточка со связями, документами и доступными действиями.</td><td>PHP</td></tr>
+<tr><td><a href="../contracts/card_print.php"><code>contracts/card_print.php</code></a></td><td>Договоры: полный печатный вид карточки в пределах прав пользователя.</td><td>PHP</td></tr>
+<tr><td><a href="../contracts/config.php"><code>contracts/config.php</code></a></td><td>Договоры: подключение общего запуска из каталога раздела.</td><td>PHP</td></tr>
+<tr><td><a href="../contracts/create.php"><code>contracts/create.php</code></a></td><td>Договоры: форма новой записи или черновика и проверка сохранения.</td><td>PHP</td></tr>
+<tr><td><a href="../contracts/customer_search.php"><code>contracts/customer_search.php</code></a></td><td>Договоры: поиск заказчиков для формы.</td><td>PHP</td></tr>
+<tr><td><a href="../contracts/delete.php"><code>contracts/delete.php</code></a></td><td>Договоры: архивирование записи после проверки права и версии.</td><td>PHP</td></tr>
+<tr><td><a href="../contracts/edit.php"><code>contracts/edit.php</code></a></td><td>Договоры: редактирование с сохранением введённых полей и контролем версии.</td><td>PHP</td></tr>
+<tr><td><a href="../contracts/index.php"><code>contracts/index.php</code></a></td><td>Договоры: реестр с фильтрами и серверными страницами до 25 записей.</td><td>PHP</td></tr>
 </tbody></table>
 
 ## customers/
 
 <table width="100%"><thead><tr><th align="left" width="420">Файл</th><th align="left" width="500">Назначение</th><th align="left" width="100">Тип</th></tr></thead><tbody>
-<tr><td><a href="../customers/card.php"><code>customers/card.php</code></a></td><td>Заказчики: Полная карточка со связями, документами и доступными действиями.</td><td>PHP</td></tr>
-<tr><td><a href="../customers/card_print.php"><code>customers/card_print.php</code></a></td><td>Заказчики: Полный печатный вид карточки в пределах прав пользователя.</td><td>PHP</td></tr>
-<tr><td><a href="../customers/config.php"><code>customers/config.php</code></a></td><td>Заказчики: Подключение общего запуска из каталога раздела.</td><td>PHP</td></tr>
-<tr><td><a href="../customers/create.php"><code>customers/create.php</code></a></td><td>Заказчики: Форма новой записи или черновика и проверка сохранения.</td><td>PHP</td></tr>
-<tr><td><a href="../customers/delete.php"><code>customers/delete.php</code></a></td><td>Заказчики: Архивирование записи после проверки права и версии.</td><td>PHP</td></tr>
-<tr><td><a href="../customers/edit.php"><code>customers/edit.php</code></a></td><td>Заказчики: Редактирование с сохранением введённых полей и контролем версии.</td><td>PHP</td></tr>
-<tr><td><a href="../customers/index.php"><code>customers/index.php</code></a></td><td>Заказчики: Реестр с фильтрами и серверными страницами до 25 записей.</td><td>PHP</td></tr>
+<tr><td><a href="../customers/card.php"><code>customers/card.php</code></a></td><td>Заказчики: полная карточка со связями, документами и доступными действиями.</td><td>PHP</td></tr>
+<tr><td><a href="../customers/card_print.php"><code>customers/card_print.php</code></a></td><td>Заказчики: полный печатный вид карточки в пределах прав пользователя.</td><td>PHP</td></tr>
+<tr><td><a href="../customers/config.php"><code>customers/config.php</code></a></td><td>Заказчики: подключение общего запуска из каталога раздела.</td><td>PHP</td></tr>
+<tr><td><a href="../customers/create.php"><code>customers/create.php</code></a></td><td>Заказчики: форма новой записи или черновика и проверка сохранения.</td><td>PHP</td></tr>
+<tr><td><a href="../customers/delete.php"><code>customers/delete.php</code></a></td><td>Заказчики: архивирование записи после проверки права и версии.</td><td>PHP</td></tr>
+<tr><td><a href="../customers/edit.php"><code>customers/edit.php</code></a></td><td>Заказчики: редактирование с сохранением введённых полей и контролем версии.</td><td>PHP</td></tr>
+<tr><td><a href="../customers/index.php"><code>customers/index.php</code></a></td><td>Заказчики: реестр с фильтрами и серверными страницами до 25 записей.</td><td>PHP</td></tr>
 </tbody></table>
 
 ## database/
@@ -211,23 +211,19 @@
 <tr><td><a href="../docs/ATTRIBUTION.md"><code>docs/ATTRIBUTION.md</code></a></td><td>Авторство WDSR, подпись файлов и порядок подготовки изменённого выпуска.</td><td>Документ</td></tr>
 <tr><td><a href="../docs/BACKEND.md"><code>docs/BACKEND.md</code></a></td><td>Компоненты серверной обработки, транзакции и движение данных.</td><td>Документ</td></tr>
 <tr><td><a href="../docs/BRANDING.md"><code>docs/BRANDING.md</code></a></td><td>Правила знака продукта и источники графических материалов.</td><td>Документ</td></tr>
-<tr><td><a href="../docs/BROWSER-JSON.md"><code>docs/BROWSER-JSON.md</code></a></td><td>Что хранит браузер и в каких случаях приложение возвращает JSON.</td><td>Документ</td></tr>
-<tr><td><a href="../docs/CHECKLIST.md"><code>docs/CHECKLIST.md</code></a></td><td>Все 113 требований к README, применимость и подтверждения проверки.</td><td>Документ</td></tr>
+<tr><td><a href="../docs/BROWSER-JSON.md"><code>docs/BROWSER-JSON.md</code></a></td><td>JSON-обработчики встроенных форм, их параметры, права доступа и ответы.</td><td>Документ</td></tr>
 <tr><td><a href="../docs/DATABASE.md"><code>docs/DATABASE.md</code></a></td><td>Назначение 16 таблиц и связи; переход к полному машинному каталогу схемы.</td><td>Документ</td></tr>
 <tr><td><a href="../docs/DEMO.md"><code>docs/DEMO.md</code></a></td><td>Вымышленные данные демонстрации, публичные роли и запрет изменений.</td><td>Документ</td></tr>
-<tr><td><a href="../docs/DOCUMENTATION-VALIDATION.md"><code>docs/DOCUMENTATION-VALIDATION.md</code></a></td><td>Какие документы, схемы, ссылки и изображения проверены и чем подтверждены.</td><td>Документ</td></tr>
+<tr><td><a href="../docs/DOCUMENTATION-VALIDATION.md"><code>docs/DOCUMENTATION-VALIDATION.md</code></a></td><td>Порядок проверки ссылок, схем, изображений и каталогов при обновлении документации.</td><td>Документ</td></tr>
 <tr><td><a href="../docs/FILE_CATALOG.json"><code>docs/FILE_CATALOG.json</code></a></td><td>Машинная версия полного каталога путей и русских описаний файлов.</td><td>JSON</td></tr>
-<tr><td><a href="../docs/FILE_CATALOG.md"><code>docs/FILE_CATALOG.md</code></a></td><td>Полный русскоязычный каталог каждого поставляемого файла с ссылкой и назначением.</td><td>Документ</td></tr>
-<tr><td><a href="../docs/HISTORY-SOURCES.json"><code>docs/HISTORY-SOURCES.json</code></a></td><td>Источники сведений об истории версий без копирования старого Git-репозитория.</td><td>JSON</td></tr>
+<tr><td><a href="../docs/FILE_CATALOG.md"><code>docs/FILE_CATALOG.md</code></a></td><td>Полный русскоязычный каталог поставляемых файлов со ссылками и описаниями назначения.</td><td>Документ</td></tr>
 <tr><td><a href="../docs/HOSTING-README.md"><code>docs/HOSTING-README.md</code></a></td><td>Самостоятельная инструкция README, помещаемая в корень архива хостинга.</td><td>Документ</td></tr>
 <tr><td><a href="../docs/INDEX.md"><code>docs/INDEX.md</code></a></td><td>Навигация по полному комплекту документации проекта.</td><td>Документ</td></tr>
 <tr><td><a href="../docs/INSTALL.md"><code>docs/INSTALL.md</code></a></td><td>Пошаговая установка, требования хостинга и безопасное размещение хранилища.</td><td>Документ</td></tr>
 <tr><td><a href="../docs/OPERATIONS.md"><code>docs/OPERATIONS.md</code></a></td><td>Эксплуатация, резервирование, восстановление, обновление и мониторинг.</td><td>Документ</td></tr>
 <tr><td><a href="../docs/QUALITY-GATES.md"><code>docs/QUALITY-GATES.md</code></a></td><td>Обязательные границы проверок перед выпуском и условия их запуска.</td><td>Документ</td></tr>
-<tr><td><a href="../docs/REFERENCE-REVIEW.md"><code>docs/REFERENCE-REVIEW.md</code></a></td><td>Сопоставление README с образцом и границы переноса его оформления.</td><td>Документ</td></tr>
-<tr><td><a href="../docs/REFERENCE_INVENTORY.json"><code>docs/REFERENCE_INVENTORY.json</code></a></td><td>Зафиксированный состав исследованного образца для сравнения документации.</td><td>JSON</td></tr>
-<tr><td><a href="../docs/RELEASE-0.4.0.md"><code>docs/RELEASE-0.4.0.md</code></a></td><td>Состав и подтверждённые проверки выпуска 0.4.0.</td><td>Документ</td></tr>
-<tr><td><a href="../docs/REPOSITORY_INVENTORY.json"><code>docs/REPOSITORY_INVENTORY.json</code></a></td><td>Точный публичный состав: пути, размеры, SHA-256 и прямые/рекурсивные количества.</td><td>JSON</td></tr>
+<tr><td><a href="../docs/RELEASE-0.4.0.md"><code>docs/RELEASE-0.4.0.md</code></a></td><td>Изменения, состав, требования и ссылки на установку выпуска 0.4.0.</td><td>Документ</td></tr>
+<tr><td><a href="../docs/REPOSITORY_INVENTORY.json"><code>docs/REPOSITORY_INVENTORY.json</code></a></td><td>Файлы репозитория: пути, размеры, SHA-256 и прямые и рекурсивные количества.</td><td>JSON</td></tr>
 <tr><td><a href="../docs/ROUTES.md"><code>docs/ROUTES.md</code></a></td><td>Понятное описание доступных HTTP-маршрутов и проверок доступа.</td><td>Документ</td></tr>
 <tr><td><a href="../docs/ROUTE_CATALOG.json"><code>docs/ROUTE_CATALOG.json</code></a></td><td>Машинный каталог маршрутов, методов, PHP-файлов и их назначения.</td><td>JSON</td></tr>
 <tr><td><a href="../docs/SCHEMA_CATALOG.json"><code>docs/SCHEMA_CATALOG.json</code></a></td><td>Полный каталог колонок, индексов, внешних ключей и ограничений БД.</td><td>JSON</td></tr>
@@ -245,13 +241,13 @@
 ## executors/
 
 <table width="100%"><thead><tr><th align="left" width="420">Файл</th><th align="left" width="500">Назначение</th><th align="left" width="100">Тип</th></tr></thead><tbody>
-<tr><td><a href="../executors/card.php"><code>executors/card.php</code></a></td><td>Сотрудники: Полная карточка со связями, документами и доступными действиями.</td><td>PHP</td></tr>
-<tr><td><a href="../executors/card_print.php"><code>executors/card_print.php</code></a></td><td>Сотрудники: Полный печатный вид карточки в пределах прав пользователя.</td><td>PHP</td></tr>
-<tr><td><a href="../executors/config.php"><code>executors/config.php</code></a></td><td>Сотрудники: Подключение общего запуска из каталога раздела.</td><td>PHP</td></tr>
-<tr><td><a href="../executors/create.php"><code>executors/create.php</code></a></td><td>Сотрудники: Форма новой записи или черновика и проверка сохранения.</td><td>PHP</td></tr>
-<tr><td><a href="../executors/delete.php"><code>executors/delete.php</code></a></td><td>Сотрудники: Архивирование записи после проверки права и версии.</td><td>PHP</td></tr>
-<tr><td><a href="../executors/edit.php"><code>executors/edit.php</code></a></td><td>Сотрудники: Редактирование с сохранением введённых полей и контролем версии.</td><td>PHP</td></tr>
-<tr><td><a href="../executors/index.php"><code>executors/index.php</code></a></td><td>Сотрудники: Реестр с фильтрами и серверными страницами до 25 записей.</td><td>PHP</td></tr>
+<tr><td><a href="../executors/card.php"><code>executors/card.php</code></a></td><td>Сотрудники: полная карточка со связями, документами и доступными действиями.</td><td>PHP</td></tr>
+<tr><td><a href="../executors/card_print.php"><code>executors/card_print.php</code></a></td><td>Сотрудники: полный печатный вид карточки в пределах прав пользователя.</td><td>PHP</td></tr>
+<tr><td><a href="../executors/config.php"><code>executors/config.php</code></a></td><td>Сотрудники: подключение общего запуска из каталога раздела.</td><td>PHP</td></tr>
+<tr><td><a href="../executors/create.php"><code>executors/create.php</code></a></td><td>Сотрудники: форма новой записи или черновика и проверка сохранения.</td><td>PHP</td></tr>
+<tr><td><a href="../executors/delete.php"><code>executors/delete.php</code></a></td><td>Сотрудники: архивирование записи после проверки права и версии.</td><td>PHP</td></tr>
+<tr><td><a href="../executors/edit.php"><code>executors/edit.php</code></a></td><td>Сотрудники: редактирование с сохранением введённых полей и контролем версии.</td><td>PHP</td></tr>
+<tr><td><a href="../executors/index.php"><code>executors/index.php</code></a></td><td>Сотрудники: реестр с фильтрами и серверными страницами до 25 записей.</td><td>PHP</td></tr>
 </tbody></table>
 
 ## resources/
@@ -266,13 +262,13 @@
 ## responsible_persons/
 
 <table width="100%"><thead><tr><th align="left" width="420">Файл</th><th align="left" width="500">Назначение</th><th align="left" width="100">Тип</th></tr></thead><tbody>
-<tr><td><a href="../responsible_persons/card.php"><code>responsible_persons/card.php</code></a></td><td>Ответственные заказчиков: Полная карточка со связями, документами и доступными действиями.</td><td>PHP</td></tr>
-<tr><td><a href="../responsible_persons/card_print.php"><code>responsible_persons/card_print.php</code></a></td><td>Ответственные заказчиков: Полный печатный вид карточки в пределах прав пользователя.</td><td>PHP</td></tr>
-<tr><td><a href="../responsible_persons/config.php"><code>responsible_persons/config.php</code></a></td><td>Ответственные заказчиков: Подключение общего запуска из каталога раздела.</td><td>PHP</td></tr>
-<tr><td><a href="../responsible_persons/create.php"><code>responsible_persons/create.php</code></a></td><td>Ответственные заказчиков: Форма новой записи или черновика и проверка сохранения.</td><td>PHP</td></tr>
-<tr><td><a href="../responsible_persons/delete.php"><code>responsible_persons/delete.php</code></a></td><td>Ответственные заказчиков: Архивирование записи после проверки права и версии.</td><td>PHP</td></tr>
-<tr><td><a href="../responsible_persons/edit.php"><code>responsible_persons/edit.php</code></a></td><td>Ответственные заказчиков: Редактирование с сохранением введённых полей и контролем версии.</td><td>PHP</td></tr>
-<tr><td><a href="../responsible_persons/index.php"><code>responsible_persons/index.php</code></a></td><td>Ответственные заказчиков: Реестр с фильтрами и серверными страницами до 25 записей.</td><td>PHP</td></tr>
+<tr><td><a href="../responsible_persons/card.php"><code>responsible_persons/card.php</code></a></td><td>Ответственные заказчиков: полная карточка со связями, документами и доступными действиями.</td><td>PHP</td></tr>
+<tr><td><a href="../responsible_persons/card_print.php"><code>responsible_persons/card_print.php</code></a></td><td>Ответственные заказчиков: полный печатный вид карточки в пределах прав пользователя.</td><td>PHP</td></tr>
+<tr><td><a href="../responsible_persons/config.php"><code>responsible_persons/config.php</code></a></td><td>Ответственные заказчиков: подключение общего запуска из каталога раздела.</td><td>PHP</td></tr>
+<tr><td><a href="../responsible_persons/create.php"><code>responsible_persons/create.php</code></a></td><td>Ответственные заказчиков: форма новой записи или черновика и проверка сохранения.</td><td>PHP</td></tr>
+<tr><td><a href="../responsible_persons/delete.php"><code>responsible_persons/delete.php</code></a></td><td>Ответственные заказчиков: архивирование записи после проверки права и версии.</td><td>PHP</td></tr>
+<tr><td><a href="../responsible_persons/edit.php"><code>responsible_persons/edit.php</code></a></td><td>Ответственные заказчиков: редактирование с сохранением введённых полей и контролем версии.</td><td>PHP</td></tr>
+<tr><td><a href="../responsible_persons/index.php"><code>responsible_persons/index.php</code></a></td><td>Ответственные заказчиков: реестр с фильтрами и серверными страницами до 25 записей.</td><td>PHP</td></tr>
 </tbody></table>
 
 ## screenshots/
@@ -356,15 +352,15 @@
 ## tenders/
 
 <table width="100%"><thead><tr><th align="left" width="420">Файл</th><th align="left" width="500">Назначение</th><th align="left" width="100">Тип</th></tr></thead><tbody>
-<tr><td><a href="../tenders/card.php"><code>tenders/card.php</code></a></td><td>Тендеры: Полная карточка со связями, документами и доступными действиями.</td><td>PHP</td></tr>
-<tr><td><a href="../tenders/card_print.php"><code>tenders/card_print.php</code></a></td><td>Тендеры: Полный печатный вид карточки в пределах прав пользователя.</td><td>PHP</td></tr>
-<tr><td><a href="../tenders/config.php"><code>tenders/config.php</code></a></td><td>Тендеры: Подключение общего запуска из каталога раздела.</td><td>PHP</td></tr>
-<tr><td><a href="../tenders/create.php"><code>tenders/create.php</code></a></td><td>Тендеры: Форма новой записи или черновика и проверка сохранения.</td><td>PHP</td></tr>
-<tr><td><a href="../tenders/delete.php"><code>tenders/delete.php</code></a></td><td>Тендеры: Архивирование записи после проверки права и версии.</td><td>PHP</td></tr>
-<tr><td><a href="../tenders/edit.php"><code>tenders/edit.php</code></a></td><td>Тендеры: Редактирование с сохранением введённых полей и контролем версии.</td><td>PHP</td></tr>
-<tr><td><a href="../tenders/index.php"><code>tenders/index.php</code></a></td><td>Тендеры: Реестр с фильтрами и серверными страницами до 25 записей.</td><td>PHP</td></tr>
-<tr><td><a href="../tenders/search_customers.php"><code>tenders/search_customers.php</code></a></td><td>Тендеры: поиск доступных связанных заказчиков или площадок для формы.</td><td>PHP</td></tr>
-<tr><td><a href="../tenders/search_platforms.php"><code>tenders/search_platforms.php</code></a></td><td>Тендеры: поиск доступных связанных заказчиков или площадок для формы.</td><td>PHP</td></tr>
+<tr><td><a href="../tenders/card.php"><code>tenders/card.php</code></a></td><td>Тендеры: полная карточка со связями, документами и доступными действиями.</td><td>PHP</td></tr>
+<tr><td><a href="../tenders/card_print.php"><code>tenders/card_print.php</code></a></td><td>Тендеры: полный печатный вид карточки в пределах прав пользователя.</td><td>PHP</td></tr>
+<tr><td><a href="../tenders/config.php"><code>tenders/config.php</code></a></td><td>Тендеры: подключение общего запуска из каталога раздела.</td><td>PHP</td></tr>
+<tr><td><a href="../tenders/create.php"><code>tenders/create.php</code></a></td><td>Тендеры: форма новой записи или черновика и проверка сохранения.</td><td>PHP</td></tr>
+<tr><td><a href="../tenders/delete.php"><code>tenders/delete.php</code></a></td><td>Тендеры: архивирование записи после проверки права и версии.</td><td>PHP</td></tr>
+<tr><td><a href="../tenders/edit.php"><code>tenders/edit.php</code></a></td><td>Тендеры: редактирование с сохранением введённых полей и контролем версии.</td><td>PHP</td></tr>
+<tr><td><a href="../tenders/index.php"><code>tenders/index.php</code></a></td><td>Тендеры: реестр с фильтрами и серверными страницами до 25 записей.</td><td>PHP</td></tr>
+<tr><td><a href="../tenders/search_customers.php"><code>tenders/search_customers.php</code></a></td><td>Тендеры: поиск заказчиков для формы.</td><td>PHP</td></tr>
+<tr><td><a href="../tenders/search_platforms.php"><code>tenders/search_platforms.php</code></a></td><td>Тендеры: поиск торговых площадок для формы.</td><td>PHP</td></tr>
 </tbody></table>
 
 ## tests/
@@ -381,7 +377,7 @@
 <tr><td><a href="../tests/db.php"><code>tests/db.php</code></a></td><td>Проверяет соединение, схему, ключи и допустимость тестового окружения перед сценариями с БД.</td><td>PHP</td></tr>
 <tr><td><a href="../tests/deploy_routes.py"><code>tests/deploy_routes.py</code></a></td><td>Сверяет правила разрешённых и запрещённых HTTP-путей в конфигурациях веб-сервера и локального маршрутизатора.</td><td>Python</td></tr>
 <tr><td><a href="../tests/distribution-privacy.py"><code>tests/distribution-privacy.py</code></a></td><td>Проверяет состав подготовленной поставки на запрещённые каталоги, выгрузки и совпадения с переданными закрытыми образцами.</td><td>Python</td></tr>
-<tr><td><a href="../tests/documentation-consistency.py"><code>tests/documentation-consistency.py</code></a></td><td>Сверяет относительные ссылки, якоря, SVG, перечни маршрутов/таблиц и 113 пунктов оформления.</td><td>Python</td></tr>
+<tr><td><a href="../tests/documentation-consistency.py"><code>tests/documentation-consistency.py</code></a></td><td>Проверяет относительные ссылки, якоря, SVG, каталоги файлов, маршрутов и таблиц.</td><td>Python</td></tr>
 <tr><td><a href="../tests/e2e/accounts-v3.spec.js"><code>tests/e2e/accounts-v3.spec.js</code></a></td><td>Проверяет сохранение/снятие связи с сотрудником, версии учётной записи, конфликт 409 и раздельные права; подтверждает, что старые поля сотрудника не меняют авторизацию.</td><td>JavaScript</td></tr>
 <tr><td><a href="../tests/e2e/attachment-labels.spec.js"><code>tests/e2e/attachment-labels.spec.js</code></a></td><td>Создаёт по два вложения для трёх редакторов и проверяет уникальность идентификаторов, независимость флажков удаления и нейтральный заголовок группы.</td><td>JavaScript</td></tr>
 <tr><td><a href="../tests/e2e/browser.spec.js"><code>tests/e2e/browser.spec.js</code></a></td><td>Проверяет реальные браузерные страницы, навигацию, формы и ошибки JavaScript на подготовленном стенде.</td><td>JavaScript</td></tr>
@@ -435,7 +431,7 @@
 <tr><td><a href="../tests/ui_assets.php"><code>tests/ui_assets.php</code></a></td><td>Проверяет общие иконки, адреса CSS/JavaScript и управление версиями ресурсов без обращения к БД.</td><td>PHP</td></tr>
 <tr><td><a href="../tests/ux-audit.cjs"><code>tests/ux-audit.cjs</code></a></td><td>Обходит доступные страницы в браузере и записывает размеры, ошибки и снимки для визуального просмотра на стенде.</td><td>JavaScript</td></tr>
 <tr><td><a href="../tests/ux-engines.cjs"><code>tests/ux-engines.cjs</code></a></td><td>Сравнивает выбранные браузерные движки на существующих страницах стенда; успех одного движка не означает поддержку всех браузеров.</td><td>JavaScript</td></tr>
-<tr><td><a href="../tests/ux-fixtures.cjs"><code>tests/ux-fixtures.cjs</code></a></td><td>Подготавливает синтетические примеры для старшего набора визуальных проверок; не предназначен для рабочего сайта.</td><td>JavaScript</td></tr>
+<tr><td><a href="../tests/ux-fixtures.cjs"><code>tests/ux-fixtures.cjs</code></a></td><td>Подготавливает синтетические примеры для расширенного набора визуальных проверок; не предназначен для рабочего сайта.</td><td>JavaScript</td></tr>
 <tr><td><a href="../tests/ux-interactions.cjs"><code>tests/ux-interactions.cjs</code></a></td><td>Проверяет настоящие пользовательские взаимодействия: навигацию, фокус и доступные управляющие элементы.</td><td>JavaScript</td></tr>
 <tr><td><a href="../tests/ux-login-audit.cjs"><code>tests/ux-login-audit.cjs</code></a></td><td>Проверяет страницу входа на разных ширинах, видимость полей, клавиатурный фокус и геометрию.</td><td>JavaScript</td></tr>
 <tr><td><a href="../tests/ux-print-audit.cjs"><code>tests/ux-print-audit.cjs</code></a></td><td>Проверяет печатные страницы, их ширину и обязательные сведения разработчика.</td><td>JavaScript</td></tr>

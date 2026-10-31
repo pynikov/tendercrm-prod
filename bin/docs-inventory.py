@@ -48,7 +48,7 @@ bin|Инструменты установки, миграции, инвента�
 database|Начальная структура базы данных без рабочих записей.
 database/migrations|Контролируемое обновление структуры существующей базы.
 deploy|Примеры веб-сервера, PHP-FPM и эксплуатационного монитора.
-docs|Руководства, полные каталоги и подтверждения проверок.
+docs|Руководства пользователя и сопровождающего, каталоги файлов и устройства приложения.
 resources|Открытый ключ и данные проверки подписи приложения.
 screenshots|Снимки реального интерфейса, сгруппированные по версии.
 settings|Содержимое восьми вкладок настроек и их обработчики.
@@ -84,7 +84,7 @@ package-lock.json|Точные версии npm-зависимостей для 
 playwright.config.js|Настройка браузера, последовательного запуска и безопасности E2E-стенда.
 ЛИЦЕНЗИЯ.md|Русское пояснение условий использования и сохранения авторства.
 ОПИСАНИЕ.md|Краткое русское описание назначения и состава системы.
-RELEASE-MANIFEST.json|Полный состав исходного выпуска с размерами и SHA-256 файлов.
+RELEASE-MANIFEST.json|Состав исходного выпуска и контрольные суммы SHA-256 файлов.
 index.php|Главная страница с показателями, сроками, историей и шестью месячными графиками.
 install.php|Браузерный мастер новой пустой установки; после завершения закрывается.
 config.php|Подключает общий запуск приложения и внешнюю конфигурацию.
@@ -166,21 +166,17 @@ DOC_PURPOSES=pairs('''
 ATTRIBUTION.md|Авторство WDSR, подпись файлов и порядок подготовки изменённого выпуска.
 BACKEND.md|Компоненты серверной обработки, транзакции и движение данных.
 BRANDING.md|Правила знака продукта и источники графических материалов.
-BROWSER-JSON.md|Что хранит браузер и в каких случаях приложение возвращает JSON.
-CHECKLIST.md|Все 113 требований к README, применимость и подтверждения проверки.
+BROWSER-JSON.md|JSON-обработчики встроенных форм, их параметры, права доступа и ответы.
 DATABASE.md|Назначение 16 таблиц и связи; переход к полному машинному каталогу схемы.
 DEMO.md|Вымышленные данные демонстрации, публичные роли и запрет изменений.
-DOCUMENTATION-VALIDATION.md|Какие документы, схемы, ссылки и изображения проверены и чем подтверждены.
-HISTORY-SOURCES.json|Источники сведений об истории версий без копирования старого Git-репозитория.
+DOCUMENTATION-VALIDATION.md|Порядок проверки ссылок, схем, изображений и каталогов при обновлении документации.
 HOSTING-README.md|Самостоятельная инструкция README, помещаемая в корень архива хостинга.
 INDEX.md|Навигация по полному комплекту документации проекта.
 INSTALL.md|Пошаговая установка, требования хостинга и безопасное размещение хранилища.
 OPERATIONS.md|Эксплуатация, резервирование, восстановление, обновление и мониторинг.
 QUALITY-GATES.md|Обязательные границы проверок перед выпуском и условия их запуска.
-REFERENCE-REVIEW.md|Сопоставление README с образцом и границы переноса его оформления.
-REFERENCE_INVENTORY.json|Зафиксированный состав исследованного образца для сравнения документации.
-RELEASE-0.4.0.md|Состав и подтверждённые проверки выпуска 0.4.0.
-REPOSITORY_INVENTORY.json|Точный публичный состав: пути, размеры, SHA-256 и прямые/рекурсивные количества.
+RELEASE-0.4.0.md|Изменения, состав, требования и ссылки на установку выпуска 0.4.0.
+REPOSITORY_INVENTORY.json|Файлы репозитория: пути, размеры, SHA-256 и прямые и рекурсивные количества.
 ROUTES.md|Понятное описание доступных HTTP-маршрутов и проверок доступа.
 ROUTE_CATALOG.json|Машинный каталог маршрутов, методов, PHP-файлов и их назначения.
 SCHEMA_CATALOG.json|Полный каталог колонок, индексов, внешних ключей и ограничений БД.
@@ -193,7 +189,7 @@ TESTING.md|Подготовка изолированного стенда и к�
 UI_MAP.md|Карта пользовательских экранов, форм, карточек и действий.
 UI_SCREENS.json|Машинный перечень физических экранов и дополнительных состояний интерфейса.
 WORKFLOWS.md|Последовательные сценарии семи реестров, связей, документов, истории и настроек.
-FILE_CATALOG.md|Полный русскоязычный каталог каждого поставляемого файла с ссылкой и назначением.
+FILE_CATALOG.md|Полный русскоязычный каталог поставляемых файлов со ссылками и описаниями назначения.
 FILE_CATALOG.json|Машинная версия полного каталога путей и русских описаний файлов.
 ''')
 
@@ -223,7 +219,7 @@ def file_purpose(root,name,components):
     if parts[0]=='docs' and path.name in DOC_PURPOSES:return DOC_PURPOSES[path.name]
     if parts[0] in MODULE_LABELS:
         title=MODULE_LABELS[parts[0]]
-        descriptions={'index.php':'Реестр с фильтрами и серверными страницами до 25 записей.','create.php':'Форма новой записи или черновика и проверка сохранения.','edit.php':'Редактирование с сохранением введённых полей и контролем версии.','delete.php':'Архивирование записи после проверки права и версии.','card.php':'Полная карточка со связями, документами и доступными действиями.','card_print.php':'Полный печатный вид карточки в пределах прав пользователя.','config.php':'Подключение общего запуска из каталога раздела.'}
+        descriptions={'index.php':'реестр с фильтрами и серверными страницами до 25 записей.','create.php':'форма новой записи или черновика и проверка сохранения.','edit.php':'редактирование с сохранением введённых полей и контролем версии.','delete.php':'архивирование записи после проверки права и версии.','card.php':'полная карточка со связями, документами и доступными действиями.','card_print.php':'полный печатный вид карточки в пределах прав пользователя.','config.php':'подключение общего запуска из каталога раздела.','search_customers.php':'поиск заказчиков для формы.','customer_search.php':'поиск заказчиков для формы.','search_platforms.php':'поиск торговых площадок для формы.'}
         if path.name in descriptions:return title+': '+descriptions[path.name]
         if path.name.startswith(('search_','customer_search')):return title+': поиск доступных связанных заказчиков или площадок для формы.'
     if parts[0]=='themes':
@@ -278,7 +274,7 @@ def readme_structure(text,count,directories,table):
     section=text[anchor.start():end]
     section=re.sub(r'(Репозиторий TenderCRM [\d.]+ содержит )\*\*\d+ [^*]+\*\* и \*\*\d+ [^*]+\*\* без корня\.',lambda m:m[1]+'**'+number_label(count,'файл','файла','файлов')+'** и **'+number_label(directories,'каталог','каталога','каталогов')+'** без корня.',section,count=1)
     section=re.sub(r'(alt="Структура TenderCRM: )[^\"]+(\")',lambda m:m[1]+number_label(count,'файл','файла','файлов')+' и '+number_label(directories,'каталог','каталога','каталогов')+m[2],section,count=1)
-    section=re.sub(r'<summary><strong>📂.*?</strong></summary>','<summary><strong>📂 Все каталоги и корень · '+str(directories)+'</strong></summary>',section,count=1)
+    section=re.sub(r'<summary><strong>📂.*?</strong></summary>','<summary><strong>📂 '+number_label(directories,'каталог','каталога','каталогов')+' и корень</strong></summary>',section,count=1)
     section=re.sub(r'<table\b.*?</table>',table,section,count=1,flags=re.S)
     summary=f'<!-- inventory-summary:start -->\n<p><strong>Файлы: {count} · Каталоги: {directories}.</strong> Корень учтён отдельно. <a href="docs/FILE_CATALOG.md">Назначение каждого файла</a> · <a href="docs/STRUCTURE.md">Все каталоги</a>.</p>\n<!-- inventory-summary:end -->'
     section=re.sub(r'<!-- inventory-summary:start -->.*?<!-- inventory-summary:end -->',summary,section,flags=re.S)
@@ -299,28 +295,28 @@ def inventory(root,update_readme=True):
     for d in [Path('.'),*directories]:
         rows.append({'path':d.as_posix(),'purpose':directory_purpose(d.as_posix()),'files_direct':sum(p.relative_to(root).parent==d for p in paths),'subdirectories_direct':sum(x.parent==d for x in directories),'files_recursive':sum(d==Path('.')or d in p.relative_to(root).parents for p in paths),'subdirectories_recursive':sum(d==Path('.')or d in x.parents for x in directories)})
     branch,commit=git_identity(root,{p.relative_to(root).as_posix():p.read_bytes()if p.is_file()else b''for p in paths});version=(root/'VERSION').read_text(encoding='utf-8').strip()
-    catalog={'version':version,'source_branch':branch,'count_scope':'Каждый файл публичного состава по правилам сборщика; рабочие данные, зависимости и секреты исключены.','files_count':len(files),'files':files}
+    catalog={'version':version,'source_branch':branch,'count_scope':'Файлы репозитория, включаемые в архив исходников; рабочие данные, установленные зависимости и секреты исключены.','files_count':len(files),'files':files}
     (root/'docs/FILE_CATALOG.json').write_bytes((json.dumps(catalog,ensure_ascii=False,indent=2)+'\n').encode('utf-8'))
-    catalog_text=['# Полный каталог файлов TenderCRM '+version,'',f'**Файлы: {len(files)}.** Каждый путь публичного состава приведён один раз. Назначение описано по компонентам, маршрутам и сценариям проверки; рабочие данные и установленные зависимости не входят в этот каталог.','','[Все каталоги](STRUCTURE.md) · [Машинная версия](FILE_CATALOG.json)','']
+    catalog_text=['# Полный каталог файлов TenderCRM '+version,'',f'**Файлы: {len(files)}.** Здесь перечислены файлы репозитория, их назначение и тип. Каждый путь приведён один раз; рабочие данные и установленные зависимости в каталог не входят.','','[Все каталоги](STRUCTURE.md) · [Машинная версия](FILE_CATALOG.json)','']
     for group in ['.',*sorted({Path(f['path']).parts[0]for f in files if len(Path(f['path']).parts)>1})]:
         selected=[f for f in files if ('.'if'/'not in f['path']else f['path'].split('/')[0])==group]
         catalog_text+=['## '+('Корневые файлы'if group=='.'else group+'/'),'','<table width="100%"><thead><tr><th align="left" width="420">Файл</th><th align="left" width="500">Назначение</th><th align="left" width="100">Тип</th></tr></thead><tbody>']
         for f in selected:catalog_text.append('<tr><td><a href="../'+quote(f['path'],safe='/._-')+'"><code>'+escape(f['path'])+'</code></a></td><td>'+escape(f['purpose'])+'</td><td>'+escape(f['kind'])+'</td></tr>')
         catalog_text+=['</tbody></table>','']
     (root/'docs/FILE_CATALOG.md').write_bytes(('\n'.join(catalog_text)+'\n').encode('utf-8'))
-    source_note=f'Источник: ветка `{branch}`, состав выпуска {version}.'if branch else f'Источник: состав выпуска {version}.'
-    if commit:source_note+=f' Исходный коммит перед пересчётом: `{commit}`.'
+    source_note=f'Версия {version} · Ветка `{branch}`.'if branch else f'Версия {version}.'
+    if commit:source_note+=f' Коммит: `{commit}`.'
     table=['<table width="100%"><thead><tr><th align="left" width="300">Каталог</th><th align="left" width="560">Назначение</th><th align="left" width="80">Файлы напрямую</th><th align="left" width="80">Папки напрямую</th></tr></thead><tbody>']
     for row in rows:table.append('<tr><td><code>'+escape(row['path']+('/'if row['path']!='.'else''))+'</code></td><td>'+escape(row['purpose'])+'</td><td>'+str(row['files_direct'])+'</td><td>'+str(row['subdirectories_direct'])+'</td></tr>')
     table+=['</tbody></table>']
-    html=['# Структура TenderCRM '+version,'','В таблице перечислены все каталоги публичного состава и корень. Количества в таблице — прямые: только файлы и папки непосредственно в указанном каталоге. На схеме и в машинном реестре отдельно приведены рекурсивные количества по всему поддереву.','',f'<p><strong>Файлы: {len(files)} · Каталоги: {len(directories)} · Строки с корнем: {len(rows)}.</strong></p>','',source_note+' Точное соответствие Git-индексу проверяет сборщик.','','[Назначение каждого файла](FILE_CATALOG.md) · [Полный машинный реестр](REPOSITORY_INVENTORY.json) · [К README](../README.md#structure)','',*table,'','Рабочая БД, конфигурация с паролями, ключ подписи, документы, копии, логи, кеши и установленные зависимости исключены правилами сборщика. Состав архива для хостинга отличается от полного архива исходников.','','SHA-256 и размер самого REPOSITORY_INVENTORY.json и RELEASE-MANIFEST.json намеренно равны null: эти два файла входят в количества, но исключены из самоссылочных контрольных сумм.','']
+    html=['# Структура TenderCRM '+version,'','В таблице перечислены все каталоги репозитория и корень. Прямые количества учитывают только файлы и папки непосредственно в указанном каталоге. На схеме и в машинном реестре приведены рекурсивные количества по всему поддереву.','',f'<p><strong>Файлы: {len(files)} · Каталоги: {len(directories)} · Строки с корнем: {len(rows)}.</strong></p>','',source_note,'','[Назначение каждого файла](FILE_CATALOG.md) · [Полный машинный реестр](REPOSITORY_INVENTORY.json) · [К README](../README.md#structure)','',*table,'','Рабочая БД, конфигурация с паролями, закрытый ключ подписи, пользовательские документы, резервные копии, логи, кеши и установленные зависимости в репозиторий не входят. Архив для хостинга содержит только файлы, необходимые для установки и работы приложения.','','SHA-256 и размер самих REPOSITORY_INVENTORY.json и RELEASE-MANIFEST.json равны null: эти два файла входят в количества, но исключены из самоссылочных контрольных сумм.','']
     (root/'docs/STRUCTURE.md').write_bytes('\n'.join(html).encode('utf-8'))
     if update_readme and (root/'README.md').exists():
         readme=root/'README.md';text=readme_structure(readme.read_text(encoding='utf-8'),len(files),len(directories),'\n'.join(table));readme.write_bytes(text.encode('utf-8'))
     (root/'assets/docs/structure.svg').write_bytes(render_structure_svg(rows,len(files),branch).encode('utf-8'))
     for f in files:
         data=(root/f['path']).read_bytes();f['bytes']=None if f['path']in self_excluded else len(data);f['sha256']=None if f['path']in self_excluded else hashlib.sha256(data).hexdigest()
-    data={'version':version,'source_branch':branch,'source_commit':commit,'count_scope':'Точный публичный состав по правилам bin/build-release.py и существующий RELEASE-MANIFEST.json. Тесты, документация и снимки включены; рабочие данные, зависимости и секреты исключены. Корень — отдельная строка, а не дополнительный каталог. Соответствие Git проверяется после финального добавления файлов.','excluded_directories':sorted(builder.SKIP_DIRS),'excluded_filenames':sorted(builder.PRIVATE_PATHS),'self_excluded_paths':self_excluded,'files_count':len(files),'directories_count':len(directories),'files':files,'directories':rows}
+    data={'version':version,'source_branch':branch,'source_commit':commit,'count_scope':'Файлы репозитория, включаемые в архив исходников по правилам bin/build-release.py, включая RELEASE-MANIFEST.json. Тесты, документация и снимки включены; рабочие данные, установленные зависимости и секреты исключены. Корень указан отдельной строкой и не увеличивает количество каталогов.','excluded_directories':sorted(builder.SKIP_DIRS),'excluded_filenames':sorted(builder.PRIVATE_PATHS),'self_excluded_paths':self_excluded,'files_count':len(files),'directories_count':len(directories),'files':files,'directories':rows}
     (root/'docs/REPOSITORY_INVENTORY.json').write_bytes((json.dumps(data,ensure_ascii=False,indent=2)+'\n').encode('utf-8'))
     return data
 

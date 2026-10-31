@@ -1,6 +1,6 @@
 # 🔌 JSON для браузерного интерфейса
 
-Это внутренние обработчики форм TenderCRM, а не публичный REST/Mobile API или обещание стабильного SDK. Запрос использует текущую сессию и право раздела. Для изменяющего JSON нужен `X-CSRF-Token` с токеном сессии. Внешнего API ЕИС нет.
+Эти обработчики обслуживают встроенные формы TenderCRM. Запросы используют текущую сессию и права на раздел. Для изменяющего JSON нужен `X-CSRF-Token` с токеном сессии.
 
 <table width="100%"><thead><tr><th align="left" width="250">Метод / обработчик</th><th align="left" width="450">Вход</th><th align="left" width="300">Успешный ответ</th></tr></thead><tbody>
 <tr><td><a href="../tenders/search_customers.php">tenders/search_customers.php</a></td><td>q: строка 2–100 символов, поиск по ИНН/названию; только неархивные.</td><td>Массив максимум 20 объектов: id, inn, name.</td></tr>

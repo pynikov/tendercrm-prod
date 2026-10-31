@@ -1,6 +1,6 @@
 # 💾 База данных TenderCRM 0.4.0
 
-Источник — <a href="../database/schema.sql">database/schema.sql</a>. Это чистая структура, без данных рабочей системы. 16 таблиц; количество столбцов и определения ниже получены из SQL, не из демонстрационной базы.
+Схема <a href="../database/schema.sql">database/schema.sql</a> содержит 16 таблиц и 224 столбца. Ниже приведены их назначение, определения, ключи и связи.
 
 <table width="100%">
 <thead><tr><th align="left" width="320">Таблица</th><th align="left" width="100">Столбцов</th><th align="left" width="580">Назначение</th></tr></thead>
@@ -30,7 +30,7 @@
 
 
 <details>
-<summary><strong>💾 <code>app_settings</code> · 4 столбцов</strong></summary>
+<summary><strong>💾 <code>app_settings</code> · 4 столбца</strong></summary>
 
 Название, оформление и служебные настройки установки
 
@@ -90,7 +90,7 @@
 </details>
 
 <details>
-<summary><strong>💾 <code>bank_guarantees</code> · 21 столбцов</strong></summary>
+<summary><strong>💾 <code>bank_guarantees</code> · 21 столбец</strong></summary>
 
 Гарантии, вид обеспечения, сроки, суммы, заказчик и связанные сделки
 
@@ -263,7 +263,7 @@
 </details>
 
 <details>
-<summary><strong>💾 <code>customers</code> · 21 столбцов</strong></summary>
+<summary><strong>💾 <code>customers</code> · 21 столбец</strong></summary>
 
 Организации и российские/иностранные/неизвестные реквизиты
 
@@ -545,7 +545,7 @@
 </details>
 
 <details>
-<summary><strong>💾 <code>tenders</code> · 32 столбцов</strong></summary>
+<summary><strong>💾 <code>tenders</code> · 32 столбца</strong></summary>
 
 Процедуры закупок, сроки, результаты и три группы документов
 

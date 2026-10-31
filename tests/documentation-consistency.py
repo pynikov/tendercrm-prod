@@ -72,7 +72,7 @@ def check(root=ROOT):
     version = (root/'VERSION').read_text().strip()
     check_repository_inventory(root,errors)
     if not re.fullmatch(r'\d+\.\d+\.\d+', version):errors.append('VERSION is not a plain product version')
-    documents = [root/name for name in ['README.md','INSTALL.html','CHANGELOG.md','SECURITY.md']]
+    documents = sorted(root.glob('*.md')) + [root/'INSTALL.html']
     documents += sorted((root/'docs').rglob('*.md'))
     for document in documents:
         if not document.is_file():errors.append('Missing document: '+document.relative_to(root).as_posix());continue
@@ -115,11 +115,6 @@ def check(root=ROOT):
         for row in catalog.get('php_files', []):
             if not row.get('classification') or not (root/row['file']).is_file():errors.append('Unclassified or missing PHP source in route inventory')
     else:errors.append('Missing docs/ROUTE_CATALOG.json')
-    checklist_file = root/'docs/CHECKLIST.md'
-    if checklist_file.is_file():
-        ids = set(re.findall(r'(?<!\d)(\d{3})(?!\d)', checklist_file.read_text()))
-        if not {f'{number:03}' for number in range(1,114)}.issubset(ids):errors.append('Release checklist must account for all113 items')
-    else:errors.append('Missing docs/CHECKLIST.md')
     return {'status':'failed' if errors else 'passed','version':version,'documents_checked':len(documents),'errors':errors}
 
 

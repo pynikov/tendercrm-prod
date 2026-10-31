@@ -14,7 +14,6 @@
       "url": "https://tendercrm.wdsr.ru/index.php",
       "state": "public_read_only_demo",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "1ea99f092e75c93f9f6013e984c8c3990ae5e1d1a970b0d82713cfd166eadc63"
     },
     {
@@ -29,7 +28,6 @@
       "url": "https://tendercrm.wdsr.ru/index.php",
       "state": "public_read_only_demo",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "e6c92c04303ab58b5e2cd44940fa522728711e3ca1c45c9f82c151bd841fc7f1"
     },
     {
@@ -44,7 +42,6 @@
       "url": "https://tendercrm.wdsr.ru/tenders/index.php",
       "state": "public_read_only_demo",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "7285dc8dd5cc70e632b56b5117c4cd8b9f66a205fc2fd73e8b7ba9544f6bf669"
     },
     {
@@ -59,7 +56,6 @@
       "url": "https://tendercrm.wdsr.ru/customers/index.php",
       "state": "public_read_only_demo",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "4bc2c35dca85dd33f0b46d1c20191eb383111e71710a6b8b3f3b1d528daa622b"
     },
     {
@@ -74,7 +70,6 @@
       "url": "https://tendercrm.wdsr.ru/executors/index.php",
       "state": "public_read_only_demo",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "40c1649614e53de5955a2a58b546a1e5291c866c368c9c9457bd434eb4e4c103"
     },
     {
@@ -89,7 +84,6 @@
       "url": "https://tendercrm.wdsr.ru/responsible_persons/index.php",
       "state": "public_read_only_demo",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "b496ff4930c214a2c263d6c4c25f2ad7f819bd63c6a1c226b3cfbc3e01b72584"
     },
     {
@@ -104,7 +98,6 @@
       "url": "https://tendercrm.wdsr.ru/contracts/index.php",
       "state": "public_read_only_demo",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "2a743f51b1283d54557fb7bce6aed8cca4276d334e3df7349b35b1f9c160cf8c"
     },
     {
@@ -119,7 +112,6 @@
       "url": "https://tendercrm.wdsr.ru/bank_guarantees/index.php",
       "state": "public_read_only_demo",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "a96c1330da8f8e8f8657311d1980b995d7e21c0a328f90dc7fa073721b5bde39"
     },
     {
@@ -134,7 +126,6 @@
       "url": "https://tendercrm.wdsr.ru/commercial_offers/index.php",
       "state": "public_read_only_demo",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "f786be3e92144497588ea0de6f1df1aa3121453349427f5adf27440ae00aebf0"
     },
     {
@@ -149,7 +140,6 @@
       "url": "https://tendercrm.wdsr.ru/tenders/create.php",
       "state": "public_read_only_demo",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "db0b6a5e389057d8e467719fe697d8ad99f835a0da63f439c6bd2d578106ba84"
     },
     {
@@ -164,7 +154,6 @@
       "url": "https://tendercrm.wdsr.ru/settings.php?tab=dictionaries",
       "state": "public_read_only_demo",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "afff464607128efe83c6db5bc6d8cc5ece958694c0bb6cc12efc906920fbc6d2"
     },
     {
@@ -181,7 +170,6 @@
       "kind": "login",
       "media": "screen",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "5d47c7587126cf1501d256356f15e17653bbccc75307a8c5ed15a149c07d28d4"
     },
     {
@@ -198,7 +186,6 @@
       "kind": "login",
       "media": "screen",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "dc06c878f3a85b1f785a06e6b5a159e9bb071fa2e202e145562b9ee74aeaa27b"
     },
     {
@@ -215,7 +202,6 @@
       "kind": "create",
       "media": "screen",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "db0b6a5e389057d8e467719fe697d8ad99f835a0da63f439c6bd2d578106ba84"
     },
     {
@@ -232,7 +218,6 @@
       "kind": "card",
       "media": "screen",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "234a11e77246ba017c8a1537b17cac87e971621acadcf84fe74a7f3b71551561"
     },
     {
@@ -249,7 +234,6 @@
       "kind": "print",
       "media": "print",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "1550c6adc42f854d3bb40347d24fe1a41d02bc83907c402ae7aa2067934ad7f8"
     },
     {
@@ -266,7 +250,6 @@
       "kind": "create",
       "media": "screen",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "e9a0d238721c46ebbb793af0ba288d2b02438739bc0eee265d44551791d42e8c"
     },
     {
@@ -283,7 +266,6 @@
       "kind": "card",
       "media": "screen",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "e98cd6241b699f89ffb6f4d2cd65285e944089120a19b9a46e67bbf6797f010f"
     },
     {
@@ -300,7 +282,6 @@
       "kind": "create",
       "media": "screen",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "6cc0d0985bfcea6d538bb4580cf725373cb7e108e27ec29eb2872943b7d2ddc0"
     },
     {
@@ -317,7 +298,6 @@
       "kind": "card",
       "media": "screen",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "6c7c927ad61f31196b9c7d1c903d1011428f7497fdda3fdc22166e3cce5eaa0e"
     },
     {
@@ -334,7 +314,6 @@
       "kind": "print",
       "media": "print",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "a2ca62d99fb6156a7de25760d8856d69e6612762f64e04468ec981ac99b9fd0c"
     },
     {
@@ -351,7 +330,6 @@
       "kind": "create",
       "media": "screen",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "cd58230f219a52d0d91b04fc1aa917c470ca3d9b9c6181d9cd0ae1ecb40d07dc"
     },
     {
@@ -368,7 +346,6 @@
       "kind": "card",
       "media": "screen",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "31ec4391b778d6c750cb59691063cab3ffbc13d9807667642b1949c9e11e5dce"
     },
     {
@@ -385,7 +362,6 @@
       "kind": "create",
       "media": "screen",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "21dfa6839223a6255bf53e942e77c5bdf5f55f5aab17636f59e4553d555cdaf2"
     },
     {
@@ -402,7 +378,6 @@
       "kind": "card",
       "media": "screen",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "669b8dbc808350dedcc196763feac017b87fea88683a6ed407089e2fe4d574b9"
     },
     {
@@ -419,7 +394,6 @@
       "kind": "print",
       "media": "print",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "40055292c1acd5eec6fff0b7de2d649ad682366c673acf41e5fd3a486e22576e"
     },
     {
@@ -436,7 +410,6 @@
       "kind": "create",
       "media": "screen",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "9976d42db3df891d728ab5606f41444f2735b8ef0970b12cb335a8bfd701f3b4"
     },
     {
@@ -453,7 +426,6 @@
       "kind": "card",
       "media": "screen",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "758c358dfb486b8a86360c017912350c08e35fcf4bbccff7690e21625f309c7e"
     },
     {
@@ -470,7 +442,6 @@
       "kind": "print",
       "media": "print",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "688ff8370a23ad102d764ec05340b29116fe4a7f1dfb33d08a7871f66c6acc42"
     },
     {
@@ -487,7 +458,6 @@
       "kind": "create",
       "media": "screen",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "e5158af532b0823cff29b8e7b76925bb5454c8a3d38f24a12ec3348b86d04ee3"
     },
     {
@@ -504,7 +474,6 @@
       "kind": "card",
       "media": "screen",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "c9766fc77e1b6cf100b1f4dc3c561738fdd64b31fc70161971bf0d6ab6256f17"
     },
     {
@@ -521,7 +490,6 @@
       "kind": "print",
       "media": "print",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "4c0143442accfe47a8b3a5a5f17f808b5b55db85ef663fd879fa359b2817d26f"
     },
     {
@@ -538,7 +506,6 @@
       "kind": "create",
       "media": "screen",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "747cb67328b5d54ac055f7e3040d60888adf5a75301804863dd8dcfca5275cd1"
     },
     {
@@ -555,7 +522,6 @@
       "kind": "card",
       "media": "screen",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "51205cb147c627274fde810e9b8003c4c6ac8a6f69f497811a473ad384610583"
     },
     {
@@ -572,7 +538,6 @@
       "kind": "print",
       "media": "print",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "b0fd3d9e1305df1a434cd99cc65b11784ccfd2c8c199e5223357f56001204ceb"
     },
     {
@@ -589,7 +554,6 @@
       "kind": "create",
       "media": "screen",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "00b9af4fb48385464282b99112e3e8cda38fb18ac5cd2d28fcf44086ed54b1ac"
     },
     {
@@ -606,7 +570,6 @@
       "kind": "card",
       "media": "screen",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "f94613308feb0118e74211635c6e350c20a52c9e9029bd64b2f4a034e43dffa0"
     },
     {
@@ -623,7 +586,6 @@
       "kind": "print",
       "media": "print",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "a56c3b72db348089a2cb8a0d4d9210a9f2ce785d7a0305080e6c3082f5558101"
     },
     {
@@ -640,7 +602,6 @@
       "kind": "dashboard",
       "media": "screen",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "862227543832f3e9062be7990b62c54071fb1746a742e4b67762a6100bc95021"
     },
     {
@@ -657,7 +618,6 @@
       "kind": "dashboard",
       "media": "screen",
       "browser": "Microsoft Edge",
-      "business_mutation_requests": 0,
       "sha256": "42d2c951e1940ff0bd5ae0594688214d89153dc511906e96c253988422b9fa01"
     }
   ]

@@ -63,7 +63,7 @@
 
 Профиль сотрудника сам по себе не создаёт доступ. Учётную запись выдаёт администратор отдельно. Режим «Только чтение» ограничивает изменения даже у администратора; вне общей демонстрации пользователь может сменить свой пароль. В публичной демонстрации запрещена и смена пароля.
 
-Это одна общая CRM: изоляции нескольких компаний и прав по владельцу отдельной строки нет. Автопоиск ЕИС, внешние рассылки, согласование закупок, отдельное мобильное приложение и чат сотрудников не реализованы.
+Одна установка объединяет команду с общей базой заказчиков и сделок. Права назначаются на раздел целиком; ограничений по владельцу отдельной записи нет.
 
 </details>
 
@@ -104,7 +104,7 @@
 
 Вариант «Учебный пример» создаёт **273 бизнес-записи и 284 вложения**: 37 заказчиков, 31 сотрудника, 43 ответственных, 61 тендер, 38 предложений, 34 договора и 29 гарантий. Три группы документов тендеров представлены 183 ZIP-архивами; остальные разделы — 101 PDF-файлом. В каждом реестре больше 25 записей, поэтому можно проверить следующую страницу.
 
-Тендеры распределены по 24 месяцам текущего и следующего года. Будущие предложения, договоры и гарантии сохранены черновиками. Учебные профили не имеют выдуманной будущей даты добавления.
+Тендеры распределены по 24 месяцам текущего и следующего года. Будущие предложения, договоры и гарантии сохранены черновиками. Даты добавления заказчиков и сотрудников распределены по последним 12 месяцам.
 
 Собственная учебная установка **позволяет изменения**. Выбранные вами логин и пароль администратора сохраняются; три дополнительных ролевых аккаунта получают разные случайные пароли, показанные один раз. Общий пароль публичной демонстрации в такую установку не переносится. Для рабочей базы выберите «Чистая система». [Подробнее о демонстрации](docs/DEMO.md).
 
@@ -120,7 +120,7 @@
 ### Установка через браузер на обычный хостинг
 
 1. Скачайте **TenderCRM-0.4.0-hosting.zip** из [релиза](https://github.com/pynikov/tendercrm-prod/releases/latest).
-2. Подключите отдельный сайт с HTTPS, выберите PHP 8.3 или новее, создайте пустую MySQL/MariaDB и пользователя с доступом к этой базе.
+2. Подключите отдельный сайт с HTTPS, выберите PHP 8.3 или новее, создайте пустую базу MySQL/MariaDB и пользователя с доступом к этой базе.
 3. Распакуйте **весь архив** в каталог сайта, включая скрытые `.htaccess` и `.user.ini`.
 4. Откройте адрес сайта. При отсутствии установки приложение перейдёт к мастеру.
 5. Пройдите проверку хостинга, введите параметры базы и выберите место закрытого хранения документов.
@@ -137,7 +137,7 @@
 
 <p align="center"><a href="screenshots/0.4.0/installer/installer-welcome-1440.png"><img src="screenshots/0.4.0/installer/installer-welcome-1440.png" width="900" alt="Начало установки TenderCRM 0.4.0"></a></p>
 
-*Владелец новой установки. Версия 0.4.0 · 31.10.2026. Пример параметров, реальный интерфейс мастера 0.4.0.*
+*Владелец новой установки. Версия 0.4.0 · 31.10.2026. Мастер установки TenderCRM 0.4.0 — пример заполнения.*
 
 </details>
 
@@ -168,7 +168,7 @@
 <tbody>
 <tr><td>PHP 8.3+</td><td>Сессии, безопасная случайность, хеширование паролей, необходимые функции и запись служебных файлов.</td></tr>
 <tr><td>Расширения PHP</td><td>PDO/pdo_mysql, mbstring, fileinfo, OpenSSL, DOM, JSON, session, hash и filter.</td></tr>
-<tr><td>MySQL 8.0+ / MariaDB 10.5+</td><td>Пустая база, InnoDB, utf8mb4, создание таблиц и ключей. Конкретные комбинации окружения проверяются отдельно.</td></tr>
+<tr><td>MySQL 8.0+ / MariaDB 10.5+</td><td>Пустая база, InnoDB, utf8mb4, создание таблиц и ключей.</td></tr>
 <tr><td>Загрузка файлов</td><td>Включённые file_uploads и подходящие лимиты PHP. Приложение проверяет тип и размер каждого вложения.</td></tr>
 <tr><td>HTTPS и хранилище</td><td>HTTPS для внешнего сайта, доступные приватные сессии и временные папки. Обычный HTTP допускается на локальном стенде.</td></tr>
 <tr><td>Веб-сервер</td><td>Nginx с PHP-FPM либо Apache с PHP и запретом доступа к служебным каталогам. npm и Composer для запуска CRM не нужны.</td></tr>
@@ -300,7 +300,7 @@
 
 <p align="center"><a href="screenshots/0.4.0/installer/installer-requirements-1440.png"><img src="screenshots/0.4.0/installer/installer-requirements-1440.png" width="900" alt="Проверка требований TenderCRM 0.4.0"></a></p>
 
-*Владелец новой установки. Версия 0.4.0 · 31.10.2026. Пример параметров, реальный интерфейс мастера 0.4.0.*
+*Владелец новой установки. Версия 0.4.0 · 31.10.2026. Мастер установки TenderCRM 0.4.0 — пример заполнения.*
 
 </details>
 
@@ -325,7 +325,7 @@
 <tbody>
 <tr><td>Роли и права</td><td>Определяют доступ к разделам и отдельно к чтению, изменению и архивированию; режим только чтения ограничивает все роли.</td></tr>
 <tr><td>Браузерные кабинеты</td><td>Показывают главную, формы, полные карточки, таблицы и сворачиваемые фильтры в двух темах.</td></tr>
-<tr><td>Бизнес-цепочка</td><td>Связывает заказчика, ответственное лицо, предложение, тендер, договор и обеспечение без вымышленных обязательных связей.</td></tr>
+<tr><td>Бизнес-цепочка</td><td>Связывает заказчика, ответственное лицо, предложение, тендер, договор и обеспечение.</td></tr>
 <tr><td>Совместная работа</td><td>Версии записей и транзакции сохраняют изменения; конфликт не затирает правку другого пользователя.</td></tr>
 <tr><td>Администрирование</td><td>Отдельные аккаунты, восемь вкладок настроек, справочники, диагностика и резервные SQL-копии.</td></tr>
 <tr><td>Данные и документы</td><td>16 таблиц MySQL/MariaDB и закрытое файловое хранилище; скачивание через авторизованный обработчик.</td></tr>
@@ -350,7 +350,7 @@
 <tr><td>Форма → проверка → транзакция</td><td>Сервер проверяет поля, связи и версию; запись и журнал сохраняются совместно.</td></tr>
 <tr><td>Форма → приватное хранилище</td><td>Тип, размер и принадлежность вложения проверяются перед сохранением; публичного пути к файлу нет.</td></tr>
 <tr><td>Карточка → скачивание</td><td>Повторно проверяются права раздела и связь текущего или исторического документа с записью.</td></tr>
-<tr><td>Главная → реестр</td><td>Нажатие месяца или срока открывает отфильтрованные записи, а не отдельный несвязанный отчёт.</td></tr>
+<tr><td>Главная → реестр</td><td>Нажатие месяца или срока открывает реестр с соответствующим фильтром.</td></tr>
 <tr><td>Таймер → монитор</td><td>Локальные проверки HTTPS, служб, диска и копий записывают статус для администратора; внешних рассылок нет.</td></tr>
 <tr><td>Оператор → полная копия</td><td>Согласованный снимок объединяет SQL, документы, конфигурацию и код; SQL-кнопка не заменяет его.</td></tr>
 </tbody>
@@ -368,18 +368,18 @@
 
 ## 📂 Структура проекта
 
-Репозиторий TenderCRM 0.4.0 содержит **389 файлов** и **31 каталог** без корня. Источник — публичное дерево ветки `main`, сохранённое в [реестре](docs/REPOSITORY_INVENTORY.json). Рабочие настройки, хранилище, логи, сессии, зависимости и старая Git-история в эти числа не входят.
+Репозиторий TenderCRM 0.4.0 содержит **385 файлов** и **31 каталог** без корня. Полный состав приведён в [реестре файлов](docs/REPOSITORY_INVENTORY.json). Рабочие настройки, хранилище, журналы, сессии и установленные зависимости хранятся отдельно.
 
-<p align="center"><a href="assets/docs/structure.svg"><img src="assets/docs/structure.svg" width="1000" alt="Структура TenderCRM: 389 файлов и 31 каталог"></a></p>
+<p align="center"><a href="assets/docs/structure.svg"><img src="assets/docs/structure.svg" width="1000" alt="Структура TenderCRM: 385 файлов и 31 каталог"></a></p>
 
 <!-- inventory-summary:start -->
-<p><strong>Файлы: 389 · Каталоги: 31.</strong> Корень учтён отдельно. <a href="docs/FILE_CATALOG.md">Назначение каждого файла</a> · <a href="docs/STRUCTURE.md">Все каталоги</a>.</p>
+<p><strong>Файлы: 385 · Каталоги: 31.</strong> Корень учтён отдельно. <a href="docs/FILE_CATALOG.md">Назначение каждого файла</a> · <a href="docs/STRUCTURE.md">Все каталоги</a>.</p>
 <!-- inventory-summary:end -->
 
 В таблице количества **прямые**: файлы и подкаталоги непосредственно внутри указанной папки. В полном реестре также сохранены рекурсивные количества. Корень — отдельная строка, не дополнительный каталог.
 
 <details>
-<summary><strong>📂 Все каталоги и корень · 31</strong></summary>
+<summary><strong>📂 31 каталог и корень</strong></summary>
 
 <table width="100%"><thead><tr><th align="left" width="300">Каталог</th><th align="left" width="560">Назначение</th><th align="left" width="80">Файлы напрямую</th><th align="left" width="80">Папки напрямую</th></tr></thead><tbody>
 <tr><td><code>.</code></td><td>Корневые страницы, общая настройка, установка и документы выпуска.</td><td>42</td><td>20</td></tr>
@@ -397,7 +397,7 @@
 <tr><td><code>database/</code></td><td>Начальная структура базы данных без рабочих записей.</td><td>1</td><td>1</td></tr>
 <tr><td><code>database/migrations/</code></td><td>Контролируемое обновление структуры существующей базы.</td><td>1</td><td>0</td></tr>
 <tr><td><code>deploy/</code></td><td>Примеры веб-сервера, PHP-FPM и эксплуатационного монитора.</td><td>8</td><td>0</td></tr>
-<tr><td><code>docs/</code></td><td>Руководства, полные каталоги и подтверждения проверок.</td><td>32</td><td>0</td></tr>
+<tr><td><code>docs/</code></td><td>Руководства пользователя и сопровождающего, каталоги файлов и устройства приложения.</td><td>28</td><td>0</td></tr>
 <tr><td><code>executors/</code></td><td>Раздел «Сотрудники»: реестр, формы, карточка, печать и архивирование.</td><td>7</td><td>0</td></tr>
 <tr><td><code>resources/</code></td><td>Открытый ключ и данные проверки подписи приложения.</td><td>4</td><td>0</td></tr>
 <tr><td><code>responsible_persons/</code></td><td>Раздел «Ответственные заказчиков»: реестр, формы, карточка, печать и архивирование.</td><td>7</td><td>0</td></tr>
@@ -536,7 +536,7 @@
 <tr><td>Новая запись</td><td>Номер, объект, начальная цена, заказчик, исполнитель, вид закупки, площадка и ссылка на источник. Для начала черновика достаточно объекта закупки.</td><td><code>/tenders/create.php</code></td></tr>
 <tr><td>Плановые сроки</td><td>Дата и время окончания подачи, плановые дата процедуры и дата итогов. Вариант «Без торгов» не подменяется фиктивной датой.</td><td><code>/tenders/edit.php</code></td></tr>
 <tr><td>Фактический результат</td><td>Итоговая цена, победитель и фактическая дата итогов хранятся отдельно от плановых полей и справочного результата.</td><td><code>/tenders/edit.php</code></td></tr>
-<tr><td>Обеспечение</td><td>Размеры обеспечения заявки и договора; суммы сохраняются и показываются без округления через двоичное число.</td><td><code>/tenders/edit.php</code></td></tr>
+<tr><td>Обеспечение</td><td>Размеры обеспечения заявки и договора с точным отображением денежных сумм.</td><td><code>/tenders/edit.php</code></td></tr>
 <tr><td>Три группы документов</td><td>Техническая документация, документы подачи и протоколы итогов добавляются и просматриваются отдельно.</td><td><code>/tenders/edit.php</code></td></tr>
 <tr><td>Карточка и связи</td><td>Полные сведения и документы; переходы к связанным предложениям, договорам и гарантиям. Создание предложения или договора из доступного тендера.</td><td><code>/tenders/card.php</code></td></tr>
 <tr><td>Печать</td><td>Отдельное представление полной записи для печати; сведения и доступные документы не скрываются за мобильной компоновкой.</td><td><code>/tenders/card_print.php</code></td></tr>
@@ -559,7 +559,7 @@
 <tbody>
 <tr><td>Реестр</td><td>Поиск по сведениям организации, контакты и список ответственных; фильтры состояния, периода и архива.</td><td><code>/customers/index.php</code></td></tr>
 <tr><td>Новый заказчик</td><td>Полное наименование — минимальное поле черновика. Российские реквизиты проверяются при заполнении новой или изменённой рабочей записи.</td><td><code>/customers/create.php</code></td></tr>
-<tr><td>Режим реквизитов</td><td>Российская организация, иностранная организация с кодом страны и регистрационным номером либо реквизиты пока неизвестны. Фиктивные ИНН/ОГРН не требуются.</td><td><code>/customers/edit.php</code></td></tr>
+<tr><td>Режим реквизитов</td><td>Для российской организации указываются ИНН и ОГРН, для иностранной — код страны и регистрационный номер. Пока неизвестные реквизиты можно заполнить позже.</td><td><code>/customers/edit.php</code></td></tr>
 <tr><td>Контакты организации</td><td>Юридический адрес, руководитель, должность, телефон, email и примечание. Неизвестные значения показываются как неуказанные.</td><td><code>/customers/edit.php</code></td></tr>
 <tr><td>Ответственные</td><td>Карточка содержит ссылку на отфильтрованный список ответственных этой компании. Сам список, создание и правка контактов открываются в разделе ответственных.</td><td><code>/customers/card.php</code></td></tr>
 <tr><td>Карточка</td><td>Полные реквизиты, контакты организации и состояние записи; переходы к истории изменений и списку ответственных.</td><td><code>/customers/card.php</code></td></tr>
@@ -620,7 +620,7 @@
 <details>
 <summary><strong>👥 Договоры · 7 функций</strong></summary>
 
-Учитывает предмет, сроки и стоимость; самостоятельный договор допустим без вымышленной связи с тендером.
+Учитывает предмет, сроки и стоимость. Договор можно вести самостоятельно или связать с тендером.
 
 <table width="100%">
 <thead><tr>
@@ -655,7 +655,7 @@
 <tbody>
 <tr><td>Реестр</td><td>Поиск номера и банка, заказчик, периоды выдачи/окончания, состояние и архив.</td><td><code>/bank_guarantees/index.php</code></td></tr>
 <tr><td>Новая гарантия</td><td>Банк-гарант — минимальное поле черновика; реестровый номер, размеры, стоимость и даты дополняются отдельно.</td><td><code>/bank_guarantees/create.php</code></td></tr>
-<tr><td>Вид обеспечения</td><td>Заявка, исполнение договора, гарантийные обязательства или иная гарантия. Вид не выводится догадкой из названия банка.</td><td><code>/bank_guarantees/edit.php</code></td></tr>
+<tr><td>Вид обеспечения</td><td>Вид обеспечения выбирается в форме: заявка, исполнение договора, гарантийные обязательства или иная гарантия.</td><td><code>/bank_guarantees/edit.php</code></td></tr>
 <tr><td>Обязательные связи</td><td>Рабочая гарантия относится к заказчику. Для обеспечения заявки нужен тендер; для остальных видов — тендер либо договор.</td><td><code>/bank_guarantees/edit.php</code></td></tr>
 <tr><td>Создание из договора</td><td>Доступный исходный договор передаёт согласованные сведения; недоступная или архивная связь не копируется.</td><td><code>/bank_guarantees/create.php</code></td></tr>
 <tr><td>Документы</td><td>Файлы гарантии хранятся закрыто, исключённая текущая ссылка остаётся доступной через разрешённую историю.</td><td><code>/bank_guarantees/edit.php</code></td></tr>
@@ -724,7 +724,7 @@
 Настройки доступны только администратору. Руководитель и пользователь не получают административный доступ через известный URL. Режим чтения и публичная демонстрация сохраняют возможность изучить формы, но сервер отклоняет изменения.
 
 <details>
-<summary><strong>🔐 Учётные записи · 4 возможностей</strong></summary>
+<summary><strong>🔐 Учётные записи · 4 возможности</strong></summary>
 
 Вкладка <code>/settings.php?tab=users</code>.
 
@@ -744,7 +744,7 @@
 </details>
 
 <details>
-<summary><strong>🔐 Файлы и хранилище · 4 возможностей</strong></summary>
+<summary><strong>🔐 Файлы и хранилище · 4 возможности</strong></summary>
 
 Вкладка <code>/settings.php?tab=permissions</code>.
 
@@ -757,14 +757,14 @@
 <tr><td>Диагностика</td><td>Хранилище, права доступа, параметры PHP, расширения, лимиты и технические сведения представлены отдельными таблицами.</td></tr>
 <tr><td>Контрольные снимки</td><td>Создание, проверка и удаление снимков целостности файлов приложения; это не резервная копия пользовательских данных.</td></tr>
 <tr><td>Бесхозные файлы</td><td>Отдельное сканирование без удаления; очистка требует подтверждения и учитывает текущие, архивные и исторические ссылки.</td></tr>
-<tr><td>Состояние сервера</td><td>Сводка локального монитора, если настроен оператором; проблемы копий, диска, служб и HTTPS не превращаются во внешние рассылки.</td></tr>
+<tr><td>Состояние сервера</td><td>Сводка состояния HTTPS, служб, диска и резервных копий. Монитор настраивает администратор сервера.</td></tr>
 </tbody>
 </table>
 
 </details>
 
 <details>
-<summary><strong>🔐 Справочники · 4 возможностей</strong></summary>
+<summary><strong>🔐 Справочники · 4 возможности</strong></summary>
 
 Вкладка <code>/settings.php?tab=dictionaries</code>.
 
@@ -784,7 +784,7 @@
 </details>
 
 <details>
-<summary><strong>🔐 Оформление · 2 возможностей</strong></summary>
+<summary><strong>🔐 Оформление · 2 возможности</strong></summary>
 
 Вкладка <code>/settings.php?tab=templates</code>.
 
@@ -802,7 +802,7 @@
 </details>
 
 <details>
-<summary><strong>🔐 Метаданные страниц · 2 возможностей</strong></summary>
+<summary><strong>🔐 Метаданные страниц · 2 возможности</strong></summary>
 
 Вкладка <code>/settings.php?tab=seo</code>.
 
@@ -820,7 +820,7 @@
 </details>
 
 <details>
-<summary><strong>🔐 Платформа · 3 возможностей</strong></summary>
+<summary><strong>🔐 Платформа · 3 возможности</strong></summary>
 
 Вкладка <code>/settings.php?tab=platform</code>.
 
@@ -839,7 +839,7 @@
 </details>
 
 <details>
-<summary><strong>🔐 Резервные копии · 3 возможностей</strong></summary>
+<summary><strong>🔐 Резервные копии · 3 возможности</strong></summary>
 
 Вкладка <code>/settings.php?tab=backup</code>.
 
@@ -858,7 +858,7 @@
 </details>
 
 <details>
-<summary><strong>🔐 История действий · 3 возможностей</strong></summary>
+<summary><strong>🔐 История действий · 3 возможности</strong></summary>
 
 Вкладка <code>/settings.php?tab=history</code>.
 
@@ -956,13 +956,13 @@
 <tbody>
 <tr><td>systemd timer</td><td>OnCalendar=*:0/5; RandomizedDelaySec=20; Persistent=true</td><td>tendercrm-monitor.service</td><td>Локальный контроль каждые 5 минут с разбросом до 20 секунд; пропущенное событие догоняется при запуске</td></tr>
 <tr><td>systemd service</td><td>Type=oneshot; TimeoutStartSec=60</td><td>python3 /usr/local/sbin/tendercrm-monitor --config /etc/tendercrm-monitor/config.json</td><td>Системные проверки и атомарная публикация локального файла состояния JSON</td></tr>
-<tr><td>Полное резервирование</td><td>Отдельная настройка владельца</td><td>база SQL, код, закрытые документы, секреты и серверная конфигурация</td><td>В репозитории нет утверждённого расписания полного резервирования; пользовательская SQL-кнопка не полная резервная копия</td></tr>
+<tr><td>Полное резервирование</td><td>Отдельная настройка владельца</td><td>база SQL, код, закрытые документы, секреты и серверная конфигурация</td><td>Расписание настраивает администратор сервера; кнопка SQL-копии в CRM сохраняет только базу данных</td></tr>
 </tbody>
 </table>
 
-Таймер монитора запускается каждые пять минут с разбросом до 20 секунд. OnCalendar использует часовой пояс сервера; приложение задаёт TENDERCRM_TIMEZONE, по умолчанию Europe/Moscow. Наличие unit в репозитории не подтверждает его включение на вашем сервере.
+Таймер монитора запускается каждые пять минут с разбросом до 20 секунд. `OnCalendar` использует часовой пояс сервера; часовой пояс приложения задаёт `TENDERCRM_TIMEZONE`, по умолчанию `Europe/Moscow`. Таймер включает администратор сервера.
 
-Автоматического импорта ЕИС, бизнес-уведомлений и почасовой очистки архива нет. Полное резервирование оператор настраивает отдельно и проверяет восстановление.
+Полное резервирование оператор настраивает отдельно и проверяет восстановление.
 
 </details>
 
@@ -1006,17 +1006,17 @@
 <tr><td><code>GET</code><br><code>/customers/index.php</code><br><a href="customers/index.php">customers/index.php</a></td><td>Заказчики: Список, поиск, фильтры, сортировка, архив; по 10 или 25 записей</td><td>Право чтения раздела; публичное демо — только просмотр</td></tr>
 <tr><td><code>GET</code><br><code>/customers/create.php</code><br><a href="customers/create.php">customers/create.php</a></td><td>Заказчики: Новая запись или черновик</td><td>Право изменения раздела; публичное демо — только просмотр</td></tr>
 <tr><td><code>GET</code><br><code>/customers/edit.php?id=…</code><br><a href="customers/edit.php">customers/edit.php</a></td><td>Заказчики: Изменение доступной записи с проверкой версии</td><td>Право изменения раздела; публичное демо — только просмотр</td></tr>
-<tr><td><code>GET</code><br><code>/customers/card.php?id=…</code><br><a href="customers/card.php">customers/card.php</a></td><td>Заказчики: Полная карточка, связи, документы, история и действия</td><td>Право чтения раздела; публичное демо — только просмотр</td></tr>
+<tr><td><code>GET</code><br><code>/customers/card.php?id=…</code><br><a href="customers/card.php">customers/card.php</a></td><td>Заказчики: Полная карточка, история и доступные действия</td><td>Право чтения раздела; публичное демо — только просмотр</td></tr>
 <tr><td><code>GET</code><br><code>/customers/card_print.php?id=…</code><br><a href="customers/card_print.php">customers/card_print.php</a></td><td>Заказчики: Печатная версия всех сведений</td><td>Право чтения раздела; публичное демо — только просмотр</td></tr>
 <tr><td><code>GET</code><br><code>/responsible_persons/index.php</code><br><a href="responsible_persons/index.php">responsible_persons/index.php</a></td><td>Ответственные: Список, поиск, фильтры, сортировка, архив; по 10 или 25 записей</td><td>Право чтения раздела; публичное демо — только просмотр</td></tr>
 <tr><td><code>GET</code><br><code>/responsible_persons/create.php</code><br><a href="responsible_persons/create.php">responsible_persons/create.php</a></td><td>Ответственные: Новая запись или черновик</td><td>Право изменения раздела; публичное демо — только просмотр</td></tr>
 <tr><td><code>GET</code><br><code>/responsible_persons/edit.php?id=…</code><br><a href="responsible_persons/edit.php">responsible_persons/edit.php</a></td><td>Ответственные: Изменение доступной записи с проверкой версии</td><td>Право изменения раздела; публичное демо — только просмотр</td></tr>
-<tr><td><code>GET</code><br><code>/responsible_persons/card.php?id=…</code><br><a href="responsible_persons/card.php">responsible_persons/card.php</a></td><td>Ответственные: Полная карточка, связи, документы, история и действия</td><td>Право чтения раздела; публичное демо — только просмотр</td></tr>
+<tr><td><code>GET</code><br><code>/responsible_persons/card.php?id=…</code><br><a href="responsible_persons/card.php">responsible_persons/card.php</a></td><td>Ответственные: Полная карточка, история и доступные действия</td><td>Право чтения раздела; публичное демо — только просмотр</td></tr>
 <tr><td><code>GET</code><br><code>/responsible_persons/card_print.php?id=…</code><br><a href="responsible_persons/card_print.php">responsible_persons/card_print.php</a></td><td>Ответственные: Печатная версия всех сведений</td><td>Право чтения раздела; публичное демо — только просмотр</td></tr>
 <tr><td><code>GET</code><br><code>/executors/index.php</code><br><a href="executors/index.php">executors/index.php</a></td><td>Сотрудники: Список, поиск, фильтры, сортировка, архив; по 10 или 25 записей</td><td>Право чтения раздела; публичное демо — только просмотр</td></tr>
 <tr><td><code>GET</code><br><code>/executors/create.php</code><br><a href="executors/create.php">executors/create.php</a></td><td>Сотрудники: Новая запись или черновик</td><td>Право изменения раздела; публичное демо — только просмотр</td></tr>
 <tr><td><code>GET</code><br><code>/executors/edit.php?id=…</code><br><a href="executors/edit.php">executors/edit.php</a></td><td>Сотрудники: Изменение доступной записи с проверкой версии</td><td>Право изменения раздела; публичное демо — только просмотр</td></tr>
-<tr><td><code>GET</code><br><code>/executors/card.php?id=…</code><br><a href="executors/card.php">executors/card.php</a></td><td>Сотрудники: Полная карточка, связи, документы, история и действия</td><td>Право чтения раздела; публичное демо — только просмотр</td></tr>
+<tr><td><code>GET</code><br><code>/executors/card.php?id=…</code><br><a href="executors/card.php">executors/card.php</a></td><td>Сотрудники: Полная карточка, история и доступные действия</td><td>Право чтения раздела; публичное демо — только просмотр</td></tr>
 <tr><td><code>GET</code><br><code>/executors/card_print.php?id=…</code><br><a href="executors/card_print.php">executors/card_print.php</a></td><td>Сотрудники: Печатная версия всех сведений</td><td>Право чтения раздела; публичное демо — только просмотр</td></tr>
 <tr><td><code>GET</code><br><code>/contracts/index.php</code><br><a href="contracts/index.php">contracts/index.php</a></td><td>Договоры: Список, поиск, фильтры, сортировка, архив; по 10 или 25 записей</td><td>Право чтения раздела; публичное демо — только просмотр</td></tr>
 <tr><td><code>GET</code><br><code>/contracts/create.php</code><br><a href="contracts/create.php">contracts/create.php</a></td><td>Договоры: Новая запись или черновик</td><td>Право изменения раздела; публичное демо — только просмотр</td></tr>
@@ -1046,39 +1046,39 @@
 <table width="100%">
 <thead><tr><th align="left" width="230">Метод / адрес</th><th align="left" width="390">Результат</th><th align="left" width="150">Доступ</th><th align="left" width="230">Исходник</th></tr></thead>
 <tbody>
-<tr><td><code>POST /tenders/create.php</code></td><td>Тендеры: Сохранить новую запись/черновик</td><td>Право изменения (write); CSRF; режим «Только чтение» запрещает</td><td><a href="tenders/create.php">tenders/create.php</a></td></tr>
-<tr><td><code>POST /tenders/edit.php</code></td><td>Тендеры: Сохранить правку с _revision; конфликт 409</td><td>Право изменения (write); CSRF; режим «Только чтение» запрещает</td><td><a href="tenders/edit.php">tenders/edit.php</a></td></tr>
-<tr><td><code>POST /tenders/delete.php</code></td><td>Тендеры: Перенести запись в архив, сохранить ID/документы/связи</td><td>Право архива (delete); CSRF; режим «Только чтение» запрещает</td><td><a href="tenders/delete.php">tenders/delete.php</a></td></tr>
-<tr><td><code>POST /customers/create.php</code></td><td>Заказчики: Сохранить новую запись/черновик</td><td>Право изменения (write); CSRF; режим «Только чтение» запрещает</td><td><a href="customers/create.php">customers/create.php</a></td></tr>
-<tr><td><code>POST /customers/edit.php</code></td><td>Заказчики: Сохранить правку с _revision; конфликт 409</td><td>Право изменения (write); CSRF; режим «Только чтение» запрещает</td><td><a href="customers/edit.php">customers/edit.php</a></td></tr>
-<tr><td><code>POST /customers/delete.php</code></td><td>Заказчики: Перенести запись в архив, сохранить ID/документы/связи</td><td>Право архива (delete); CSRF; режим «Только чтение» запрещает</td><td><a href="customers/delete.php">customers/delete.php</a></td></tr>
-<tr><td><code>POST /responsible_persons/create.php</code></td><td>Ответственные: Сохранить новую запись/черновик</td><td>Право изменения (write); CSRF; режим «Только чтение» запрещает</td><td><a href="responsible_persons/create.php">responsible_persons/create.php</a></td></tr>
-<tr><td><code>POST /responsible_persons/edit.php</code></td><td>Ответственные: Сохранить правку с _revision; конфликт 409</td><td>Право изменения (write); CSRF; режим «Только чтение» запрещает</td><td><a href="responsible_persons/edit.php">responsible_persons/edit.php</a></td></tr>
-<tr><td><code>POST /responsible_persons/delete.php</code></td><td>Ответственные: Перенести запись в архив, сохранить ID/документы/связи</td><td>Право архива (delete); CSRF; режим «Только чтение» запрещает</td><td><a href="responsible_persons/delete.php">responsible_persons/delete.php</a></td></tr>
-<tr><td><code>POST /executors/create.php</code></td><td>Сотрудники: Сохранить новую запись/черновик</td><td>Право изменения (write); CSRF; режим «Только чтение» запрещает</td><td><a href="executors/create.php">executors/create.php</a></td></tr>
-<tr><td><code>POST /executors/edit.php</code></td><td>Сотрудники: Сохранить правку с _revision; конфликт 409</td><td>Право изменения (write); CSRF; режим «Только чтение» запрещает</td><td><a href="executors/edit.php">executors/edit.php</a></td></tr>
-<tr><td><code>POST /executors/delete.php</code></td><td>Сотрудники: Перенести запись в архив, сохранить ID/документы/связи</td><td>Право архива (delete); CSRF; режим «Только чтение» запрещает</td><td><a href="executors/delete.php">executors/delete.php</a></td></tr>
-<tr><td><code>POST /contracts/create.php</code></td><td>Договоры: Сохранить новую запись/черновик</td><td>Право изменения (write); CSRF; режим «Только чтение» запрещает</td><td><a href="contracts/create.php">contracts/create.php</a></td></tr>
-<tr><td><code>POST /contracts/edit.php</code></td><td>Договоры: Сохранить правку с _revision; конфликт 409</td><td>Право изменения (write); CSRF; режим «Только чтение» запрещает</td><td><a href="contracts/edit.php">contracts/edit.php</a></td></tr>
-<tr><td><code>POST /contracts/delete.php</code></td><td>Договоры: Перенести запись в архив, сохранить ID/документы/связи</td><td>Право архива (delete); CSRF; режим «Только чтение» запрещает</td><td><a href="contracts/delete.php">contracts/delete.php</a></td></tr>
-<tr><td><code>POST /bank_guarantees/create.php</code></td><td>Банковские гарантии: Сохранить новую запись/черновик</td><td>Право изменения (write); CSRF; режим «Только чтение» запрещает</td><td><a href="bank_guarantees/create.php">bank_guarantees/create.php</a></td></tr>
-<tr><td><code>POST /bank_guarantees/edit.php</code></td><td>Банковские гарантии: Сохранить правку с _revision; конфликт 409</td><td>Право изменения (write); CSRF; режим «Только чтение» запрещает</td><td><a href="bank_guarantees/edit.php">bank_guarantees/edit.php</a></td></tr>
-<tr><td><code>POST /bank_guarantees/delete.php</code></td><td>Банковские гарантии: Перенести запись в архив, сохранить ID/документы/связи</td><td>Право архива (delete); CSRF; режим «Только чтение» запрещает</td><td><a href="bank_guarantees/delete.php">bank_guarantees/delete.php</a></td></tr>
-<tr><td><code>POST /commercial_offers/create.php</code></td><td>Коммерческие предложения: Сохранить новую запись/черновик</td><td>Право изменения (write); CSRF; режим «Только чтение» запрещает</td><td><a href="commercial_offers/create.php">commercial_offers/create.php</a></td></tr>
-<tr><td><code>POST /commercial_offers/edit.php</code></td><td>Коммерческие предложения: Сохранить правку с _revision; конфликт 409</td><td>Право изменения (write); CSRF; режим «Только чтение» запрещает</td><td><a href="commercial_offers/edit.php">commercial_offers/edit.php</a></td></tr>
-<tr><td><code>POST /commercial_offers/delete.php</code></td><td>Коммерческие предложения: Перенести запись в архив, сохранить ID/документы/связи</td><td>Право архива (delete); CSRF; режим «Только чтение» запрещает</td><td><a href="commercial_offers/delete.php">commercial_offers/delete.php</a></td></tr>
+<tr><td><code>POST /tenders/create.php</code></td><td>Тендеры: Сохранить новую запись/черновик</td><td>Чтение и изменение раздела; CSRF; запись запрещена в режимах чтения и демонстрации</td><td><a href="tenders/create.php">tenders/create.php</a></td></tr>
+<tr><td><code>POST /tenders/edit.php</code></td><td>Тендеры: Сохранить правку с _revision; конфликт 409</td><td>Чтение и изменение раздела; CSRF; запись запрещена в режимах чтения и демонстрации</td><td><a href="tenders/edit.php">tenders/edit.php</a></td></tr>
+<tr><td><code>POST /tenders/delete.php</code></td><td>Тендеры: Перенести запись в архив, сохранить ID/документы/связи</td><td>Чтение и архивирование раздела; CSRF; запись запрещена в режимах чтения и демонстрации</td><td><a href="tenders/delete.php">tenders/delete.php</a></td></tr>
+<tr><td><code>POST /customers/create.php</code></td><td>Заказчики: Сохранить новую запись/черновик</td><td>Чтение и изменение раздела; CSRF; запись запрещена в режимах чтения и демонстрации</td><td><a href="customers/create.php">customers/create.php</a></td></tr>
+<tr><td><code>POST /customers/edit.php</code></td><td>Заказчики: Сохранить правку с _revision; конфликт 409</td><td>Чтение и изменение раздела; CSRF; запись запрещена в режимах чтения и демонстрации</td><td><a href="customers/edit.php">customers/edit.php</a></td></tr>
+<tr><td><code>POST /customers/delete.php</code></td><td>Заказчики: Перенести запись в архив, сохранить ID/документы/связи</td><td>Чтение и архивирование раздела; CSRF; запись запрещена в режимах чтения и демонстрации</td><td><a href="customers/delete.php">customers/delete.php</a></td></tr>
+<tr><td><code>POST /responsible_persons/create.php</code></td><td>Ответственные: Сохранить новую запись/черновик</td><td>Чтение и изменение раздела; CSRF; запись запрещена в режимах чтения и демонстрации</td><td><a href="responsible_persons/create.php">responsible_persons/create.php</a></td></tr>
+<tr><td><code>POST /responsible_persons/edit.php</code></td><td>Ответственные: Сохранить правку с _revision; конфликт 409</td><td>Чтение и изменение раздела; CSRF; запись запрещена в режимах чтения и демонстрации</td><td><a href="responsible_persons/edit.php">responsible_persons/edit.php</a></td></tr>
+<tr><td><code>POST /responsible_persons/delete.php</code></td><td>Ответственные: Перенести запись в архив, сохранить ID/документы/связи</td><td>Чтение и архивирование раздела; CSRF; запись запрещена в режимах чтения и демонстрации</td><td><a href="responsible_persons/delete.php">responsible_persons/delete.php</a></td></tr>
+<tr><td><code>POST /executors/create.php</code></td><td>Сотрудники: Сохранить новую запись/черновик</td><td>Чтение и изменение раздела; CSRF; запись запрещена в режимах чтения и демонстрации</td><td><a href="executors/create.php">executors/create.php</a></td></tr>
+<tr><td><code>POST /executors/edit.php</code></td><td>Сотрудники: Сохранить правку с _revision; конфликт 409</td><td>Чтение и изменение раздела; CSRF; запись запрещена в режимах чтения и демонстрации</td><td><a href="executors/edit.php">executors/edit.php</a></td></tr>
+<tr><td><code>POST /executors/delete.php</code></td><td>Сотрудники: Перенести запись в архив, сохранить ID/документы/связи</td><td>Чтение и архивирование раздела; CSRF; запись запрещена в режимах чтения и демонстрации</td><td><a href="executors/delete.php">executors/delete.php</a></td></tr>
+<tr><td><code>POST /contracts/create.php</code></td><td>Договоры: Сохранить новую запись/черновик</td><td>Чтение и изменение раздела; CSRF; запись запрещена в режимах чтения и демонстрации</td><td><a href="contracts/create.php">contracts/create.php</a></td></tr>
+<tr><td><code>POST /contracts/edit.php</code></td><td>Договоры: Сохранить правку с _revision; конфликт 409</td><td>Чтение и изменение раздела; CSRF; запись запрещена в режимах чтения и демонстрации</td><td><a href="contracts/edit.php">contracts/edit.php</a></td></tr>
+<tr><td><code>POST /contracts/delete.php</code></td><td>Договоры: Перенести запись в архив, сохранить ID/документы/связи</td><td>Чтение и архивирование раздела; CSRF; запись запрещена в режимах чтения и демонстрации</td><td><a href="contracts/delete.php">contracts/delete.php</a></td></tr>
+<tr><td><code>POST /bank_guarantees/create.php</code></td><td>Банковские гарантии: Сохранить новую запись/черновик</td><td>Чтение и изменение раздела; CSRF; запись запрещена в режимах чтения и демонстрации</td><td><a href="bank_guarantees/create.php">bank_guarantees/create.php</a></td></tr>
+<tr><td><code>POST /bank_guarantees/edit.php</code></td><td>Банковские гарантии: Сохранить правку с _revision; конфликт 409</td><td>Чтение и изменение раздела; CSRF; запись запрещена в режимах чтения и демонстрации</td><td><a href="bank_guarantees/edit.php">bank_guarantees/edit.php</a></td></tr>
+<tr><td><code>POST /bank_guarantees/delete.php</code></td><td>Банковские гарантии: Перенести запись в архив, сохранить ID/документы/связи</td><td>Чтение и архивирование раздела; CSRF; запись запрещена в режимах чтения и демонстрации</td><td><a href="bank_guarantees/delete.php">bank_guarantees/delete.php</a></td></tr>
+<tr><td><code>POST /commercial_offers/create.php</code></td><td>Коммерческие предложения: Сохранить новую запись/черновик</td><td>Чтение и изменение раздела; CSRF; запись запрещена в режимах чтения и демонстрации</td><td><a href="commercial_offers/create.php">commercial_offers/create.php</a></td></tr>
+<tr><td><code>POST /commercial_offers/edit.php</code></td><td>Коммерческие предложения: Сохранить правку с _revision; конфликт 409</td><td>Чтение и изменение раздела; CSRF; запись запрещена в режимах чтения и демонстрации</td><td><a href="commercial_offers/edit.php">commercial_offers/edit.php</a></td></tr>
+<tr><td><code>POST /commercial_offers/delete.php</code></td><td>Коммерческие предложения: Перенести запись в архив, сохранить ID/документы/связи</td><td>Чтение и архивирование раздела; CSRF; запись запрещена в режимах чтения и демонстрации</td><td><a href="commercial_offers/delete.php">commercial_offers/delete.php</a></td></tr>
 <tr><td><code>POST /users/add.php</code></td><td>Сохранить учётную запись и права; не создавать профиль автоматически</td><td>Администратор с правом записи; CSRF</td><td><a href="users/add.php">users/add.php</a></td></tr>
 <tr><td><code>POST /users/edit.php</code></td><td>Сохранить учётную запись и права; не создавать профиль автоматически</td><td>Администратор с правом записи; CSRF</td><td><a href="users/edit.php">users/edit.php</a></td></tr>
-<tr><td><code>POST /</code></td><td>Войти по логину и паролю</td><td>Сессия/право действия/CSRF; вход — публичный, демонстрация запрещает изменения</td><td><a href="index.php">index.php</a></td></tr>
-<tr><td><code>POST /login.php</code></td><td>Совместимый обработчик входа</td><td>Сессия/право действия/CSRF; вход — публичный, демонстрация запрещает изменения</td><td><a href="login.php">login.php</a></td></tr>
-<tr><td><code>POST /logout.php</code></td><td>Завершить текущую сессию</td><td>Сессия/право действия/CSRF; вход — публичный, демонстрация запрещает изменения</td><td><a href="logout.php">logout.php</a></td></tr>
-<tr><td><code>POST /profile.php</code></td><td>Сменить собственный пароль, отозвать старые сессии</td><td>Сессия/право действия/CSRF; вход — публичный, демонстрация запрещает изменения</td><td><a href="profile.php">profile.php</a></td></tr>
-<tr><td><code>POST /archive.php</code></td><td>Восстановить запись из архива с тем же ID</td><td>Сессия/право действия/CSRF; вход — публичный, демонстрация запрещает изменения</td><td><a href="archive.php">archive.php</a></td></tr>
-<tr><td><code>POST /history.php</code></td><td>Восстановить допустимую историческую версию как новую revision</td><td>Сессия/право действия/CSRF; вход — публичный, демонстрация запрещает изменения</td><td><a href="history.php">history.php</a></td></tr>
-<tr><td><code>POST /users/toggle.php</code></td><td>Активировать/заморозить доступ</td><td>Сессия/право действия/CSRF; вход — публичный, демонстрация запрещает изменения</td><td><a href="users/toggle.php">users/toggle.php</a></td></tr>
-<tr><td><code>POST /users/delete.php</code></td><td>Удалить учётную запись; профиль сотрудника сохранить</td><td>Сессия/право действия/CSRF; вход — публичный, демонстрация запрещает изменения</td><td><a href="users/delete.php">users/delete.php</a></td></tr>
-<tr><td><code>POST /sync_executors.php</code></td><td>Совместимый POST: переход 303 к users/add.php; новых аккаунтов не создаёт</td><td>Сессия/право действия/CSRF; вход — публичный, демонстрация запрещает изменения</td><td><a href="sync_executors.php">sync_executors.php</a></td></tr>
-<tr><td><code>POST /settings.php</code></td><td>Действия вкладок настроек</td><td>Сессия/право действия/CSRF; вход — публичный, демонстрация запрещает изменения</td><td><a href="settings.php">settings.php</a></td></tr>
+<tr><td><code>POST /</code></td><td>Войти по логину и паролю</td><td>Публичный вход; CSRF-токен сессии; доступен в демонстрации</td><td><a href="index.php">index.php</a></td></tr>
+<tr><td><code>POST /login.php</code></td><td>Совместимый обработчик входа</td><td>Публичный совместимый адрес входа; CSRF-токен сессии; доступен в демонстрации</td><td><a href="login.php">login.php</a></td></tr>
+<tr><td><code>POST /logout.php</code></td><td>Завершить текущую сессию</td><td>Авторизованный пользователь; CSRF; доступен в режимах чтения и демонстрации</td><td><a href="logout.php">logout.php</a></td></tr>
+<tr><td><code>POST /profile.php</code></td><td>Сменить собственный пароль, отозвать старые сессии</td><td>Собственный аккаунт, текущий пароль и CSRF; режим чтения разрешён, публичная демонстрация запрещает</td><td><a href="profile.php">profile.php</a></td></tr>
+<tr><td><code>POST /archive.php</code></td><td>Перенести запись в архив или восстановить её с тем же ID</td><td>Право архива выбранного бизнес-раздела; CSRF и актуальная версия; запрещено в режимах чтения и демонстрации</td><td><a href="archive.php">archive.php</a></td></tr>
+<tr><td><code>POST /history.php</code></td><td>Восстановить допустимую историческую версию как новую версию записи</td><td>Чтение и изменение выбранного бизнес-раздела; CSRF и актуальная версия; запрещено в режимах чтения и демонстрации</td><td><a href="history.php">history.php</a></td></tr>
+<tr><td><code>POST /users/toggle.php</code></td><td>Активировать/заморозить доступ</td><td>Администратор с правом изменения настроек; CSRF и актуальная версия; запрещено в режимах чтения и демонстрации</td><td><a href="users/toggle.php">users/toggle.php</a></td></tr>
+<tr><td><code>POST /users/delete.php</code></td><td>Удалить учётную запись; профиль сотрудника сохранить</td><td>Администратор с правом изменения настроек; CSRF и актуальная версия; запрещено в режимах чтения и демонстрации</td><td><a href="users/delete.php">users/delete.php</a></td></tr>
+<tr><td><code>POST /sync_executors.php</code></td><td>Совместимый POST: сообщает об отдельной выдаче доступа и перенаправляет303на users/add.php; не создаёт аккаунты.</td><td>Администратор; CSRF; запрещено в режимах чтения и демонстрации</td><td><a href="sync_executors.php">sync_executors.php</a></td></tr>
+<tr><td><code>POST /settings.php</code></td><td>Действия вкладок настроек</td><td>Администратор с правом изменения настроек; CSRF; запрещено в режимах чтения и демонстрации</td><td><a href="settings.php">settings.php</a></td></tr>
 </tbody>
 </table>
 
@@ -1139,12 +1139,12 @@
 </tbody>
 </table>
 
-Каждое действие проверяет установочный CSRF и допустимое состояние. Мастер не является общей операцией сброса рабочей CRM.
+Каждое действие проверяет установочный CSRF и допустимое состояние. Мастер предназначен для новой установки в пустую базу.
 
 </details>
 
 <details>
-<summary><strong>🔒 Внутренние файлы и запрещённая прямая выдача · 6 групп</strong></summary>
+<summary><strong>🔒 Внутренние файлы и запрещённая прямая выдача · 5 групп</strong></summary>
 
 <table width="100%">
 <thead><tr>
@@ -1157,7 +1157,6 @@
 <tr><td>bin/, tests/, deploy/, database/</td><td>CLI, проверки, образцы сервера и схема предназначены оператору и разработчику, не выдаются как веб-функции.</td></tr>
 <tr><td>resources/ и скрытые файлы</td><td>Подпись, служебные указатели, .env и .git не доступны прямым HTTP-запросом. Публичная инструкция не открывает эти пути.</td></tr>
 <tr><td>Закрытые документы и копии</td><td>Прямые старые uploads/dogovora/guarantees/docs и рабочее хранилище закрыты. Разрешённая выдача использует download.php либо download_backup.php с дополнительными ограничениями.</td></tr>
-<tr><td>Отсутствующие сервисы</td><td>Mobile API, ЕИС-импорт, публичный REST SDK, маркетплейс и внешние уведомления неприменимы: таких модулей в выпуске нет.</td></tr>
 </tbody>
 </table>
 
@@ -1187,13 +1186,13 @@
 <tr><td>OpenSSL / DOM</td><td>Расширения PHP</td><td>Подписанный реестр файлов выпуска и проверка HTML атрибуции</td></tr>
 <tr><td>session / json / hash / filter</td><td>Расширения PHP</td><td>Сессии, JSON, контрольные суммы и валидация</td></tr>
 <tr><td>MySQL</td><td>8.0+</td><td>InnoDB, utf8mb4; чистая схема 16 таблиц</td></tr>
-<tr><td>MariaDB</td><td>10.5+</td><td>Совместимый вариант; конкретные версии CI проверяются отдельно</td></tr>
+<tr><td>MariaDB</td><td>10.5+</td><td>Совместимая СУБД для хранения данных приложения</td></tr>
 <tr><td>HTML 5 / CSS3 / JavaScript</td><td>Без npm-зависимостей в рабочем приложении</td><td>Семантические формы, автономные темы, SVG-графики, прогрессивные улучшения</td></tr>
 <tr><td>Nginx / Apache</td><td>По окружению</td><td>HTTPS, правила запрета доступа и передача только разрешённых PHP-обработчиков</td></tr>
 <tr><td>Python</td><td>3, стандартная библиотека</td><td>Локальная программа наблюдения и часть проверочных сценариев; не требуется для обычных запросов приложения</td></tr>
 <tr><td>Node.js</td><td>Для QA; 22.12+ согласно зависимости axe</td><td>npm ci, Playwright/axe; не требуется приложению на хостинге</td></tr>
 <tr><td>Playwright</td><td>Из package-lock.json</td><td>Браузерные тесты; Edge локально или Chromium в CI</td></tr>
-<tr><td>Git / GitHub Actions</td><td>Инструменты разработки</td><td>Чистая история, проверка изменений и автоматические проверки; не встроенное развёртывание</td></tr>
+<tr><td>Git / GitHub Actions</td><td>Инструменты разработки</td><td>Управление версиями, проверка изменений и автоматические проверки</td></tr>
 </tbody>
 </table>
 
@@ -1217,7 +1216,7 @@
 
 </details>
 
-Логотипы — [Devicon](https://github.com/devicons/devicon/tree/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08), MIT. [Источники и контрольные суммы](assets/docs/technology-logos/SOURCE.json) · [Лицензия](assets/docs/technology-logos/LICENSE). Логотипы не означают партнёрство и не заменяют полный перечень зависимостей.
+Логотипы — [Devicon](https://github.com/devicons/devicon/tree/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08), MIT. [Источники и контрольные суммы](assets/docs/technology-logos/SOURCE.json) · [Лицензия](assets/docs/technology-logos/LICENSE).
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
@@ -1229,7 +1228,7 @@
 
 <p align="center"><a href="assets/docs/er.svg"><img src="assets/docs/er.svg" width="1000" alt="Основные связи TenderCRM; полный каталог содержит 16 таблиц"></a></p>
 
-Обзор показывает основные деловые связи; чистая схема содержит **16 таблиц и 224 столбца**. Текстовые исторические значения справочников и полиморфные ссылки журнала отмечены как логические связи, а не вымышленные внешние ключи.
+Обзор показывает основные деловые связи; схема содержит **16 таблиц и 224 столбца**. Текстовые исторические значения справочников и полиморфные ссылки журнала отмечены отдельно от внешних ключей.
 
 <details>
 <summary><strong>💾 Все 16 таблиц базы данных</strong></summary>
@@ -1268,186 +1267,183 @@
 
 ## 🕘 История изменений
 
-<details>
-<summary><strong>📦 0.4.0 — 31.10.2026</strong></summary>
+Основные изменения TenderCRM.
 
-<table width="100%">
-<thead><tr>
-<th align="left" width="330">Направление</th>
-<th align="left" width="670">Изменение выпуска</th>
-</tr></thead>
-<tbody>
-<tr><td>Установка</td><td>Шесть шагов в браузере, проверка среды, выбор закрытого хранения, пустая база и собственный администратор.</td></tr>
-<tr><td>Учебный пример</td><td>273 бизнес-записи и 284 вложения, все семь списков с пагинацией, случайные пароли дополнительных ролей.</td></tr>
-<tr><td>Хранилище</td><td>Автоматический внешний путь, ручной внешний вариант и проверяемая защищённая папка ограниченного хостинга.</td></tr>
-<tr><td>Защита установки</td><td>Повторная установка закрыта 410; неуспешное создание таблиц сохраняет блокировку и требует безопасного восстановления.</td></tr>
-<tr><td>Поставка</td><td>Отдельные архивы для хостинга и разработки, подписанная целостность и воспроизводимая сборка.</td></tr>
-<tr><td>Публичная демонстрация</td><td>Три общедоступных аккаунта с просмотром форм; изменение данных и SQL-экспорт запрещены сервером.</td></tr>
-<tr><td>Документация</td><td>Полные каталоги интерфейса, маршрутов, БД и компонентов; локальная SVG-графика, реальные снимки и 113 пунктов оформления.</td></tr>
-</tbody>
-</table>
+<details>
+<summary><strong>📦 0.4.0 · 31.10.2026</strong></summary>
+
+- Мастер установки через браузер: проверка хостинга, подключение пустой базы, создание администратора и выбор начального наполнения.
+- Три варианта хранения документов: автоматический выбор, внешний путь и защищённая папка сайта с проверкой доступа.
+- Учебный пример: 273 записи в семи бизнес-разделах, 284 вложения и дополнительные ролевые аккаунты со случайными паролями.
+- Блокировка повторной установки и сохранение состояния при ошибке создания таблиц.
+- Отдельные архивы для хостинга и разработки.
+- Три публичных демонстрационных аккаунта для просмотра форм, карточек и настроек без изменения данных.
+- Руководства по установке и работе, каталоги экранов, маршрутов, структуры и базы данных, схемы архитектуры и галерея интерфейса.
 
 </details>
 
 <details>
 <summary><strong>📦 0.3.4 · 31.10.2026</strong></summary>
 
-Упорядочена главная, исправлен канонический вход, обязательная атрибуция и подписанная целостность; исходные MIT права сохранены в NOTICE.
+- Обновлена главная страница и исправлен вход по основному адресу сайта.
+- Добавлены видимые сведения разработчика и проверка подписанных файлов приложения.
+- Первоначальные условия MIT сохранены в NOTICE.
 
 </details>
 
 <details>
 <summary><strong>📦 0.3.2 · 31.10.2026</strong></summary>
 
-Канонический вход для гостя подключён из корневого обработчика. «Ближайшие сроки» и «Последние изменения» перенесены после всех месячных графиков. Подтверждено сравнением index.php в двух последовательных исходных архивах 0.3.1/0.3.2.
+- Форма входа открывается по основному адресу сайта.
+- Ближайшие сроки и последние изменения расположены после месячных графиков.
 
 </details>
 
 <details>
 <summary><strong>📦 0.3.1 · 31.10.2026</strong></summary>
 
-Уточнены компоненты главной app/dashboard.php и assets/dashboard.css. Отдельный протокол фиксирует 12 локальных и 12 проверок рабочего сайта в Edge, а также 7 функциональных сценариев; схема БД не изменялась. Это исторические результаты этой версии, не приёмка 0.4.0.
+- Обновлены компоненты главной страницы.
 
 </details>
 
 <details>
 <summary><strong>📦 0.3.0 · 31.10.2026</strong></summary>
 
-Revision/409, audit/history, архив/восстановление, черновики, связанные сделки, гранулярные права, отдельные аккаунты и профиль, сроки/графики/monitor.
-
-
-Полный перечень реализованных областей:
-
-- **Совместная работа** — Версии записей, ответ 409 при устаревшей форме, сохранение введённых значений и защита ухода без сохранения.
-- **Документы** — Выбор вложения по постоянному пути, проверка принадлежности, сохранение файлов для истории, защищённые скачивания и HEAD.
-- **История и архив** — Журнал с автором и версиями, архив вместо физического удаления, возврат записи с тем же ID и восстановление допустимой исторической версии.
-- **Рабочая цепочка** — Необязательные связи предложение→тендер→договор→гарантия, создание из исходной карточки, вид гарантии, итоговая цена/победитель/фактическая дата.
-- **Полнота данных** — Черновики во всех семи реестрах, неизвестные значения без фиктивных нулей, российские контрольные цифры и отдельные режимы иностранных/неизвестных реквизитов.
-- **Сотрудники и доступ** — Профиль отделён от аккаунта, явная выдача доступа, собственная смена пароля с отзывом сессий, независимые права пользователя на чтение/изменение/архив, режим чтения и общий запрет изменений в демонстрации.
-- **Согласованность** — Исторические неактивные справочники и фильтры, запрет новых связей с неактивной площадкой, поиск и явный перенос ответственного между компаниями.
-- **Главная** — Ближайшие и прошедшие сроки с точным временем подачи, месячные переходы в реестры, график сотрудников, последние изменения.
-- **Интерфейс** — Все поля видимы, таблицы без внутреннего горизонтального скролла, равное центрирование, компактные горизонтальные действия, сворачиваемые фильтры, максимум 25/опционально 10, карточки и печать всех семи разделов.
-- **Настройки** — Общая структура, журнал действий с фильтрами, сохранение размера страницы, поля в режиме просмотра, актуальные рекомендации PHP и состояние сервера.
-- **Безопасность и выпуск** — Фиксированная политика bcrypt12, блокировка конкурирующих SQL-копий, освобождение сессии перед потоковым скачиванием, CI-матрица, инструкции установки/миграции/восстановления, MIT.
-- **Эксплуатация** — Проверки HTTPS/сайта/служб/диска/копии/новых 5xx, локальный журнал при смене состояния, расписание раз в 5 мин; серверное резервирование и срок хранения 14 дней сохранены.
-
-Это исторический перечень именно 0.3.0. Указанные там MIT условия относятся к тому выпуску; новый LICENSE/NOTICE описан отдельно. Операционные количества/таймеры прежнего сервера не объявляются настройкой новой установки.
+- Версии записей и защита от одновременной перезаписи: устаревшая форма показывает конфликт, сохраняя введённый текст.
+- История с автором и различиями полей, архивирование с сохранением ID и восстановление допустимой версии.
+- Постоянные пути вложений, защищённое скачивание и сохранение документов для истории.
+- Связи между предложением, тендером, договором и гарантией; создание записи из доступной исходной карточки.
+- Виды гарантий, итоговая цена, победитель и фактическая дата итогов тендера.
+- Черновики во всех семи реестрах и отображение неизвестных значений без фиктивных нулей и дат.
+- Проверка российских реквизитов и отдельные режимы иностранных или пока неизвестных реквизитов.
+- Разделение профиля сотрудника и аккаунта, явная выдача доступа и личная смена пароля с отзывом старых сессий.
+- Раздельные права чтения, изменения и архива, индивидуальный режим чтения и общий запрет изменений в публичной демонстрации.
+- Исторические значения справочников, фильтры и подтверждённый перенос ответственного к другому заказчику.
+- Ближайшие и прошедшие сроки, переходы из месячных графиков в реестры и последние изменения на главной.
+- Полные карточки и печать всех семи разделов, сворачиваемые фильтры, списки по 10 или 25 записей и мобильные карточки со всеми полями.
+- Журнал действий в настройках, состояние сервера и блокировка конкурирующих SQL-копий.
+- Локальный монитор HTTPS, служб, диска и резервных копий с расписанием раз в пять минут.
 
 </details>
 
 <details>
 <summary><strong>📦 0.2.14 · 31.10.2026</strong></summary>
 
-Общая белая панель всех пяти справочников.
+- Пять справочников объединены общей белой панелью.
 
 </details>
 
 <details>
 <summary><strong>📦 0.2.13 · 31.10.2026</strong></summary>
 
-Единый нейтральный фон и одинаковые ячейки меню.
+- Единый фон страниц и одинаковая ширина пунктов меню.
 
 </details>
 
 <details>
 <summary><strong>📦 0.2.12 · 31.10.2026</strong></summary>
 
-Пагинация максимум 25, видимые кнопки меню и последовательные справочники.
+- Максимум 25 записей на странице, видимые кнопки меню и последовательное расположение справочников.
 
 </details>
 
 <details>
 <summary><strong>📦 0.2.11 · 31.10.2026</strong></summary>
 
-Полная ширина настроек и горизонтальные компактные действия.
+- Настройки занимают полную ширину, действия в таблицах расположены компактно в строку.
 
 </details>
 
 <details>
 <summary><strong>📦 0.2.10 · 31.10.2026</strong></summary>
 
-Переработана внутренняя поверхность таблиц настроек: тонкая сетка, нейтральные заголовки, плоские статусы и компактные действия. На широком экране справочники размещались в две колонки; последующие 0.2.11/0.2.12 изменили компоновку по новой обратной связи.
+- Обновлены таблицы настроек: тонкая сетка, нейтральные заголовки, плоские статусы и компактные действия.
 
 </details>
 
 <details>
 <summary><strong>📦 0.2.9 · 31.10.2026</strong></summary>
 
-Единое центрирование ячеек, обновление настроек и устранение устаревшего help-tab.
+- Все ячейки таблиц центрированы по горизонтали и вертикали.
+- Обновлены настройки и удалена устаревшая вкладка помощи.
 
 </details>
 
 <details>
 <summary><strong>📦 0.2.8 · 31.10.2026</strong></summary>
 
-Выпуск выравнивания ячеек: короткие значения центрировались по X/Y; длинный текст сохранял отдельную компоновку. В следующем 0.2.9 правило было расширено на все TH/TD по указанию владельца. Отдельный исходный архив этого промежуточного номера в доступном наборе не найден.
+- Настроено центрирование коротких значений в ячейках таблиц.
 
 </details>
 
 <details>
 <summary><strong>📦 0.2.7 · 31.10.2026</strong></summary>
 
-Перераспределены ширины таблиц, контактные шрифты и действия; добавлен график сотрудников.
+- Уточнены ширины таблиц, размер контактного текста и расположение действий.
+- Добавлен месячный график сотрудников.
 
 </details>
 
 <details>
 <summary><strong>📦 0.2.6 · 31.10.2026</strong></summary>
 
-Селектор года на главной включает следующий календарный год. Факт границы currentYear+1 подтверждён index.php исходного архива. Дальнейший выпуск 0.3 расширил общую главную; учебное наполнение не является новой функцией продукта.
+- На главной можно выбрать следующий календарный год.
 
 </details>
 
 <details>
 <summary><strong>📦 0.2.5 · 31.10.2026</strong></summary>
 
-Исправлен native onchange переключателя размера страницы: явный window.URL и window.location исключили конфликт с document.URL в implicit DOM-scope. Отдельный экспорт не сохранился; включение исправления подтверждалось операционным выпуском.
+- Исправлено переключение количества записей на странице.
 
 </details>
 
 <details>
 <summary><strong>📦 0.2.4 · 31.10.2026</strong></summary>
 
-Темы, строки таблиц, сворачиваемые фильтры, их значения и пагинация.
+- Улучшены обе темы, оформление строк таблиц, сворачиваемые фильтры и пагинация.
 
 </details>
 
 <details>
 <summary><strong>📦 0.2.3 · 29.10.2026</strong></summary>
 
-Шесть плиток главной, SVG-иконки, единые hover/press/focus и адаптивная сетка.
+- Шесть плиток главной, SVG-иконки и адаптивная сетка.
+- Единые состояния наведения, нажатия и клавиатурного фокуса.
 
 </details>
 
 <details>
 <summary><strong>📦 0.2.2 · 29.10.2026</strong></summary>
 
-Ссылка бренда на главную, выравнивание выбора года, плоские элементы и сетка таблиц.
+- Логотип ведёт на главную, выбор года выровнен с кнопкой.
+- Обновлены плоские элементы интерфейса и сетка таблиц.
 
 </details>
 
 <details>
 <summary><strong>📦 0.2.1 · 29.10.2026</strong></summary>
 
-Исправлены переносы дат/сумм, кнопки, мобильные формы и вывод длинных файлов.
+- Исправлены переносы дат и сумм, кнопки, мобильные формы и отображение длинных имён файлов.
 
 </details>
 
 <details>
 <summary><strong>📦 0.2.0 · 29.10.2026</strong></summary>
 
-Аудит безопасности, серверной валидации, файлов, изолированные тесты и подготовка чистого экспорта.
+- Усилены серверная проверка данных и защита файловых операций.
+- Добавлены изолированные автоматические тесты.
 
 </details>
 
 <details>
-<summary><strong>📦 0.1.2 · Дата не подтверждена</strong></summary>
+<summary><strong>📦 0.1.2</strong></summary>
 
-Исходный дипломный проект: семь бизнес-реестров и темы. Полный журнал первоначального периода не сохранился в чистом экспорте.
+- Первоначальная версия: семь бизнес-реестров и темы оформления.
 
 </details>
 
-Даты раннего периода без подтверждений не восстановлены догадкой. Перечисленные функции уже существовавших версий не объявлены новыми только из-за появления описания. [Полная история и источники](CHANGELOG.md) · [Проверки выпуска](docs/RELEASE-0.4.0.md) · [Проверки каждого коммита](https://github.com/pynikov/tendercrm-prod/actions).
+[История изменений](CHANGELOG.md) · [Сведения о выпуске](docs/RELEASE-0.4.0.md) · [Проверки каждого коммита](https://github.com/pynikov/tendercrm-prod/actions).
 
 **Создание сайтов [WDSR.RU](https://wdsr.ru/).**
 
