@@ -121,8 +121,8 @@
       "path": "README.md",
       "kind": "Документ",
       "purpose": "Обзор продукта, ссылки на установку, разделы, схемы и галерею экранов.",
-      "bytes": 150248,
-      "sha256": "66923f863e5cc26880b639ff25d064dfffa86d38511cd066f3e7faea4e45a618"
+      "bytes": 150262,
+      "sha256": "028429565642f366667e2b2b22db97d25374d745e551e663cd51c1180279b43e"
     },
     {
       "path": "RELEASE-MANIFEST.json",
@@ -1227,8 +1227,8 @@
       "path": "login.php",
       "kind": "PHP",
       "purpose": "Совместимый адрес входа и форма авторизации с ограничением попыток.",
-      "bytes": 11207,
-      "sha256": "f6491a955c548dcfc8e77e1a6b0fe3ce079cca281c2facdf09b16b4d17646af3"
+      "bytes": 11339,
+      "sha256": "11fbe6dba15da4d791fcd27a31b64a4762270f424cfdae05fdad292e47cef016"
     },
     {
       "path": "logout.php",
@@ -1284,14 +1284,14 @@
       "kind": "JSON",
       "purpose": "Подписанный перечень защищённых файлов и данных авторства.",
       "bytes": 16975,
-      "sha256": "0b194fb56c3835a0254b35b28c4249a51ff9fb9a336d6f5a390d525cf84ecdc9"
+      "sha256": "d5b8f578da500b235d7d68759a46e7a63858b67f9cf2e3f714f954cb7e9378b1"
     },
     {
       "path": "resources/attribution.sig",
       "kind": "Подпись",
       "purpose": "RSA-подпись перечня защищённых файлов.",
       "bytes": 685,
-      "sha256": "bce84e6d97fcc4ba9eb3429bda27c331630232ee017fc064ec8be4bf1c00c12d"
+      "sha256": "23f70efb9fdf0b2a845cf14fde36a98164d969e7c594ca8a402f24d1cd10ddfe"
     },
     {
       "path": "resources/attribution.template.json",

@@ -121,7 +121,7 @@ header('X-Robots-Tag: '.($publicEntry ? 'index, follow' : 'noindex, nofollow, no
     <div class="login-card<?= is_public_demo() ? ' login-card--demo' : '' ?>">
         <div class="login-header">
             <h1>TenderCRM</h1>
-            <p>Авторизация в системе</p>
+            <p>Авторизация в системе<br><small>Версия <?= htmlspecialchars(trim((string) file_get_contents(__DIR__ . '/VERSION')), ENT_QUOTES, 'UTF-8') ?></small></p>
         </div>
 
         <div class="login-body">
