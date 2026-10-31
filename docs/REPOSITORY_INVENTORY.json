@@ -121,8 +121,8 @@
       "path": "README.md",
       "kind": "Документ",
       "purpose": "Обзор продукта, ссылки на установку, разделы, схемы и галерею экранов.",
-      "bytes": 145984,
-      "sha256": "6e0552a9b0e53a9a657530cd5d6cf160cfa5478a4d10990f2d1a10dd0a2f9f9f"
+      "bytes": 145788,
+      "sha256": "263b6a7092316e091fbd0715d450aaff4f9d335085490a67076a08ed38720a55"
     },
     {
       "path": "RELEASE-MANIFEST.json",
@@ -989,8 +989,8 @@
       "path": "docs/ROUTES.md",
       "kind": "Документ",
       "purpose": "Понятное описание доступных HTTP-маршрутов и проверок доступа.",
-      "bytes": 51575,
-      "sha256": "ad4b1924666afcd4a55ea66e22aa127248da5b583a4b51bc101af3211898b6c2"
+      "bytes": 50960,
+      "sha256": "e01e04f097b941dfe9a40727194da9249630a975c70d12c2ef0a5e4c26de74e7"
     },
     {
       "path": "docs/ROUTE_CATALOG.json",
