@@ -121,8 +121,8 @@
       "path": "README.md",
       "kind": "Документ",
       "purpose": "Обзор продукта, ссылки на установку, разделы, схемы и галерею экранов.",
-      "bytes": 141029,
-      "sha256": "904722e4882da6c5cc7247267e58cbe9bb391401903e2c07d0420a72d8247f08"
+      "bytes": 140940,
+      "sha256": "a2bdfb7af3b4ecb44af524a7bce06a83c1531f75aa9b803f7df7e62188a3300b"
     },
     {
       "path": "RELEASE-MANIFEST.json",
