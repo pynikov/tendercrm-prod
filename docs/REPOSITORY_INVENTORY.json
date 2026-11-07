@@ -121,8 +121,8 @@
       "path": "README.md",
       "kind": "Документ",
       "purpose": "Обзор продукта, ссылки на установку, разделы, схемы и галерею экранов.",
-      "bytes": 145788,
-      "sha256": "263b6a7092316e091fbd0715d450aaff4f9d335085490a67076a08ed38720a55"
+      "bytes": 141029,
+      "sha256": "904722e4882da6c5cc7247267e58cbe9bb391401903e2c07d0420a72d8247f08"
     },
     {
       "path": "RELEASE-MANIFEST.json",
@@ -940,8 +940,8 @@
       "path": "docs/HOSTING-README.md",
       "kind": "Документ",
       "purpose": "Самостоятельная инструкция README, помещаемая в корень архива хостинга.",
-      "bytes": 4359,
-      "sha256": "6fcd53f1a26171e946f6f26dfcf838cfbce5b4abd3210f41253be5ce3d4b1ab2"
+      "bytes": 4362,
+      "sha256": "15b4c9313f419840c3a76b5f6472f7da82226d95c81f7959d5b5caf8f17a3346"
     },
     {
       "path": "docs/INDEX.md",
@@ -954,8 +954,8 @@
       "path": "docs/INSTALL.md",
       "kind": "Документ",
       "purpose": "Пошаговая установка, требования хостинга и безопасное размещение хранилища.",
-      "bytes": 9498,
-      "sha256": "b68190419f62ce15c1624ed354b4a88c915b61392bd78041343d763791170b3e"
+      "bytes": 9501,
+      "sha256": "31b8fe9c053806e165258c7367cdf2a0ec79d6d1329d07b4484b58d62f7a306c"
     },
     {
       "path": "docs/OPERATIONS.md",
@@ -975,8 +975,8 @@
       "path": "docs/RELEASE-0.4.0.md",
       "kind": "Документ",
       "purpose": "Изменения, состав, требования и ссылки на установку выпуска 0.4.0.",
-      "bytes": 4542,
-      "sha256": "171be072d60299a34e64183d24a734b7988165aa80eab8683465e5d6e8ad4355"
+      "bytes": 4545,
+      "sha256": "5b801c4fe2e58b4d1dbe7ea086d21bf043ecfa42f4570640befd0f8550d08f28"
     },
     {
       "path": "docs/REPOSITORY_INVENTORY.json",
@@ -1038,8 +1038,8 @@
       "path": "docs/TECHNOLOGIES.md",
       "kind": "Документ",
       "purpose": "Используемые технологии, зависимости, лицензии и точные ограничения совместимости.",
-      "bytes": 4445,
-      "sha256": "6d8c4c16528f0bcf89f27a8ee073b85f04ae72eb76a0d327636ad39b0b1d5ef4"
+      "bytes": 4448,
+      "sha256": "0b5b610b7020a4e872eae708f2f6d02d8ed65669023c8884b691148925e4c1ab"
     },
     {
       "path": "docs/TESTING.md",

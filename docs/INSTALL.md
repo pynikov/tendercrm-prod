@@ -22,7 +22,7 @@
 
 ## 🛠️ Требования
 
-PHP 8.3+, PDO MySQL, mbstring, fileinfo, OpenSSL, DOM и стандартные json/session/hash/filter; разрешённая загрузка файлов. MySQL 8.0+ либо MariaDB 10.5+, InnoDB и utf8mb4. Для обычной работы на хостинге Node.js, npm и Composer не нужны. Python используется только отдельным эксплуатационным монитором. [Технологии и зависимости](TECHNOLOGIES.md).
+PHP 8.3+, PDO MySQL, mbstring, fileinfo, OpenSSL, DOM и стандартные json/session/hash/filter; разрешённая загрузка файлов. MySQL 8.0.16+ либо MariaDB 10.6+, InnoDB и utf8mb4. Для обычной работы на хостинге Node.js, npm и Composer не нужны. Python используется только отдельным эксплуатационным монитором. [Технологии и зависимости](TECHNOLOGIES.md).
 
 Рабочий сайт использует HTTPS. HTTP разрешён только для локального тестового стенда. Nginx или Apache должны закрывать конфигурацию, внутренние компоненты, SQL-копии и прямой доступ к документам. Правила Apache не действуют в Nginx; его конфигурацию применяет администратор сервера.
 
