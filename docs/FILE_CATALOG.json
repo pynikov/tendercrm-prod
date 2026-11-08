@@ -1,8 +1,8 @@
 {
   "version": "0.4.0",
-  "source_branch": "main",
+  "source_branch": null,
   "count_scope": "Файлы репозитория, включаемые в архив исходников; рабочие данные, установленные зависимости и секреты исключены.",
-  "files_count": 385,
+  "files_count": 394,
   "files": [
     {
       "path": ".env.example",
@@ -738,6 +738,51 @@
       "path": "docs/WORKFLOWS.md",
       "kind": "Документ",
       "purpose": "Последовательные сценарии семи реестров, связей, документов, истории и настроек."
+    },
+    {
+      "path": "docs/assets/wdsr/LICENSE-CC0.txt",
+      "kind": "Настройка / документ",
+      "purpose": "Лицензия CC0 значков."
+    },
+    {
+      "path": "docs/assets/wdsr/SOURCES.json",
+      "kind": "JSON",
+      "purpose": "Источники значков социальных сетей."
+    },
+    {
+      "path": "docs/assets/wdsr/dzen.svg",
+      "kind": "SVG",
+      "purpose": "Значок социальной сети dzen."
+    },
+    {
+      "path": "docs/assets/wdsr/max.svg",
+      "kind": "SVG",
+      "purpose": "Значок социальной сети max."
+    },
+    {
+      "path": "docs/assets/wdsr/rutube.svg",
+      "kind": "SVG",
+      "purpose": "Значок социальной сети rutube."
+    },
+    {
+      "path": "docs/assets/wdsr/telegram.svg",
+      "kind": "SVG",
+      "purpose": "Значок социальной сети telegram."
+    },
+    {
+      "path": "docs/assets/wdsr/vk.svg",
+      "kind": "SVG",
+      "purpose": "Значок социальной сети vk."
+    },
+    {
+      "path": "docs/assets/wdsr/x.svg",
+      "kind": "SVG",
+      "purpose": "Значок социальной сети x."
+    },
+    {
+      "path": "docs/assets/wdsr/youtube.svg",
+      "kind": "SVG",
+      "purpose": "Значок социальной сети youtube."
     },
     {
       "path": "download.php",

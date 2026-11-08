@@ -1,18 +1,16 @@
 {
-  "schema": 1,
-  "product": "TenderCRM",
-  "since": 2026,
-  "owner": "Общество с ограниченной ответственностью «Веб Девелопмент Систем Рус»",
   "developer_url": "https://wdsr.ru/",
   "inn": "5043091883",
   "kpp": "504301001",
   "ogrn": "1255000092995",
+  "owner": "Общество с ограниченной ответственностью «Веб Девелопмент Систем Рус»",
+  "product": "TenderCRM",
   "protected_files": {
     ".htaccess": "ec3bacc8629d3d8480d2f8f8d78d140e0c38e8faf016a68ded3c78f18a52a586",
     ".user.ini": "08d36fcb3d481200dc0dfd08e9d43620adf362a5cf08a5eb2d94eceb4fcf844a",
     "INSTALL.html": "bd3425fa71b6a4ce1b31505c09da2b4a4906ad5f6fbe3d62124ba107ea3a9ad6",
     "LICENSE": "eea5c120630b9fffe758949e04b97c5e7f273fa31a3898edf2e1cb667aa9638f",
-    "NOTICE": "15734f9d9c2ad0289e9a30b9a48500a3c5b2d201be1228404cfee34055b38308",
+    "NOTICE": "7108e5a54e1bb4e5632b917780f9cfdfa760624068a20f73a68da35a12bebb7d",
     "VERSION": "40b8eb4000a913a7791090535f291d3d369874162a89ef3c9e3d4e887a1b9e79",
     "app/accounts.php": "efeecc9db674cf7a553a1428f244b15d513fb6f6863036429e9bae54426f71c2",
     "app/attribution.php": "45a74af982d9bb90a502638b91e5a1c45ae0f298db5235e8ece7f562f4e268d0",
@@ -178,5 +176,7 @@
     "users/delete.php": "a6c5eddce0d1c528572da166fee889fcd47d7d0effc375f943273de0a592888a",
     "users/edit.php": "5a345023f5518a904d1dccb1665a5bcc6ab339a268dc91183d576b9718e8e278",
     "users/toggle.php": "35f3fbaa2802f18547f396ac33f145b90b7f0a9b86a29fa41b291fe1d33c85fe"
-  }
+  },
+  "schema": 1,
+  "since": 2026
 }

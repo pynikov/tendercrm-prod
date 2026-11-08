@@ -368,18 +368,18 @@
 
 ## 📂 Структура проекта
 
-Репозиторий TenderCRM 0.4.0 содержит **385 файлов** и **31 каталог** без корня. Полный состав приведён в [реестре файлов](docs/REPOSITORY_INVENTORY.json). Рабочие настройки, хранилище, журналы, сессии и установленные зависимости хранятся отдельно.
+Репозиторий TenderCRM 0.4.0 содержит **394 файла** и **33 каталога** без корня. Полный состав приведён в [реестре файлов](docs/REPOSITORY_INVENTORY.json). Рабочие настройки, хранилище, журналы, сессии и установленные зависимости хранятся отдельно.
 
-<p align="center"><a href="assets/docs/structure.svg"><img src="assets/docs/structure.svg" width="1000" alt="Структура TenderCRM: 385 файлов и 31 каталог"></a></p>
+<p align="center"><a href="assets/docs/structure.svg"><img src="assets/docs/structure.svg" width="1000" alt="Структура TenderCRM: 394 файла и 33 каталога"></a></p>
 
 <!-- inventory-summary:start -->
-<p><strong>Файлы: 385 · Каталоги: 31.</strong> Корень учтён отдельно. <a href="docs/FILE_CATALOG.md">Назначение каждого файла</a> · <a href="docs/STRUCTURE.md">Все каталоги</a>.</p>
+<p><strong>Файлы: 394 · Каталоги: 33.</strong> Корень учтён отдельно. <a href="docs/FILE_CATALOG.md">Назначение каждого файла</a> · <a href="docs/STRUCTURE.md">Все каталоги</a>.</p>
 <!-- inventory-summary:end -->
 
 В таблице количества **прямые**: файлы и подкаталоги непосредственно внутри указанной папки. В полном реестре также сохранены рекурсивные количества. Корень — отдельная строка, не дополнительный каталог.
 
 <details>
-<summary><strong>📂 31 каталог и корень</strong></summary>
+<summary><strong>📂 33 каталога и корень</strong></summary>
 
 <table width="100%"><thead><tr><th align="left" width="300">Каталог</th><th align="left" width="560">Назначение</th><th align="left" width="80">Файлы напрямую</th><th align="left" width="80">Папки напрямую</th></tr></thead><tbody>
 <tr><td><code>.</code></td><td>Корневые страницы, общая настройка, установка и документы выпуска.</td><td>42</td><td>20</td></tr>
@@ -397,7 +397,9 @@
 <tr><td><code>database/</code></td><td>Начальная структура базы данных без рабочих записей.</td><td>1</td><td>1</td></tr>
 <tr><td><code>database/migrations/</code></td><td>Контролируемое обновление структуры существующей базы.</td><td>1</td><td>0</td></tr>
 <tr><td><code>deploy/</code></td><td>Примеры веб-сервера, PHP-FPM и эксплуатационного монитора.</td><td>8</td><td>0</td></tr>
-<tr><td><code>docs/</code></td><td>Руководства пользователя и сопровождающего, каталоги файлов и устройства приложения.</td><td>28</td><td>0</td></tr>
+<tr><td><code>docs/</code></td><td>Руководства пользователя и сопровождающего, каталоги файлов и устройства приложения.</td><td>28</td><td>1</td></tr>
+<tr><td><code>docs/assets/</code></td><td>Локальные ресурсы документации.</td><td>0</td><td>1</td></tr>
+<tr><td><code>docs/assets/wdsr/</code></td><td>Значки социальных ссылок, источники и лицензия CC0.</td><td>9</td><td>0</td></tr>
 <tr><td><code>executors/</code></td><td>Раздел «Сотрудники»: реестр, формы, карточка, печать и архивирование.</td><td>7</td><td>0</td></tr>
 <tr><td><code>resources/</code></td><td>Открытый ключ и данные проверки подписи приложения.</td><td>4</td><td>0</td></tr>
 <tr><td><code>responsible_persons/</code></td><td>Раздел «Ответственные заказчиков»: реестр, формы, карточка, печать и архивирование.</td><td>7</td><td>0</td></tr>
@@ -1310,12 +1312,37 @@
 
 [История изменений](CHANGELOG.md) · [Сведения о выпуске](docs/RELEASE-0.4.0.md) · [Проверки каждого коммита](https://github.com/pynikov/tendercrm-prod/actions).
 
-**Создание сайтов [WDSR.RU](https://wdsr.ru/).**
-
-© 2026 Общество с ограниченной ответственностью «Веб Девелопмент Систем Рус». ИНН 5043091883 · КПП 504301001 · ОГРН 1255000092995.
-
 Программа поставляется по [WDSR Attribution License](LICENSE) с обязательным сохранением видимых сведений разработчика. [NOTICE](NOTICE) сохраняет полный первоначальный текст MIT. [Атрибуция](docs/ATTRIBUTION.md) · [Безопасность](SECURITY.md) · [Индекс документации](docs/INDEX.md).
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
+
+<!-- wdsr-attribution:start -->
+
+<hr>
+
+<p align="center">
+  <strong><a href="https://wdsr.ru/">Создание сайтов WDSR.RU</a></strong><br>
+  © 2026 Общество с ограниченной ответственностью «Веб Девелопмент Систем Рус»<br>
+  <strong>ИНН</strong> 5043091883 &nbsp;·&nbsp; <strong>КПП</strong> 504301001 &nbsp;·&nbsp; <strong>ОГРН</strong> 1255000092995
+</p>
+
+<p align="center">
+  Разработчик<br>
+  <strong>Пыников Дмитрий Дмитриевич</strong> &nbsp;·&nbsp; <a href="https://t.me/pynikovdd">@pynikovdd</a>
+</p>
+
+<p align="center">
+  <a href="https://vk.com/pynikovdd"><img src="docs/assets/wdsr/vk.svg" width="112" height="32" alt="ВКонтакте — @pynikovdd"></a>
+  <a href="https://dzen.ru/pynikovdd"><img src="docs/assets/wdsr/dzen.svg" width="112" height="32" alt="Дзен — @pynikovdd"></a>
+  <a href="https://t.me/pynikovdd"><img src="docs/assets/wdsr/telegram.svg" width="112" height="32" alt="Telegram — @pynikovdd"></a>
+  <a href="https://max.ru/pynikovdd"><img src="docs/assets/wdsr/max.svg" width="112" height="32" alt="MAX — @pynikovdd"></a>
+  <a href="https://x.com/pynikovdd"><img src="docs/assets/wdsr/x.svg" width="112" height="32" alt="X — @pynikovdd"></a>
+  <a href="https://www.youtube.com/@pynikovdd"><img src="docs/assets/wdsr/youtube.svg" width="112" height="32" alt="YouTube — @pynikovdd"></a>
+  <a href="https://rutube.ru/u/pynikovdd/"><img src="docs/assets/wdsr/rutube.svg" width="112" height="32" alt="RUTUBE — @pynikovdd"></a>
+</p>
+
+<p align="center"><a href="NOTICE">Сведения о правообладателе</a></p>
+
+<!-- wdsr-attribution:end -->

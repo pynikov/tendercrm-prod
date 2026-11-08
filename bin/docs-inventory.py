@@ -203,6 +203,8 @@ def component_purposes(root):
     return result
 
 def directory_purpose(path):
+    if path=='docs/assets':return 'Локальные ресурсы документации.'
+    if path=='docs/assets/wdsr':return 'Значки социальных ссылок, источники и лицензия CC0.'
     if path in DIRECTORIES:return DIRECTORIES[path]
     if path.startswith('screenshots/'):
         if path.endswith('/application/catalog'):return 'Дополнительные экраны форм, карточек и печати рабочей демонстрации.'
@@ -213,6 +215,8 @@ def directory_purpose(path):
 
 def file_purpose(root,name,components):
     path=Path(name);parts=path.parts
+    if name.startswith('docs/assets/wdsr/'):
+        return 'Лицензия CC0 значков.' if name.endswith('.txt') else ('Источники значков социальных сетей.' if name.endswith('.json') else 'Значок социальной сети '+path.stem+'.')
     if name in ROOT_PURPOSES:return ROOT_PURPOSES[name]
     if name in OTHER_PURPOSES:return OTHER_PURPOSES[name]
     if name in components:return components[name]
