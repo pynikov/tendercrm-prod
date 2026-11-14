@@ -37,7 +37,7 @@
     "docs/REPOSITORY_INVENTORY.json",
     "RELEASE-MANIFEST.json"
   ],
-  "files_count": 395,
+  "files_count": 398,
   "directories_count": 33,
   "files": [
     {
@@ -93,8 +93,8 @@
       "path": "CHANGELOG.md",
       "kind": "Документ",
       "purpose": "Изменения продукта по выпускам.",
-      "bytes": 9819,
-      "sha256": "6be56f96d75282332c0656e6f0194aed76ee6afb53df26cacd66ecc717b65e66"
+      "bytes": 10448,
+      "sha256": "2c5f443c2e49978ae58915a6399e966197b95d37c907117f166b11576e011486"
     },
     {
       "path": "INSTALL.html",
@@ -122,7 +122,7 @@
       "kind": "Документ",
       "purpose": "Обзор продукта, ссылки на установку, разделы, схемы и галерею экранов.",
       "bytes": 142777,
-      "sha256": "9b3f1f51565b1c49c4e006893e7d2db154aaaf52432ecad1983af6b8c0321a5e"
+      "sha256": "227e49bb53b83ea3e9781ea40a2b8698867f1f092845402a76261ad9eda5870f"
     },
     {
       "path": "RELEASE-MANIFEST.json",
@@ -367,7 +367,7 @@
       "kind": "SVG",
       "purpose": "Графическая карта всех корневых каталогов с рекурсивными количествами.",
       "bytes": 8497,
-      "sha256": "64a119f6efa3ff4ad5d98bf316a881bd152d632d20b444777486499c109ae850"
+      "sha256": "b87499f276d7936027c9d6cd1d044b003fb103f74820f027c97775616472d3a9"
     },
     {
       "path": "assets/docs/technologies.svg",
@@ -496,6 +496,20 @@
       "sha256": "ec065344aeec2adf9d382336c7d396390ed8ad60e153879db7e64fad1dab3475"
     },
     {
+      "path": "assets/help.css",
+      "kind": "CSS",
+      "purpose": "Общее адаптивное оформление публичного руководства CRM.",
+      "bytes": 14194,
+      "sha256": "f2f442840cb347969f310eeb4cc668cc38825bf08e869f7e1ed82d759329c816"
+    },
+    {
+      "path": "assets/help.js",
+      "kind": "JavaScript",
+      "purpose": "Поиск по разделам и навигация публичного руководства CRM.",
+      "bytes": 2359,
+      "sha256": "c3b2c7a082a28583a0169da0d3c184ef8bc5a6d3c9fc615871f2c75db6aadf77"
+    },
+    {
       "path": "assets/installer.css",
       "kind": "CSS",
       "purpose": "Единое оформление шагов, форм и итогов браузерной установки.",
@@ -618,8 +632,8 @@
       "path": "bin/docs-inventory.py",
       "kind": "Python",
       "purpose": "Создаёт точные каталоги файлов и папок, русские описания и схему структуры.",
-      "bytes": 41250,
-      "sha256": "e55eb74520c9f1984874459756bedef7ac87728607fc51a5ece970b0a86335b3"
+      "bytes": 41617,
+      "sha256": "cfd60f09a3004e4e5dad38aa25fdf6f6b890f99a44c08030256a516b747f1526"
     },
     {
       "path": "bin/install.php",
@@ -842,8 +856,8 @@
       "path": "deploy/nginx.conf.example",
       "kind": "Настройка / документ",
       "purpose": "Пример разрешённых маршрутов Nginx и закрытых внутренних каталогов.",
-      "bytes": 2703,
-      "sha256": "ce2beb30b111453db087481d0d95fbd4d744a87fbbb1c50c516376cd536f5195"
+      "bytes": 2754,
+      "sha256": "d1f0bc69276002fcdf4f22915a2ef76a0337a85d1501d0a102871be8a331669a"
     },
     {
       "path": "deploy/php-fpm.conf.example",
@@ -926,15 +940,15 @@
       "path": "docs/FILE_CATALOG.json",
       "kind": "JSON",
       "purpose": "Машинная версия полного каталога путей и русских описаний файлов.",
-      "bytes": 97174,
-      "sha256": "f637821df7fb255c38a8019b76062587020ba2269e689ed027bf01183ccfca9d"
+      "bytes": 97763,
+      "sha256": "733f3876128d2c3790bdc1b8bd929a255ef54706e99f256008db5ba0c51aa61f"
     },
     {
       "path": "docs/FILE_CATALOG.md",
       "kind": "Документ",
       "purpose": "Полный русскоязычный каталог поставляемых файлов со ссылками и описаниями назначения.",
-      "bytes": 112693,
-      "sha256": "2c15389aebee37c7a0a88a8d06eeedb265863e5a5c0d4a428676f71a5e5b79a3"
+      "bytes": 113317,
+      "sha256": "858b08db00da4aeed088bf2af20cc85b8ae15d404c1ea4aef624768719b88d88"
     },
     {
       "path": "docs/HOSTING-README.md",
@@ -968,8 +982,8 @@
       "path": "docs/PUBLIC_ENTRY.md",
       "kind": "Документ",
       "purpose": "Руководство «Публичная страница TenderCRM».",
-      "bytes": 2220,
-      "sha256": "8d4890bb04cd3a3ae4e37dfd168db796a9c00e3964a88be2f1ee671ef03070f1"
+      "bytes": 2996,
+      "sha256": "2538ec9fee0aebfff461e7a95678d53b64f3b63c691a6f229475d2cc18a8ecad"
     },
     {
       "path": "docs/QUALITY-GATES.md",
@@ -1039,7 +1053,7 @@
       "kind": "Документ",
       "purpose": "Все каталоги, их назначение и прямые количества файлов и подкаталогов.",
       "bytes": 8090,
-      "sha256": "b63b543c7569edf11217be498d5a2d91f6c1e124ae42fd3fcf562e69e60212e5"
+      "sha256": "812ee85831bc1b1bb8989b880f155a45cefd2c9b26705dc4de02bd6397f8f78f"
     },
     {
       "path": "docs/TECHNOLOGIES.md",
@@ -1245,6 +1259,13 @@
       "sha256": "e72070e242ac544b21a3296c4e4faddfba2595adc96c6f4d391d02ba8a12dcdf"
     },
     {
+      "path": "help.html",
+      "kind": "HTML",
+      "purpose": "Открытая пользовательская справка, если включена в состав выпуска.",
+      "bytes": 10752,
+      "sha256": "f29f62650614a75d0139b1b4c91bf89b56e866c8e23dc34ab8dd00b8b8d3aeb3"
+    },
+    {
       "path": "history.php",
       "kind": "PHP",
       "purpose": "Сравнение изменений и восстановление разрешённой исторической версии записи.",
@@ -1276,8 +1297,8 @@
       "path": "login.php",
       "kind": "PHP",
       "purpose": "Совместимый адрес входа и форма авторизации с ограничением попыток.",
-      "bytes": 17750,
-      "sha256": "31b3dfd708361266c192fa8ef1065d90bb3b9be9f17ca9e9a8a012f607982488"
+      "bytes": 17744,
+      "sha256": "009dc82803413742895ea9206b27fb27deda0c630d226121c23e1ce701f018a6"
     },
     {
       "path": "logout.php",
@@ -1333,14 +1354,14 @@
       "kind": "JSON",
       "purpose": "Подписанный перечень защищённых файлов и данных авторства.",
       "bytes": 16975,
-      "sha256": "6da84b1594e74e037da83aa80df68b5fa7c4b0c857c58a3bdd3d0df99e09e989"
+      "sha256": "114c8449d34240bb13f26915c320fe30b98004200a483def8a90921f6c91f5c2"
     },
     {
       "path": "resources/attribution.sig",
       "kind": "Подпись",
       "purpose": "RSA-подпись перечня защищённых файлов.",
       "bytes": 685,
-      "sha256": "bfc7207f2140560cef1313fe064d547ec03d85cfbeeee57d15246e64ed687cca"
+      "sha256": "6e395b2432f5e50bf3cf812a4e70a7d40c79943bd2a75e216527e64da83547bc"
     },
     {
       "path": "resources/attribution.template.json",
@@ -2810,9 +2831,9 @@
     {
       "path": ".",
       "purpose": "Корневые страницы, общая настройка, установка и документы выпуска.",
-      "files_direct": 42,
+      "files_direct": 43,
       "subdirectories_direct": 20,
-      "files_recursive": 395,
+      "files_recursive": 398,
       "subdirectories_recursive": 33
     },
     {
@@ -2842,9 +2863,9 @@
     {
       "path": "assets",
       "purpose": "Локальные стили и браузерные сценарии приложения.",
-      "files_direct": 18,
+      "files_direct": 20,
       "subdirectories_direct": 1,
-      "files_recursive": 39,
+      "files_recursive": 41,
       "subdirectories_recursive": 2
     },
     {

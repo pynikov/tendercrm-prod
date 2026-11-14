@@ -368,12 +368,12 @@
 
 ## 📂 Структура проекта
 
-Репозиторий TenderCRM 0.4.0 содержит **395 файлов** и **33 каталога** без корня. Полный состав приведён в [реестре файлов](docs/REPOSITORY_INVENTORY.json). Рабочие настройки, хранилище, журналы, сессии и установленные зависимости хранятся отдельно.
+Репозиторий TenderCRM 0.4.0 содержит **398 файлов** и **33 каталога** без корня. Полный состав приведён в [реестре файлов](docs/REPOSITORY_INVENTORY.json). Рабочие настройки, хранилище, журналы, сессии и установленные зависимости хранятся отдельно.
 
-<p align="center"><a href="assets/docs/structure.svg"><img src="assets/docs/structure.svg" width="1000" alt="Структура TenderCRM: 395 файлов и 33 каталога"></a></p>
+<p align="center"><a href="assets/docs/structure.svg"><img src="assets/docs/structure.svg" width="1000" alt="Структура TenderCRM: 398 файлов и 33 каталога"></a></p>
 
 <!-- inventory-summary:start -->
-<p><strong>Файлы: 395 · Каталоги: 33.</strong> Корень учтён отдельно. <a href="docs/FILE_CATALOG.md">Назначение каждого файла</a> · <a href="docs/STRUCTURE.md">Все каталоги</a>.</p>
+<p><strong>Файлы: 398 · Каталоги: 33.</strong> Корень учтён отдельно. <a href="docs/FILE_CATALOG.md">Назначение каждого файла</a> · <a href="docs/STRUCTURE.md">Все каталоги</a>.</p>
 <!-- inventory-summary:end -->
 
 В таблице количества **прямые**: файлы и подкаталоги непосредственно внутри указанной папки. В полном реестре также сохранены рекурсивные количества. Корень — отдельная строка, не дополнительный каталог.
@@ -382,11 +382,11 @@
 <summary><strong>📂 33 каталога и корень</strong></summary>
 
 <table width="100%"><thead><tr><th align="left" width="300">Каталог</th><th align="left" width="560">Назначение</th><th align="left" width="80">Файлы напрямую</th><th align="left" width="80">Папки напрямую</th></tr></thead><tbody>
-<tr><td><code>.</code></td><td>Корневые страницы, общая настройка, установка и документы выпуска.</td><td>42</td><td>20</td></tr>
+<tr><td><code>.</code></td><td>Корневые страницы, общая настройка, установка и документы выпуска.</td><td>43</td><td>20</td></tr>
 <tr><td><code>.github/</code></td><td>Автоматические проверки репозитория на GitHub.</td><td>0</td><td>1</td></tr>
 <tr><td><code>.github/workflows/</code></td><td>Сценарии CI: PHP, базы данных, браузер, документация и сборка.</td><td>2</td><td>0</td></tr>
 <tr><td><code>app/</code></td><td>Общие компоненты приложения: доступ, данные, история, установка и представление.</td><td>18</td><td>0</td></tr>
-<tr><td><code>assets/</code></td><td>Локальные стили и браузерные сценарии приложения.</td><td>18</td><td>1</td></tr>
+<tr><td><code>assets/</code></td><td>Локальные стили и браузерные сценарии приложения.</td><td>20</td><td>1</td></tr>
 <tr><td><code>assets/docs/</code></td><td>Векторные схемы и фирменный знак для документации.</td><td>6</td><td>1</td></tr>
 <tr><td><code>assets/docs/technology-logos/</code></td><td>Оригинальные логотипы технологий, лицензия и источники.</td><td>15</td><td>0</td></tr>
 <tr><td><code>bank_guarantees/</code></td><td>Раздел «Банковские гарантии»: реестр, формы, карточка, печать и архивирование.</td><td>8</td><td>0</td></tr>

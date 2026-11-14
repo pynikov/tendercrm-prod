@@ -1,6 +1,6 @@
 # Полный каталог файлов TenderCRM 0.4.0
 
-**Файлы: 395.** Здесь перечислены файлы репозитория, их назначение и тип. Каждый путь приведён один раз; рабочие данные и установленные зависимости в каталог не входят.
+**Файлы: 398.** Здесь перечислены файлы репозитория, их назначение и тип. Каждый путь приведён один раз; рабочие данные и установленные зависимости в каталог не входят.
 
 [Все каталоги](STRUCTURE.md) · [Машинная версия](FILE_CATALOG.json)
 
@@ -30,6 +30,7 @@
 <tr><td><a href="../footer.php"><code>footer.php</code></a></td><td>Общий низ страницы, подключение сценариев и обязательное авторство.</td><td>PHP</td></tr>
 <tr><td><a href="../header.php"><code>header.php</code></a></td><td>Общая шапка, навигация, оформление и контекст текущего раздела.</td><td>PHP</td></tr>
 <tr><td><a href="../health.php"><code>health.php</code></a></td><td>Минимальный безопасный ответ для разрешённой проверки работоспособности.</td><td>PHP</td></tr>
+<tr><td><a href="../help.html"><code>help.html</code></a></td><td>Открытая пользовательская справка, если включена в состав выпуска.</td><td>HTML</td></tr>
 <tr><td><a href="../history.php"><code>history.php</code></a></td><td>Сравнение изменений и восстановление разрешённой исторической версии записи.</td><td>PHP</td></tr>
 <tr><td><a href="../index.php"><code>index.php</code></a></td><td>Главная страница с показателями, сроками, историей и шестью месячными графиками.</td><td>PHP</td></tr>
 <tr><td><a href="../install.php"><code>install.php</code></a></td><td>Браузерный мастер новой пустой установки; после завершения закрывается.</td><td>PHP</td></tr>
@@ -115,6 +116,8 @@
 <tr><td><a href="../assets/docs/technology-logos/python.svg"><code>assets/docs/technology-logos/python.svg</code></a></td><td>Оригинальный векторный логотип Python из Devicon; источник и SHA-256 указаны в SOURCE.json.</td><td>SVG</td></tr>
 <tr><td><a href="../assets/docs/tendercrm-mark.svg"><code>assets/docs/tendercrm-mark.svg</code></a></td><td>Векторный знак продукта: молоток закупок и документ.</td><td>SVG</td></tr>
 <tr><td><a href="../assets/filters.js"><code>assets/filters.js</code></a></td><td>Сворачивает и раскрывает GET-фильтры, показывает применённые условия и сохраняет доступность с клавиатуры.</td><td>JavaScript</td></tr>
+<tr><td><a href="../assets/help.css"><code>assets/help.css</code></a></td><td>Общее адаптивное оформление публичного руководства CRM.</td><td>CSS</td></tr>
+<tr><td><a href="../assets/help.js"><code>assets/help.js</code></a></td><td>Поиск по разделам и навигация публичного руководства CRM.</td><td>JavaScript</td></tr>
 <tr><td><a href="../assets/installer.css"><code>assets/installer.css</code></a></td><td>Единое оформление шагов, форм и итогов браузерной установки.</td><td>CSS</td></tr>
 <tr><td><a href="../assets/installer.js"><code>assets/installer.js</code></a></td><td>Улучшает формы мастера: показывает подходящий вариант пути хранилища и состояние ожидания при отправке.</td><td>JavaScript</td></tr>
 <tr><td><a href="../assets/print.css"><code>assets/print.css</code></a></td><td>Предпросмотр и печать карточек с сохранением всех доступных полей.</td><td>CSS</td></tr>

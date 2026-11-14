@@ -24,6 +24,7 @@ location = /login.php {
 location = /robots.txt { try_files $uri =404; }
 location = /sitemap.xml { try_files $uri =404; }
 location = /INSTALL.html { try_files $uri =404; }
+    location = /help.html { try_files $uri =404; }
 location = /favicon.png { try_files $uri =404; }
 # Non-secret, short-lived control file used by the installer's storage protection check.
 location ~ "^/storage-check-[a-f0-9]{24}\.txt$" { try_files $uri =404; }
