@@ -1277,7 +1277,7 @@
       "kind": "PHP",
       "purpose": "Совместимый адрес входа и форма авторизации с ограничением попыток.",
       "bytes": 17750,
-      "sha256": "c52dd70bcd56ec2ed976b301f139d7f691fcf04aea5eb79fd8f654ac6cd5e1f4"
+      "sha256": "31b3dfd708361266c192fa8ef1065d90bb3b9be9f17ca9e9a8a012f607982488"
     },
     {
       "path": "logout.php",
@@ -1333,14 +1333,14 @@
       "kind": "JSON",
       "purpose": "Подписанный перечень защищённых файлов и данных авторства.",
       "bytes": 16975,
-      "sha256": "c10e63f5f4e394097d8b1c2a94a0d7770fa40dbece84ce697feab88c5cd9c6c7"
+      "sha256": "6da84b1594e74e037da83aa80df68b5fa7c4b0c857c58a3bdd3d0df99e09e989"
     },
     {
       "path": "resources/attribution.sig",
       "kind": "Подпись",
       "purpose": "RSA-подпись перечня защищённых файлов.",
       "bytes": 685,
-      "sha256": "bc51833fab8d26055b2aff1d1e62d5841b5aaadaad42c760a4141dd9f0a14504"
+      "sha256": "bfc7207f2140560cef1313fe064d547ec03d85cfbeeee57d15246e64ed687cca"
     },
     {
       "path": "resources/attribution.template.json",
