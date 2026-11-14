@@ -93,8 +93,8 @@
       "path": "CHANGELOG.md",
       "kind": "Документ",
       "purpose": "Изменения продукта по выпускам.",
-      "bytes": 10448,
-      "sha256": "2c5f443c2e49978ae58915a6399e966197b95d37c907117f166b11576e011486"
+      "bytes": 10710,
+      "sha256": "a7c53e3a7d8991f87f71f71436736779fc1bc1903ea263908a0617c2312d2a00"
     },
     {
       "path": "INSTALL.html",
@@ -499,8 +499,8 @@
       "path": "assets/help.css",
       "kind": "CSS",
       "purpose": "Общее адаптивное оформление публичного руководства CRM.",
-      "bytes": 14194,
-      "sha256": "f2f442840cb347969f310eeb4cc668cc38825bf08e869f7e1ed82d759329c816"
+      "bytes": 7591,
+      "sha256": "b26745056a70ae66b3484da85ee27b71cc405eb843259b30bf9add6cbee26983"
     },
     {
       "path": "assets/help.js",
@@ -1262,8 +1262,8 @@
       "path": "help.html",
       "kind": "HTML",
       "purpose": "Открытая пользовательская справка, если включена в состав выпуска.",
-      "bytes": 10752,
-      "sha256": "f29f62650614a75d0139b1b4c91bf89b56e866c8e23dc34ab8dd00b8b8d3aeb3"
+      "bytes": 43652,
+      "sha256": "93a70441350d46305740004027800369c4d8d1f7d6cb301b733ffe97bd48d005"
     },
     {
       "path": "history.php",
