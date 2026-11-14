@@ -368,12 +368,12 @@
 
 ## 📂 Структура проекта
 
-Репозиторий TenderCRM 0.4.0 содержит **394 файла** и **33 каталога** без корня. Полный состав приведён в [реестре файлов](docs/REPOSITORY_INVENTORY.json). Рабочие настройки, хранилище, журналы, сессии и установленные зависимости хранятся отдельно.
+Репозиторий TenderCRM 0.4.0 содержит **395 файлов** и **33 каталога** без корня. Полный состав приведён в [реестре файлов](docs/REPOSITORY_INVENTORY.json). Рабочие настройки, хранилище, журналы, сессии и установленные зависимости хранятся отдельно.
 
-<p align="center"><a href="assets/docs/structure.svg"><img src="assets/docs/structure.svg" width="1000" alt="Структура TenderCRM: 394 файла и 33 каталога"></a></p>
+<p align="center"><a href="assets/docs/structure.svg"><img src="assets/docs/structure.svg" width="1000" alt="Структура TenderCRM: 395 файлов и 33 каталога"></a></p>
 
 <!-- inventory-summary:start -->
-<p><strong>Файлы: 394 · Каталоги: 33.</strong> Корень учтён отдельно. <a href="docs/FILE_CATALOG.md">Назначение каждого файла</a> · <a href="docs/STRUCTURE.md">Все каталоги</a>.</p>
+<p><strong>Файлы: 395 · Каталоги: 33.</strong> Корень учтён отдельно. <a href="docs/FILE_CATALOG.md">Назначение каждого файла</a> · <a href="docs/STRUCTURE.md">Все каталоги</a>.</p>
 <!-- inventory-summary:end -->
 
 В таблице количества **прямые**: файлы и подкаталоги непосредственно внутри указанной папки. В полном реестре также сохранены рекурсивные количества. Корень — отдельная строка, не дополнительный каталог.
@@ -397,7 +397,7 @@
 <tr><td><code>database/</code></td><td>Начальная структура базы данных без рабочих записей.</td><td>1</td><td>1</td></tr>
 <tr><td><code>database/migrations/</code></td><td>Контролируемое обновление структуры существующей базы.</td><td>1</td><td>0</td></tr>
 <tr><td><code>deploy/</code></td><td>Примеры веб-сервера, PHP-FPM и эксплуатационного монитора.</td><td>8</td><td>0</td></tr>
-<tr><td><code>docs/</code></td><td>Руководства пользователя и сопровождающего, каталоги файлов и устройства приложения.</td><td>28</td><td>1</td></tr>
+<tr><td><code>docs/</code></td><td>Руководства пользователя и сопровождающего, каталоги файлов и устройства приложения.</td><td>29</td><td>1</td></tr>
 <tr><td><code>docs/assets/</code></td><td>Локальные ресурсы документации.</td><td>0</td><td>1</td></tr>
 <tr><td><code>docs/assets/wdsr/</code></td><td>Значки социальных ссылок, источники и лицензия CC0.</td><td>9</td><td>0</td></tr>
 <tr><td><code>executors/</code></td><td>Раздел «Сотрудники»: реестр, формы, карточка, печать и архивирование.</td><td>7</td><td>0</td></tr>
@@ -1317,6 +1317,8 @@
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
+
+[Публичный вход и индексация](docs/PUBLIC_ENTRY.md)
 
 <!-- wdsr-attribution:start -->
 

@@ -1,6 +1,6 @@
 # Полный каталог файлов TenderCRM 0.4.0
 
-**Файлы: 394.** Здесь перечислены файлы репозитория, их назначение и тип. Каждый путь приведён один раз; рабочие данные и установленные зависимости в каталог не входят.
+**Файлы: 395.** Здесь перечислены файлы репозитория, их назначение и тип. Каждый путь приведён один раз; рабочие данные и установленные зависимости в каталог не входят.
 
 [Все каталоги](STRUCTURE.md) · [Машинная версия](FILE_CATALOG.json)
 
@@ -221,6 +221,7 @@
 <tr><td><a href="../docs/INDEX.md"><code>docs/INDEX.md</code></a></td><td>Навигация по полному комплекту документации проекта.</td><td>Документ</td></tr>
 <tr><td><a href="../docs/INSTALL.md"><code>docs/INSTALL.md</code></a></td><td>Пошаговая установка, требования хостинга и безопасное размещение хранилища.</td><td>Документ</td></tr>
 <tr><td><a href="../docs/OPERATIONS.md"><code>docs/OPERATIONS.md</code></a></td><td>Эксплуатация, резервирование, восстановление, обновление и мониторинг.</td><td>Документ</td></tr>
+<tr><td><a href="../docs/PUBLIC_ENTRY.md"><code>docs/PUBLIC_ENTRY.md</code></a></td><td>Руководство «Публичная страница TenderCRM».</td><td>Документ</td></tr>
 <tr><td><a href="../docs/QUALITY-GATES.md"><code>docs/QUALITY-GATES.md</code></a></td><td>Обязательные границы проверок перед выпуском и условия их запуска.</td><td>Документ</td></tr>
 <tr><td><a href="../docs/RELEASE-0.4.0.md"><code>docs/RELEASE-0.4.0.md</code></a></td><td>Изменения, состав, требования и ссылки на установку выпуска 0.4.0.</td><td>Документ</td></tr>
 <tr><td><a href="../docs/REPOSITORY_INVENTORY.json"><code>docs/REPOSITORY_INVENTORY.json</code></a></td><td>Файлы репозитория: пути, размеры, SHA-256 и прямые и рекурсивные количества.</td><td>JSON</td></tr>

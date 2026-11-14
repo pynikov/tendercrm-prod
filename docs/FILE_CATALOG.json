@@ -1,8 +1,8 @@
 {
   "version": "0.4.0",
-  "source_branch": null,
+  "source_branch": "main",
   "count_scope": "Файлы репозитория, включаемые в архив исходников; рабочие данные, установленные зависимости и секреты исключены.",
-  "files_count": 394,
+  "files_count": 395,
   "files": [
     {
       "path": ".env.example",
@@ -663,6 +663,11 @@
       "path": "docs/OPERATIONS.md",
       "kind": "Документ",
       "purpose": "Эксплуатация, резервирование, восстановление, обновление и мониторинг."
+    },
+    {
+      "path": "docs/PUBLIC_ENTRY.md",
+      "kind": "Документ",
+      "purpose": "Руководство «Публичная страница TenderCRM»."
     },
     {
       "path": "docs/QUALITY-GATES.md",

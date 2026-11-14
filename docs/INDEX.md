@@ -41,3 +41,5 @@
 </table>
 
 [README](../README.md) · [История](../CHANGELOG.md) · [Лицензия](../LICENSE) · [NOTICE](../NOTICE)
+
+[Публичная страница: оформление и индексация](PUBLIC_ENTRY.md)
