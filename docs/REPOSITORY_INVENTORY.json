@@ -37,9 +37,16 @@
     "docs/REPOSITORY_INVENTORY.json",
     "RELEASE-MANIFEST.json"
   ],
-  "files_count": 398,
-  "directories_count": 33,
+  "files_count": 405,
+  "directories_count": 34,
   "files": [
+    {
+      "path": ".editorconfig",
+      "kind": "Настройка / документ",
+      "purpose": "Единые кодировка, окончания строк и пробелы.",
+      "bytes": 161,
+      "sha256": "ac6bcfd3002fddd5886be1df49658cb4ebcbb528d9758ca1dd8de14dfbd30cb5"
+    },
     {
       "path": ".env.example",
       "kind": "Настройка / документ",
@@ -67,6 +74,13 @@
       "purpose": "Проверка ссылок, каталогов, Nginx, подписи и воспроизводимости архивов.",
       "bytes": 2281,
       "sha256": "4dc373b50a621b0c6293c6b9ebac5aabe2cab7a8c8b79b39c9f9e05774c03600"
+    },
+    {
+      "path": ".github/workflows/publication.yml",
+      "kind": "CI / YAML",
+      "purpose": "Проверка всей доступной истории и публикуемых файлов на секреты.",
+      "bytes": 1268,
+      "sha256": "925d6d5115c942b1b0350f0d706af53e8927171e86f7c68b87f5d820d9572e5a"
     },
     {
       "path": ".gitignore",
@@ -121,8 +135,8 @@
       "path": "README.md",
       "kind": "Документ",
       "purpose": "Обзор продукта, ссылки на установку, разделы, схемы и галерею экранов.",
-      "bytes": 142777,
-      "sha256": "227e49bb53b83ea3e9781ea40a2b8698867f1f092845402a76261ad9eda5870f"
+      "bytes": 142950,
+      "sha256": "00cc0d8c902e7bc869d430c9314ffceeace4cd04da0c2770e064fcce036ba839"
     },
     {
       "path": "RELEASE-MANIFEST.json",
@@ -366,8 +380,8 @@
       "path": "assets/docs/structure.svg",
       "kind": "SVG",
       "purpose": "Графическая карта всех корневых каталогов с рекурсивными количествами.",
-      "bytes": 8497,
-      "sha256": "b87499f276d7936027c9d6cd1d044b003fb103f74820f027c97775616472d3a9"
+      "bytes": 8865,
+      "sha256": "1a960f883c346c1849b83e8625d1ca25319b630771efbe953b99641a997ff536"
     },
     {
       "path": "assets/docs/technologies.svg",
@@ -625,15 +639,15 @@
       "path": "bin/build-release.py",
       "kind": "Python",
       "purpose": "Собирает отдельные source/hosting ZIP, проверяет подпись, состав и SHA-256.",
-      "bytes": 16191,
-      "sha256": "2bc1497a16509b302e8f9035ff6f7edbe73a4c086a471ce711d7dbd3fb1a6560"
+      "bytes": 16230,
+      "sha256": "b171ca9fcd34127e37ef83160e8e6327a070747cbf178206ade99d800779f294"
     },
     {
       "path": "bin/docs-inventory.py",
       "kind": "Python",
       "purpose": "Создаёт точные каталоги файлов и папок, русские описания и схему структуры.",
-      "bytes": 41617,
-      "sha256": "cfd60f09a3004e4e5dad38aa25fdf6f6b890f99a44c08030256a516b747f1526"
+      "bytes": 43156,
+      "sha256": "540c6d561d7d947dab3e26622a512f2df25543272dd3b2006dfbefdef1f4ac8b"
     },
     {
       "path": "bin/install.php",
@@ -940,15 +954,15 @@
       "path": "docs/FILE_CATALOG.json",
       "kind": "JSON",
       "purpose": "Машинная версия полного каталога путей и русских описаний файлов.",
-      "bytes": 97763,
-      "sha256": "733f3876128d2c3790bdc1b8bd929a255ef54706e99f256008db5ba0c51aa61f"
+      "bytes": 99339,
+      "sha256": "fb4d2d2ce2824d54b797031222fd9fdd36bab1543622378a475c7d99eb3eb229"
     },
     {
       "path": "docs/FILE_CATALOG.md",
       "kind": "Документ",
       "purpose": "Полный русскоязычный каталог поставляемых файлов со ссылками и описаниями назначения.",
-      "bytes": 113317,
-      "sha256": "858b08db00da4aeed088bf2af20cc85b8ae15d404c1ea4aef624768719b88d88"
+      "bytes": 115286,
+      "sha256": "d0893615c9458a3098e4f0d05b4540d74249da25c6726f17e46a5a47c6218064"
     },
     {
       "path": "docs/HOSTING-README.md",
@@ -1052,8 +1066,8 @@
       "path": "docs/STRUCTURE.md",
       "kind": "Документ",
       "purpose": "Все каталоги, их назначение и прямые количества файлов и подкаталогов.",
-      "bytes": 8090,
-      "sha256": "812ee85831bc1b1bb8989b880f155a45cefd2c9b26705dc4de02bd6397f8f78f"
+      "bytes": 8263,
+      "sha256": "8e30df3e2f40f62e5fda3b0fd1dd9b6c1eb26fb8b01deeecc703e222025e8c3d"
     },
     {
       "path": "docs/TECHNOLOGIES.md",
@@ -2785,6 +2799,20 @@
       "sha256": "c280a3420d7797efac4b4e7bc99e6630cd79110ebfeece1011c583b3167dfa5a"
     },
     {
+      "path": "tools/check_publication.py",
+      "kind": "Python",
+      "purpose": "Проверка Gitleaks с подтверждением публичных хешей вместо исключения каталогов.",
+      "bytes": 5266,
+      "sha256": "e5988189f7c4de8863e581677b648b2ab7ece93733e9aee355c8490f249d3391"
+    },
+    {
+      "path": "tools/security_public_values.json",
+      "kind": "JSON",
+      "purpose": "Проверенные открытые отпечатки и идентификаторы; данные авторизации отсутствуют.",
+      "bytes": 1253,
+      "sha256": "d056eb7df942709092fac113a1bbd54f994cfec39c3d6568c37050b4ae25ec69"
+    },
+    {
       "path": "users/add.php",
       "kind": "PHP",
       "purpose": "Явное создание аккаунта и назначение отдельных прав администратором.",
@@ -2831,25 +2859,25 @@
     {
       "path": ".",
       "purpose": "Корневые страницы, общая настройка, установка и документы выпуска.",
-      "files_direct": 43,
-      "subdirectories_direct": 20,
-      "files_recursive": 398,
-      "subdirectories_recursive": 33
+      "files_direct": 45,
+      "subdirectories_direct": 21,
+      "files_recursive": 405,
+      "subdirectories_recursive": 34
     },
     {
       "path": ".github",
       "purpose": "Автоматические проверки репозитория на GitHub.",
       "files_direct": 0,
       "subdirectories_direct": 1,
-      "files_recursive": 2,
+      "files_recursive": 4,
       "subdirectories_recursive": 1
     },
     {
       "path": ".github/workflows",
       "purpose": "Сценарии CI: PHP, базы данных, браузер, документация и сборка.",
-      "files_direct": 2,
+      "files_direct": 4,
       "subdirectories_direct": 0,
-      "files_recursive": 2,
+      "files_recursive": 4,
       "subdirectories_recursive": 0
     },
     {
@@ -3090,6 +3118,14 @@
       "files_direct": 16,
       "subdirectories_direct": 0,
       "files_recursive": 16,
+      "subdirectories_recursive": 0
+    },
+    {
+      "path": "tools",
+      "purpose": "Инструменты контроля оформления и безопасной публикации.",
+      "files_direct": 3,
+      "subdirectories_direct": 0,
+      "files_recursive": 3,
       "subdirectories_recursive": 0
     },
     {

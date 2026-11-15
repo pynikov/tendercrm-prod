@@ -368,23 +368,23 @@
 
 ## 📂 Структура проекта
 
-Репозиторий TenderCRM 0.4.0 содержит **398 файлов** и **33 каталога** без корня. Полный состав приведён в [реестре файлов](docs/REPOSITORY_INVENTORY.json). Рабочие настройки, хранилище, журналы, сессии и установленные зависимости хранятся отдельно.
+Репозиторий TenderCRM 0.4.0 содержит **405 файлов** и **34 каталога** без корня. Полный состав приведён в [реестре файлов](docs/REPOSITORY_INVENTORY.json). Рабочие настройки, хранилище, журналы, сессии и установленные зависимости хранятся отдельно.
 
-<p align="center"><a href="assets/docs/structure.svg"><img src="assets/docs/structure.svg" width="1000" alt="Структура TenderCRM: 398 файлов и 33 каталога"></a></p>
+<p align="center"><a href="assets/docs/structure.svg"><img src="assets/docs/structure.svg" width="1000" alt="Структура TenderCRM: 405 файлов и 34 каталога"></a></p>
 
 <!-- inventory-summary:start -->
-<p><strong>Файлы: 398 · Каталоги: 33.</strong> Корень учтён отдельно. <a href="docs/FILE_CATALOG.md">Назначение каждого файла</a> · <a href="docs/STRUCTURE.md">Все каталоги</a>.</p>
+<p><strong>Файлы: 405 · Каталоги: 34.</strong> Корень учтён отдельно. <a href="docs/FILE_CATALOG.md">Назначение каждого файла</a> · <a href="docs/STRUCTURE.md">Все каталоги</a>.</p>
 <!-- inventory-summary:end -->
 
 В таблице количества **прямые**: файлы и подкаталоги непосредственно внутри указанной папки. В полном реестре также сохранены рекурсивные количества. Корень — отдельная строка, не дополнительный каталог.
 
 <details>
-<summary><strong>📂 33 каталога и корень</strong></summary>
+<summary><strong>📂 34 каталога и корень</strong></summary>
 
 <table width="100%"><thead><tr><th align="left" width="300">Каталог</th><th align="left" width="560">Назначение</th><th align="left" width="80">Файлы напрямую</th><th align="left" width="80">Папки напрямую</th></tr></thead><tbody>
-<tr><td><code>.</code></td><td>Корневые страницы, общая настройка, установка и документы выпуска.</td><td>43</td><td>20</td></tr>
+<tr><td><code>.</code></td><td>Корневые страницы, общая настройка, установка и документы выпуска.</td><td>45</td><td>21</td></tr>
 <tr><td><code>.github/</code></td><td>Автоматические проверки репозитория на GitHub.</td><td>0</td><td>1</td></tr>
-<tr><td><code>.github/workflows/</code></td><td>Сценарии CI: PHP, базы данных, браузер, документация и сборка.</td><td>2</td><td>0</td></tr>
+<tr><td><code>.github/workflows/</code></td><td>Сценарии CI: PHP, базы данных, браузер, документация и сборка.</td><td>4</td><td>0</td></tr>
 <tr><td><code>app/</code></td><td>Общие компоненты приложения: доступ, данные, история, установка и представление.</td><td>18</td><td>0</td></tr>
 <tr><td><code>assets/</code></td><td>Локальные стили и браузерные сценарии приложения.</td><td>20</td><td>1</td></tr>
 <tr><td><code>assets/docs/</code></td><td>Векторные схемы и фирменный знак для документации.</td><td>6</td><td>1</td></tr>
@@ -415,6 +415,7 @@
 <tr><td><code>themes/</code></td><td>Два варианта оформления рабочих страниц.</td><td>0</td><td>2</td></tr>
 <tr><td><code>themes/default/</code></td><td>Классическая тема: стили общих страниц и отдельных реестров.</td><td>16</td><td>0</td></tr>
 <tr><td><code>themes/minimal/</code></td><td>Минимальная тема: стили общих страниц и отдельных реестров.</td><td>16</td><td>0</td></tr>
+<tr><td><code>tools/</code></td><td>Инструменты контроля оформления и безопасной публикации.</td><td>3</td><td>0</td></tr>
 <tr><td><code>users/</code></td><td>Формы и операции управления учётными записями.</td><td>4</td><td>0</td></tr>
 </tbody></table>
 

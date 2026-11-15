@@ -206,6 +206,9 @@ def component_purposes(root):
     return result
 
 def directory_purpose(path):
+    if path=='tools':return 'Инструменты контроля оформления и безопасной публикации.'
+    if path=='tools':return 'Инструменты контроля оформления и безопасной публикации.'
+    if path=='tools':return 'Инструменты контроля оформления и безопасной публикации.'
     if path=='docs/assets':return 'Локальные ресурсы документации.'
     if path=='docs/assets/wdsr':return 'Значки социальных ссылок, источники и лицензия CC0.'
     if path in DIRECTORIES:return DIRECTORIES[path]
@@ -217,6 +220,8 @@ def directory_purpose(path):
     raise RuntimeError('Не описано назначение каталога: '+path)
 
 def file_purpose(root,name,components):
+    additional={'.editorconfig': 'Единые кодировка, окончания строк и пробелы.',  '.github/workflows/publication.yml': 'Проверка всей доступной истории и публикуемых файлов на секреты.',  'tools/check_publication.py': 'Проверка Gitleaks с подтверждением публичных хешей вместо исключения каталогов.',  'tools/security_public_values.json': 'Проверенные открытые отпечатки и идентификаторы; данные авторизации отсутствуют.'}
+    if name in additional:return additional[name]
     path=Path(name);parts=path.parts
     if name.startswith('docs/assets/wdsr/'):
         return 'Лицензия CC0 значков.' if name.endswith('.txt') else ('Источники значков социальных сетей.' if name.endswith('.json') else 'Значок социальной сети '+path.stem+'.')

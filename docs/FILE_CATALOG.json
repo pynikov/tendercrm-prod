@@ -2,8 +2,13 @@
   "version": "0.4.0",
   "source_branch": "main",
   "count_scope": "Файлы репозитория, включаемые в архив исходников; рабочие данные, установленные зависимости и секреты исключены.",
-  "files_count": 398,
+  "files_count": 405,
   "files": [
+    {
+      "path": ".editorconfig",
+      "kind": "Настройка / документ",
+      "purpose": "Единые кодировка, окончания строк и пробелы."
+    },
     {
       "path": ".env.example",
       "kind": "Настройка / документ",
@@ -23,6 +28,11 @@
       "path": ".github/workflows/documentation.yml",
       "kind": "CI / YAML",
       "purpose": "Проверка ссылок, каталогов, Nginx, подписи и воспроизводимости архивов."
+    },
+    {
+      "path": ".github/workflows/publication.yml",
+      "kind": "CI / YAML",
+      "purpose": "Проверка всей доступной истории и публикуемых файлов на секреты."
     },
     {
       "path": ".gitignore",
@@ -1963,6 +1973,16 @@
       "path": "themes/minimal/theme_info.json",
       "kind": "JSON",
       "purpose": "Название, версия и описание темы «Минимальная»."
+    },
+    {
+      "path": "tools/check_publication.py",
+      "kind": "Python",
+      "purpose": "Проверка Gitleaks с подтверждением публичных хешей вместо исключения каталогов."
+    },
+    {
+      "path": "tools/security_public_values.json",
+      "kind": "JSON",
+      "purpose": "Проверенные открытые отпечатки и идентификаторы; данные авторизации отсутствуют."
     },
     {
       "path": "users/add.php",

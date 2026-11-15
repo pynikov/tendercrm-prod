@@ -16,7 +16,7 @@ import sys
 import zipfile
 
 ROOT_FILES = {
-    '.env.example', '.gitattributes', '.gitignore', '.htaccess', '.user.ini',
+    '.editorconfig', '.env.example', '.gitattributes', '.gitignore', '.htaccess', '.user.ini',
     'LICENSE', 'NOTICE', 'README.md', 'SECURITY.md', 'CHANGELOG.md', 'VERSION',
     'INSTALL.html', 'help.html', 'THIRD_PARTY_NOTICES.md', 'robots.txt', 'sitemap.xml',
     'favicon.png', 'package.json', 'package-lock.json', 'playwright.config.js',
@@ -28,7 +28,7 @@ ROOT_FILES = {
 }
 MODULES = {'tenders', 'customers', 'executors', 'responsible_persons', 'contracts',
            'bank_guarantees', 'commercial_offers', 'users', 'settings'}
-SOURCE_DIRS = MODULES | {'.github', 'app', 'assets', 'bin', 'database', 'deploy',
+SOURCE_DIRS = MODULES | {'tools', '.github', 'app', 'assets', 'bin', 'database', 'deploy',
                          'docs', 'resources', 'screenshots', 'tests', 'themes'}
 SKIP_DIRS = {'.git', '.idea', '.vscode', '__pycache__', 'node_modules', 'vendor',
              'test-results', 'playwright-report', 'outputs', 'dist', 'build',
