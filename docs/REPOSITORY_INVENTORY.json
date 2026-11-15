@@ -44,8 +44,8 @@
       "path": ".editorconfig",
       "kind": "Настройка / документ",
       "purpose": "Единые кодировка, окончания строк и пробелы.",
-      "bytes": 161,
-      "sha256": "ac6bcfd3002fddd5886be1df49658cb4ebcbb528d9758ca1dd8de14dfbd30cb5"
+      "bytes": 151,
+      "sha256": "fbb87bedc2547f38f12c655e34a4b44f568aa0e5e40d77b14d75bb5a1079a347"
     },
     {
       "path": ".env.example",
@@ -135,8 +135,8 @@
       "path": "README.md",
       "kind": "Документ",
       "purpose": "Обзор продукта, ссылки на установку, разделы, схемы и галерею экранов.",
-      "bytes": 142950,
-      "sha256": "00cc0d8c902e7bc869d430c9314ffceeace4cd04da0c2770e064fcce036ba839"
+      "bytes": 143705,
+      "sha256": "f732adea1ec7a5be1a478219d07659b5e11b09f54579b9de901084832e48b7f6"
     },
     {
       "path": "RELEASE-MANIFEST.json",
@@ -646,8 +646,8 @@
       "path": "bin/docs-inventory.py",
       "kind": "Python",
       "purpose": "Создаёт точные каталоги файлов и папок, русские описания и схему структуры.",
-      "bytes": 43156,
-      "sha256": "540c6d561d7d947dab3e26622a512f2df25543272dd3b2006dfbefdef1f4ac8b"
+      "bytes": 43430,
+      "sha256": "ef8f832c153672037284a4c69a27446ffbf25611114eaaf98293f5422901bbe0"
     },
     {
       "path": "bin/install.php",

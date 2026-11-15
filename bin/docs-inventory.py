@@ -209,6 +209,9 @@ def directory_purpose(path):
     if path=='tools':return 'Инструменты контроля оформления и безопасной публикации.'
     if path=='tools':return 'Инструменты контроля оформления и безопасной публикации.'
     if path=='tools':return 'Инструменты контроля оформления и безопасной публикации.'
+    if path=='tools':return 'Инструменты контроля оформления и безопасной публикации.'
+    if path=='tools':return 'Инструменты контроля оформления и безопасной публикации.'
+    if path=='tools':return 'Инструменты контроля оформления и безопасной публикации.'
     if path=='docs/assets':return 'Локальные ресурсы документации.'
     if path=='docs/assets/wdsr':return 'Значки социальных ссылок, источники и лицензия CC0.'
     if path in DIRECTORIES:return DIRECTORIES[path]
