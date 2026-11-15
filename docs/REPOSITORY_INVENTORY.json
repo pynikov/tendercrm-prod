@@ -37,8 +37,8 @@
     "docs/REPOSITORY_INVENTORY.json",
     "RELEASE-MANIFEST.json"
   ],
-  "files_count": 405,
-  "directories_count": 34,
+  "files_count": 421,
+  "directories_count": 35,
   "files": [
     {
       "path": ".editorconfig",
@@ -135,8 +135,8 @@
       "path": "README.md",
       "kind": "Документ",
       "purpose": "Обзор продукта, ссылки на установку, разделы, схемы и галерею экранов.",
-      "bytes": 143705,
-      "sha256": "f732adea1ec7a5be1a478219d07659b5e11b09f54579b9de901084832e48b7f6"
+      "bytes": 143994,
+      "sha256": "8dd2cb677c5a6bae692d7e0c803a0bec75d6088882cf2b2cb608c9c3ffb653b1"
     },
     {
       "path": "RELEASE-MANIFEST.json",
@@ -381,7 +381,7 @@
       "kind": "SVG",
       "purpose": "Графическая карта всех корневых каталогов с рекурсивными количествами.",
       "bytes": 8865,
-      "sha256": "1a960f883c346c1849b83e8625d1ca25319b630771efbe953b99641a997ff536"
+      "sha256": "b1da33545de044f9e92bdf1a88c1856b9da8c4cca301e850bfcd92bef6930813"
     },
     {
       "path": "assets/docs/technologies.svg",
@@ -646,8 +646,8 @@
       "path": "bin/docs-inventory.py",
       "kind": "Python",
       "purpose": "Создаёт точные каталоги файлов и папок, русские описания и схему структуры.",
-      "bytes": 43430,
-      "sha256": "ef8f832c153672037284a4c69a27446ffbf25611114eaaf98293f5422901bbe0"
+      "bytes": 44032,
+      "sha256": "97c5a51010f7dd531ba5b735db37dbc7862e69c8be7765f9031ebca477928a56"
     },
     {
       "path": "bin/install.php",
@@ -954,15 +954,15 @@
       "path": "docs/FILE_CATALOG.json",
       "kind": "JSON",
       "purpose": "Машинная версия полного каталога путей и русских описаний файлов.",
-      "bytes": 99339,
-      "sha256": "fb4d2d2ce2824d54b797031222fd9fdd36bab1543622378a475c7d99eb3eb229"
+      "bytes": 103291,
+      "sha256": "6a0599fbf66e479f8b418b82ca840f6374a2d998ca37cd557aa412318603437f"
     },
     {
       "path": "docs/FILE_CATALOG.md",
       "kind": "Документ",
       "purpose": "Полный русскоязычный каталог поставляемых файлов со ссылками и описаниями назначения.",
-      "bytes": 115286,
-      "sha256": "d0893615c9458a3098e4f0d05b4540d74249da25c6726f17e46a5a47c6218064"
+      "bytes": 119590,
+      "sha256": "7c84db138a373399b615f5b1d88b21f1fad40780a062ba89299d0c1f94013170"
     },
     {
       "path": "docs/HOSTING-README.md",
@@ -1066,8 +1066,8 @@
       "path": "docs/STRUCTURE.md",
       "kind": "Документ",
       "purpose": "Все каталоги, их назначение и прямые количества файлов и подкаталогов.",
-      "bytes": 8263,
-      "sha256": "8e30df3e2f40f62e5fda3b0fd1dd9b6c1eb26fb8b01deeecc703e222025e8c3d"
+      "bytes": 8422,
+      "sha256": "fff9088daabcf9f43c0dc9dcaae26225bd3c67d15861d2d434e609d21e34d04f"
     },
     {
       "path": "docs/TECHNOLOGIES.md",
@@ -1103,6 +1103,118 @@
       "purpose": "Последовательные сценарии семи реестров, связей, документов, истории и настроек.",
       "bytes": 25718,
       "sha256": "3e3ff5f2624c9278cf387b3f29fbc51a64d2313a8bcd2d7ae69108ae4ac1d20b"
+    },
+    {
+      "path": "docs/assets/menu/01.svg",
+      "kind": "SVG",
+      "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
+      "bytes": 475,
+      "sha256": "57b41603cbefeb38f59abac4c3d1a28e11d84718b31611f59e6e89de1c416bb6"
+    },
+    {
+      "path": "docs/assets/menu/02.svg",
+      "kind": "SVG",
+      "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
+      "bytes": 537,
+      "sha256": "7ab05917cb1757023b64db56d1d7419ea830457ced382eaa11fd37176865f48e"
+    },
+    {
+      "path": "docs/assets/menu/03.svg",
+      "kind": "SVG",
+      "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
+      "bytes": 505,
+      "sha256": "66e99fdcbe58041081f544a4ee3956188f45c1f88903043ad2cd93f9b71d58cc"
+    },
+    {
+      "path": "docs/assets/menu/04.svg",
+      "kind": "SVG",
+      "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
+      "bytes": 555,
+      "sha256": "06b97a76527b65e28cadb7092d968bd7b94e125570f8f3da94be41a799a6c85a"
+    },
+    {
+      "path": "docs/assets/menu/05.svg",
+      "kind": "SVG",
+      "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
+      "bytes": 537,
+      "sha256": "6a09a1f6a2919cbc535bcd8b33d995949219cc15a0843d365548b0eb5f776e90"
+    },
+    {
+      "path": "docs/assets/menu/06.svg",
+      "kind": "SVG",
+      "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
+      "bytes": 499,
+      "sha256": "9dcb1957f289011e957809aa5ed8e6ae9e2db4e204a50ed2ff1b9d442ce124b7"
+    },
+    {
+      "path": "docs/assets/menu/07.svg",
+      "kind": "SVG",
+      "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
+      "bytes": 555,
+      "sha256": "44f640cc144cda4da37a416462e5ad2e9a1e3a5442da1ca7c7195ecebad4dd64"
+    },
+    {
+      "path": "docs/assets/menu/08.svg",
+      "kind": "SVG",
+      "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
+      "bytes": 493,
+      "sha256": "a3147294d1ecc3a38cff96338ba9e3a8514653beaad8e817aa6ed5137a54e2a3"
+    },
+    {
+      "path": "docs/assets/menu/09.svg",
+      "kind": "SVG",
+      "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
+      "bytes": 573,
+      "sha256": "c873a3607105cf54893a16f54784949a6faf991684604951167c1fc2700c2899"
+    },
+    {
+      "path": "docs/assets/menu/10.svg",
+      "kind": "SVG",
+      "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
+      "bytes": 555,
+      "sha256": "263071b54884c1b08d3afb200dfcfac25edb948be9efd175eeebfc5b9e3a5183"
+    },
+    {
+      "path": "docs/assets/menu/11.svg",
+      "kind": "SVG",
+      "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
+      "bytes": 505,
+      "sha256": "67ea43cac58abcd795fc3f3cf406786b0b4e8f2ae536df0181c0eba8260044dc"
+    },
+    {
+      "path": "docs/assets/menu/12.svg",
+      "kind": "SVG",
+      "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
+      "bytes": 505,
+      "sha256": "baa6a20953587913ae1087a8bbaf8313145a4e830d093b51ce9e386240b39abf"
+    },
+    {
+      "path": "docs/assets/menu/13.svg",
+      "kind": "SVG",
+      "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
+      "bytes": 487,
+      "sha256": "94e3100a2381a0af5b79666e214118a32b022ec0826f78b9bbec8d0cc9d436e5"
+    },
+    {
+      "path": "docs/assets/menu/14.svg",
+      "kind": "SVG",
+      "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
+      "bytes": 543,
+      "sha256": "02e991773728199b14f6aba416e399b5f0606c4472ac1bab0f6261f01054fedf"
+    },
+    {
+      "path": "docs/assets/menu/15.svg",
+      "kind": "SVG",
+      "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
+      "bytes": 549,
+      "sha256": "1576a5d2492f87e817f4e1910e3f53acfdf4f595f9f9b4747387f4e936341395"
+    },
+    {
+      "path": "docs/assets/menu/16.svg",
+      "kind": "SVG",
+      "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
+      "bytes": 537,
+      "sha256": "e3bffafbc4e01ab6006c160fd0a1be7adf646690000c3d35c50573a8e0ae8c21"
     },
     {
       "path": "docs/assets/wdsr/LICENSE-CC0.txt",
@@ -2861,8 +2973,8 @@
       "purpose": "Корневые страницы, общая настройка, установка и документы выпуска.",
       "files_direct": 45,
       "subdirectories_direct": 21,
-      "files_recursive": 405,
-      "subdirectories_recursive": 34
+      "files_recursive": 421,
+      "subdirectories_recursive": 35
     },
     {
       "path": ".github",
@@ -2981,16 +3093,24 @@
       "purpose": "Руководства пользователя и сопровождающего, каталоги файлов и устройства приложения.",
       "files_direct": 29,
       "subdirectories_direct": 1,
-      "files_recursive": 38,
-      "subdirectories_recursive": 2
+      "files_recursive": 54,
+      "subdirectories_recursive": 3
     },
     {
       "path": "docs/assets",
       "purpose": "Локальные ресурсы документации.",
       "files_direct": 0,
-      "subdirectories_direct": 1,
-      "files_recursive": 9,
-      "subdirectories_recursive": 1
+      "subdirectories_direct": 2,
+      "files_recursive": 25,
+      "subdirectories_recursive": 2
+    },
+    {
+      "path": "docs/assets/menu",
+      "purpose": "Локальные кнопки единого меню разделов README.",
+      "files_direct": 16,
+      "subdirectories_direct": 0,
+      "files_recursive": 16,
+      "subdirectories_recursive": 0
     },
     {
       "path": "docs/assets/wdsr",

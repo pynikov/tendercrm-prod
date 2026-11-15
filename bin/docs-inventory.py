@@ -207,6 +207,8 @@ def component_purposes(root):
 
 def directory_purpose(path):
     if path=='tools':return 'Инструменты контроля оформления и безопасной публикации.'
+    if path=='docs/assets/menu':return 'Локальные кнопки единого меню разделов README.'
+    if path=='tools':return 'Инструменты контроля оформления и безопасной публикации.'
     if path=='tools':return 'Инструменты контроля оформления и безопасной публикации.'
     if path=='tools':return 'Инструменты контроля оформления и безопасной публикации.'
     if path=='tools':return 'Инструменты контроля оформления и безопасной публикации.'
@@ -223,6 +225,7 @@ def directory_purpose(path):
     raise RuntimeError('Не описано назначение каталога: '+path)
 
 def file_purpose(root,name,components):
+    if name.startswith('docs/assets/menu/'):return 'Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.'
     additional={'.editorconfig': 'Единые кодировка, окончания строк и пробелы.',  '.github/workflows/publication.yml': 'Проверка всей доступной истории и публикуемых файлов на секреты.',  'tools/check_publication.py': 'Проверка Gitleaks с подтверждением публичных хешей вместо исключения каталогов.',  'tools/security_public_values.json': 'Проверенные открытые отпечатки и идентификаторы; данные авторизации отсутствуют.'}
     if name in additional:return additional[name]
     path=Path(name);parts=path.parts

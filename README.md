@@ -368,18 +368,18 @@
 
 ## 📂 Структура проекта
 
-Репозиторий TenderCRM 0.4.0 содержит **405 файлов** и **34 каталога** без корня. Полный состав приведён в [реестре файлов](docs/REPOSITORY_INVENTORY.json). Рабочие настройки, хранилище, журналы, сессии и установленные зависимости хранятся отдельно.
+Репозиторий TenderCRM 0.4.0 содержит **421 файл** и **35 каталогов** без корня. Полный состав приведён в [реестре файлов](docs/REPOSITORY_INVENTORY.json). Рабочие настройки, хранилище, журналы, сессии и установленные зависимости хранятся отдельно.
 
-<p align="center"><a href="assets/docs/structure.svg"><img src="assets/docs/structure.svg" width="1000" alt="Структура TenderCRM: 405 файлов и 34 каталога"></a></p>
+<p align="center"><a href="assets/docs/structure.svg"><img src="assets/docs/structure.svg" width="1000" alt="Структура TenderCRM: 421 файл и 35 каталогов"></a></p>
 
 <!-- inventory-summary:start -->
-<p><strong>Файлы: 405 · Каталоги: 34.</strong> Корень учтён отдельно. <a href="docs/FILE_CATALOG.md">Назначение каждого файла</a> · <a href="docs/STRUCTURE.md">Все каталоги</a>.</p>
+<p><strong>Файлы: 421 · Каталоги: 35.</strong> Корень учтён отдельно. <a href="docs/FILE_CATALOG.md">Назначение каждого файла</a> · <a href="docs/STRUCTURE.md">Все каталоги</a>.</p>
 <!-- inventory-summary:end -->
 
 В таблице количества **прямые**: файлы и подкаталоги непосредственно внутри указанной папки. В полном реестре также сохранены рекурсивные количества. Корень — отдельная строка, не дополнительный каталог.
 
 <details>
-<summary><strong>📂 34 каталога и корень</strong></summary>
+<summary><strong>📂 35 каталогов и корень</strong></summary>
 
 <table width="100%"><thead><tr><th align="left" width="300">Каталог</th><th align="left" width="560">Назначение</th><th align="left" width="80">Файлы напрямую</th><th align="left" width="80">Папки напрямую</th></tr></thead><tbody>
 <tr><td><code>.</code></td><td>Корневые страницы, общая настройка, установка и документы выпуска.</td><td>45</td><td>21</td></tr>
@@ -398,7 +398,8 @@
 <tr><td><code>database/migrations/</code></td><td>Контролируемое обновление структуры существующей базы.</td><td>1</td><td>0</td></tr>
 <tr><td><code>deploy/</code></td><td>Примеры веб-сервера, PHP-FPM и эксплуатационного монитора.</td><td>8</td><td>0</td></tr>
 <tr><td><code>docs/</code></td><td>Руководства пользователя и сопровождающего, каталоги файлов и устройства приложения.</td><td>29</td><td>1</td></tr>
-<tr><td><code>docs/assets/</code></td><td>Локальные ресурсы документации.</td><td>0</td><td>1</td></tr>
+<tr><td><code>docs/assets/</code></td><td>Локальные ресурсы документации.</td><td>0</td><td>2</td></tr>
+<tr><td><code>docs/assets/menu/</code></td><td>Локальные кнопки единого меню разделов README.</td><td>16</td><td>0</td></tr>
 <tr><td><code>docs/assets/wdsr/</code></td><td>Значки социальных ссылок, источники и лицензия CC0.</td><td>9</td><td>0</td></tr>
 <tr><td><code>executors/</code></td><td>Раздел «Сотрудники»: реестр, формы, карточка, печать и архивирование.</td><td>7</td><td>0</td></tr>
 <tr><td><code>resources/</code></td><td>Открытый ключ и данные проверки подписи приложения.</td><td>4</td><td>0</td></tr>
