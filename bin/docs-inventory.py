@@ -208,6 +208,8 @@ def component_purposes(root):
 def directory_purpose(path):
     if path=='tools':return 'Инструменты контроля оформления и безопасной публикации.'
     if path=='tools':return 'Инструменты контроля оформления и безопасной публикации.'
+    if path=='tools':return 'Инструменты контроля оформления и безопасной публикации.'
+    if path=='tools':return 'Инструменты контроля оформления и безопасной публикации.'
     if path=='docs/assets/menu':return 'Локальные кнопки единого меню разделов README.'
     if path=='tools':return 'Инструменты контроля оформления и безопасной публикации.'
     if path=='tools':return 'Инструменты контроля оформления и безопасной публикации.'
