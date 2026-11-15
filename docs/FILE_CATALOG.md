@@ -1,6 +1,6 @@
 # Полный каталог файлов TenderCRM 0.4.0
 
-**Файлы: 421.** Здесь перечислены файлы репозитория, их назначение и тип. Каждый путь приведён один раз; рабочие данные и установленные зависимости в каталог не входят.
+**Файлы: 437.** Здесь перечислены файлы репозитория, их назначение и тип. Каждый путь приведён один раз; рабочие данные и установленные зависимости в каталог не входят.
 
 [Все каталоги](STRUCTURE.md) · [Машинная версия](FILE_CATALOG.json)
 
@@ -244,21 +244,37 @@
 <tr><td><a href="../docs/UI_MAP.md"><code>docs/UI_MAP.md</code></a></td><td>Карта пользовательских экранов, форм, карточек и действий.</td><td>Документ</td></tr>
 <tr><td><a href="../docs/UI_SCREENS.json"><code>docs/UI_SCREENS.json</code></a></td><td>Машинный перечень физических экранов и дополнительных состояний интерфейса.</td><td>JSON</td></tr>
 <tr><td><a href="../docs/WORKFLOWS.md"><code>docs/WORKFLOWS.md</code></a></td><td>Последовательные сценарии семи реестров, связей, документов, истории и настроек.</td><td>Документ</td></tr>
+<tr><td><a href="../docs/assets/menu/01-mobile.svg"><code>docs/assets/menu/01-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/01.svg"><code>docs/assets/menu/01.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/02-mobile.svg"><code>docs/assets/menu/02-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/02.svg"><code>docs/assets/menu/02.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/03-mobile.svg"><code>docs/assets/menu/03-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/03.svg"><code>docs/assets/menu/03.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/04-mobile.svg"><code>docs/assets/menu/04-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/04.svg"><code>docs/assets/menu/04.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/05-mobile.svg"><code>docs/assets/menu/05-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/05.svg"><code>docs/assets/menu/05.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/06-mobile.svg"><code>docs/assets/menu/06-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/06.svg"><code>docs/assets/menu/06.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/07-mobile.svg"><code>docs/assets/menu/07-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/07.svg"><code>docs/assets/menu/07.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/08-mobile.svg"><code>docs/assets/menu/08-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/08.svg"><code>docs/assets/menu/08.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/09-mobile.svg"><code>docs/assets/menu/09-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/09.svg"><code>docs/assets/menu/09.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/10-mobile.svg"><code>docs/assets/menu/10-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/10.svg"><code>docs/assets/menu/10.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/11-mobile.svg"><code>docs/assets/menu/11-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/11.svg"><code>docs/assets/menu/11.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/12-mobile.svg"><code>docs/assets/menu/12-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/12.svg"><code>docs/assets/menu/12.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/13-mobile.svg"><code>docs/assets/menu/13-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/13.svg"><code>docs/assets/menu/13.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/14-mobile.svg"><code>docs/assets/menu/14-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/14.svg"><code>docs/assets/menu/14.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/15-mobile.svg"><code>docs/assets/menu/15-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/15.svg"><code>docs/assets/menu/15.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/16-mobile.svg"><code>docs/assets/menu/16-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/16.svg"><code>docs/assets/menu/16.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/wdsr/LICENSE-CC0.txt"><code>docs/assets/wdsr/LICENSE-CC0.txt</code></a></td><td>Лицензия CC0 значков.</td><td>Настройка / документ</td></tr>
 <tr><td><a href="../docs/assets/wdsr/SOURCES.json"><code>docs/assets/wdsr/SOURCES.json</code></a></td><td>Источники значков социальных сетей.</td><td>JSON</td></tr>
