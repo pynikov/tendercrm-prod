@@ -135,8 +135,8 @@
       "path": "README.md",
       "kind": "Документ",
       "purpose": "Обзор продукта, ссылки на установку, разделы, схемы и галерею экранов.",
-      "bytes": 143994,
-      "sha256": "8dd2cb677c5a6bae692d7e0c803a0bec75d6088882cf2b2cb608c9c3ffb653b1"
+      "bytes": 144314,
+      "sha256": "5306b736d1c913493488b33cb8edd99a1a6400e92550e2217c82a3fec2046305"
     },
     {
       "path": "RELEASE-MANIFEST.json",
@@ -646,8 +646,8 @@
       "path": "bin/docs-inventory.py",
       "kind": "Python",
       "purpose": "Создаёт точные каталоги файлов и папок, русские описания и схему структуры.",
-      "bytes": 44032,
-      "sha256": "97c5a51010f7dd531ba5b735db37dbc7862e69c8be7765f9031ebca477928a56"
+      "bytes": 44169,
+      "sha256": "4eda02ad2364ca8e877af628146f1f7afde92e4c076f0c278e6c589db55e8fe3"
     },
     {
       "path": "bin/install.php",
@@ -1108,113 +1108,113 @@
       "path": "docs/assets/menu/01.svg",
       "kind": "SVG",
       "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
-      "bytes": 475,
-      "sha256": "57b41603cbefeb38f59abac4c3d1a28e11d84718b31611f59e6e89de1c416bb6"
+      "bytes": 315,
+      "sha256": "22e0ba6803c9b3727a54b686db999502f130c28f2e5bbbcbf05dac74247be000"
     },
     {
       "path": "docs/assets/menu/02.svg",
       "kind": "SVG",
       "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
-      "bytes": 537,
-      "sha256": "7ab05917cb1757023b64db56d1d7419ea830457ced382eaa11fd37176865f48e"
+      "bytes": 333,
+      "sha256": "fa9a46e7353c45752efd24a8084e8eb935fc415334da69ad5b9581c3b73aa9aa"
     },
     {
       "path": "docs/assets/menu/03.svg",
       "kind": "SVG",
       "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
-      "bytes": 505,
-      "sha256": "66e99fdcbe58041081f544a4ee3956188f45c1f88903043ad2cd93f9b71d58cc"
+      "bytes": 333,
+      "sha256": "3a13c731b71628d82893ff919b60a4c7ff1c3c1d716560eb4d2859813d395f81"
     },
     {
       "path": "docs/assets/menu/04.svg",
       "kind": "SVG",
       "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
-      "bytes": 555,
-      "sha256": "06b97a76527b65e28cadb7092d968bd7b94e125570f8f3da94be41a799a6c85a"
+      "bytes": 342,
+      "sha256": "8d89feb8aa3efa0c40271db10ff9472cb7c9776be9302506108d0288083455e0"
     },
     {
       "path": "docs/assets/menu/05.svg",
       "kind": "SVG",
       "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
-      "bytes": 537,
-      "sha256": "6a09a1f6a2919cbc535bcd8b33d995949219cc15a0843d365548b0eb5f776e90"
+      "bytes": 333,
+      "sha256": "4c99ccf4a5816ee34a96fa33dd9bca7f90a45ce9aef8d9bb142ab15caa10108a"
     },
     {
       "path": "docs/assets/menu/06.svg",
       "kind": "SVG",
       "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
-      "bytes": 499,
-      "sha256": "9dcb1957f289011e957809aa5ed8e6ae9e2db4e204a50ed2ff1b9d442ce124b7"
+      "bytes": 327,
+      "sha256": "5cd62c72244563516bdd857481f7b3bfec2f3dc9d01a03ba7d7c889546369777"
     },
     {
       "path": "docs/assets/menu/07.svg",
       "kind": "SVG",
       "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
-      "bytes": 555,
-      "sha256": "44f640cc144cda4da37a416462e5ad2e9a1e3a5442da1ca7c7195ecebad4dd64"
+      "bytes": 342,
+      "sha256": "7c7b99f80730cd043aac7e15c3d2b817d488d5d54c04bf7ee8f11353820a71b6"
     },
     {
       "path": "docs/assets/menu/08.svg",
       "kind": "SVG",
       "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
-      "bytes": 493,
-      "sha256": "a3147294d1ecc3a38cff96338ba9e3a8514653beaad8e817aa6ed5137a54e2a3"
+      "bytes": 324,
+      "sha256": "37361bfc7bbed4ee7dbff7d7ee9d5c93696e1823630dfefbada8d75a7923a526"
     },
     {
       "path": "docs/assets/menu/09.svg",
       "kind": "SVG",
       "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
-      "bytes": 573,
-      "sha256": "c873a3607105cf54893a16f54784949a6faf991684604951167c1fc2700c2899"
+      "bytes": 351,
+      "sha256": "42bb48bf8b5fd1def7f9b8952e5d520071f5e039ddf20a85879e661c16f8632e"
     },
     {
       "path": "docs/assets/menu/10.svg",
       "kind": "SVG",
       "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
-      "bytes": 555,
-      "sha256": "263071b54884c1b08d3afb200dfcfac25edb948be9efd175eeebfc5b9e3a5183"
+      "bytes": 342,
+      "sha256": "cfd93da9900b3d2adf7c33ac63376f50e5fefe420cc123bc8740d6ce104e4ef5"
     },
     {
       "path": "docs/assets/menu/11.svg",
       "kind": "SVG",
       "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
-      "bytes": 505,
-      "sha256": "67ea43cac58abcd795fc3f3cf406786b0b4e8f2ae536df0181c0eba8260044dc"
+      "bytes": 330,
+      "sha256": "0fe790d4f38f953d4aadac3be90f56eccc2bb51407c31417f04654a6878585ee"
     },
     {
       "path": "docs/assets/menu/12.svg",
       "kind": "SVG",
       "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
-      "bytes": 505,
-      "sha256": "baa6a20953587913ae1087a8bbaf8313145a4e830d093b51ce9e386240b39abf"
+      "bytes": 330,
+      "sha256": "540f3e6cd25cc5cc240362295dc9716cc4f4c61c55b5ed9e04920a930d6f9500"
     },
     {
       "path": "docs/assets/menu/13.svg",
       "kind": "SVG",
       "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
-      "bytes": 487,
-      "sha256": "94e3100a2381a0af5b79666e214118a32b022ec0826f78b9bbec8d0cc9d436e5"
+      "bytes": 321,
+      "sha256": "9ccbe269bf2949c7de0e07dad2330019e6a959e265b75a99fa1502db5f895a34"
     },
     {
       "path": "docs/assets/menu/14.svg",
       "kind": "SVG",
       "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
-      "bytes": 543,
-      "sha256": "02e991773728199b14f6aba416e399b5f0606c4472ac1bab0f6261f01054fedf"
+      "bytes": 336,
+      "sha256": "43e8825a71fc8b49df9e34c2e7d2b4693a48f84d2397158e28d196a74c4b3094"
     },
     {
       "path": "docs/assets/menu/15.svg",
       "kind": "SVG",
       "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
-      "bytes": 549,
-      "sha256": "1576a5d2492f87e817f4e1910e3f53acfdf4f595f9f9b4747387f4e936341395"
+      "bytes": 339,
+      "sha256": "e431ec613a53daabb572eec0b58f7fc809fd123b0809e353545125c3755f4e07"
     },
     {
       "path": "docs/assets/menu/16.svg",
       "kind": "SVG",
       "purpose": "Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.",
-      "bytes": 537,
-      "sha256": "e3bffafbc4e01ab6006c160fd0a1be7adf646690000c3d35c50573a8e0ae8c21"
+      "bytes": 333,
+      "sha256": "0727210f749fd236215deecbe243c8fc0fd0a23ad0850e80defd48c21e4cdbbb"
     },
     {
       "path": "docs/assets/wdsr/LICENSE-CC0.txt",
