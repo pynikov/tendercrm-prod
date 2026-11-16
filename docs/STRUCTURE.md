@@ -4,7 +4,7 @@
 
 <p><strong>Файлы: 434 · Каталоги: 35 · Строки с корнем: 36.</strong></p>
 
-Версия 0.4.0.
+Версия 0.4.0 · Ветка `main`.
 
 [Назначение каждого файла](FILE_CATALOG.md) · [Полный машинный реестр](REPOSITORY_INVENTORY.json) · [К README](../README.md#structure)
 

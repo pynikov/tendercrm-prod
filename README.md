@@ -1,29 +1,44 @@
 <p align="center"><img src="assets/docs/tendercrm-mark.svg" width="112" alt="TenderCRM — молоток закупок"></p>
-
 <h1 align="center">TenderCRM</h1>
-
-<p align="center"><strong>Закупки · Заказчики · Предложения · Договоры · Гарантии</strong></p>
-
-<p align="center"><strong>Версия 0.4.0</strong> &nbsp; · &nbsp; Веб-приложение для команды закупок</p>
-
-<p align="center"><a href="https://tendercrm.wdsr.ru/"><strong>🚀 Открыть демонстрацию</strong></a> &nbsp; · &nbsp; <a href="https://github.com/pynikov/tendercrm-prod/releases/latest"><strong>📦 Скачать установщик</strong></a> &nbsp; · &nbsp; <a href="https://tendercrm.wdsr.ru/instruction.php"><strong>📖 Руководство по CRM</strong></a></p>
+<p align="center">Помогает командам закупок вести предложения, договоры и гарантии по каждой сделке.</p>
+<p align="center"><strong>Веб-приложение для команды закупок · Версия 0.4.0</strong></p>
+<p align="center"><a href="https://github.com/pynikov/tendercrm-prod/releases/latest"><strong>📦 Скачать</strong></a> &nbsp;·&nbsp; <a href="https://tendercrm.wdsr.ru/"><strong>🔑 Демонстрация</strong></a> &nbsp;·&nbsp; <a href="#install"><strong>🛠️ Установка</strong></a> &nbsp;·&nbsp; <a href="docs/INDEX.md"><strong>📚 Документация</strong></a></p>
 
 <a id="sections"></a>
 
 ### Разделы
 
 <table align="center" width="100%">
-<tr><td align="center" width="250"><a href="#overview"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/01-mobile.svg"><img src="docs/assets/menu/01.svg" width="160" alt="📌 Обзор"></picture></a></td><td align="center" width="250"><a href="#demo"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/02-mobile.svg"><img src="docs/assets/menu/02.svg" width="160" alt="🔑 Демо и пароли"></picture></a></td><td align="center" width="250"><a href="#installation"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/03-mobile.svg"><img src="docs/assets/menu/03.svg" width="160" alt="🛠️ Установка"></picture></a></td><td align="center" width="250"><a href="#screens"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/04-mobile.svg"><img src="docs/assets/menu/04.svg" width="160" alt="💻 Основные экраны"></picture></a></td></tr>
-<tr><td align="center" width="250"><a href="#architecture"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/05-mobile.svg"><img src="docs/assets/menu/05.svg" width="160" alt="🧭 Архитектура"></picture></a></td><td align="center" width="250"><a href="#structure"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/06-mobile.svg"><img src="docs/assets/menu/06.svg" width="160" alt="📂 Структура"></picture></a></td><td align="center" width="250"><a href="#public"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/07-mobile.svg"><img src="docs/assets/menu/07.svg" width="160" alt="🌐 Публичная часть"></picture></a></td><td align="center" width="250"><a href="#workspaces"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/08-mobile.svg"><img src="docs/assets/menu/08.svg" width="160" alt="👥 Кабинеты"></picture></a></td></tr>
-<tr><td align="center" width="250"><a href="#administration"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/09-mobile.svg"><img src="docs/assets/menu/09.svg" width="160" alt="🔐 Администрирование"></picture></a></td><td align="center" width="250"><a href="#backend"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/10-mobile.svg"><img src="docs/assets/menu/10.svg" width="160" alt="🔧 Серверная часть"></picture></a></td><td align="center" width="250"><a href="#technologies"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/11-mobile.svg"><img src="docs/assets/menu/11.svg" width="160" alt="🧰 Технологии"></picture></a></td><td align="center" width="250"><a href="#database"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/12-mobile.svg"><img src="docs/assets/menu/12.svg" width="160" alt="💾 База данных"></picture></a></td></tr>
-<tr><td align="center" width="250"><a href="#history"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/13-mobile.svg"><img src="docs/assets/menu/13.svg" width="160" alt="🕘 История"></picture></a></td><td align="center" width="250"><a href="docs/INDEX.md"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/14-mobile.svg"><img src="docs/assets/menu/14.svg" width="160" alt="📚 Документация"></picture></a></td><td align="center" width="250"><a href="https://github.com/pynikov/tendercrm-prod/releases/latest"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/15-mobile.svg"><img src="docs/assets/menu/15.svg" width="160" alt="📦 Скачать версию"></picture></a></td><td align="center" width="250"><a href="https://tendercrm.wdsr.ru/"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/16-mobile.svg"><img src="docs/assets/menu/16.svg" width="160" alt="🚀 Открыть демо"></picture></a></td></tr>
+<tr>
+<td align="center" width="25%"><a href="#overview"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/01-mobile.svg"><img src="docs/assets/menu/01.svg" width="160" alt="📌 Обзор"></picture></a></td>
+<td align="center" width="25%"><a href="#demo"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/02-mobile.svg"><img src="docs/assets/menu/02.svg" width="160" alt="🔑 Демо"></picture></a></td>
+<td align="center" width="25%"><a href="#install"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/03-mobile.svg"><img src="docs/assets/menu/03.svg" width="160" alt="🛠️ Установка"></picture></a></td>
+<td align="center" width="25%"><a href="#screens"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/04-mobile.svg"><img src="docs/assets/menu/04.svg" width="160" alt="💻 Экраны"></picture></a></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#architecture"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/05-mobile.svg"><img src="docs/assets/menu/05.svg" width="160" alt="🧭 Архитектура"></picture></a></td>
+<td align="center" width="25%"><a href="#structure"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/06-mobile.svg"><img src="docs/assets/menu/06.svg" width="160" alt="📂 Структура"></picture></a></td>
+<td align="center" width="25%"><a href="#public"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/07-mobile.svg"><img src="docs/assets/menu/07.svg" width="160" alt="🌐 Публичная часть"></picture></a></td>
+<td align="center" width="25%"><a href="#accounts"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/08-mobile.svg"><img src="docs/assets/menu/08.svg" width="160" alt="👥 Кабинеты"></picture></a></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#admin"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/09-mobile.svg"><img src="docs/assets/menu/09.svg" width="160" alt="🔐 Управление"></picture></a></td>
+<td align="center" width="25%"><a href="#components"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/10-mobile.svg"><img src="docs/assets/menu/10.svg" width="160" alt="🔧 Компоненты"></picture></a></td>
+<td align="center" width="25%"><a href="#stack"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/11-mobile.svg"><img src="docs/assets/menu/11.svg" width="160" alt="🧰 Технологии"></picture></a></td>
+<td align="center" width="25%"><a href="#data"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/12-mobile.svg"><img src="docs/assets/menu/12.svg" width="160" alt="💾 Данные"></picture></a></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#history"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/13-mobile.svg"><img src="docs/assets/menu/13.svg" width="160" alt="🕘 История"></picture></a></td>
+<td align="center" width="25%"><a href="#docs"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/14-mobile.svg"><img src="docs/assets/menu/14.svg" width="160" alt="📚 Документация"></picture></a></td>
+</tr>
 </table>
 
 ---
 
 <a id="overview"></a>
+<a id="-описание-приложения"></a>
 
-## 📌 Описание приложения
+## 📌 Обзор
 
 **TenderCRM** — система для ручного ведения закупок, заказчиков и связанных сделок. Команда хранит сведения о процедурах, предложениях, договорах и гарантиях, прикладывает документы и видит историю изменений в одном рабочем пространстве.
 
@@ -72,8 +87,9 @@
 ---
 
 <a id="demo"></a>
+<a id="-демонстрация-и-доступы"></a>
 
-## 🔑 Демонстрация и доступы
+## 🔑 Демонстрация
 
 Откройте [демонстрационную платформу](https://tendercrm.wdsr.ru/) и выберите готовое рабочее место. Для ручного входа используйте таблицу. Все указанные ниже логины и пароли предназначены **только для отдельной публичной демонстрации**.
 
@@ -108,12 +124,13 @@
 
 Собственная учебная установка **позволяет изменения**. Выбранные вами логин и пароль администратора сохраняются; три дополнительных ролевых аккаунта получают разные случайные пароли, показанные один раз. Общий пароль публичной демонстрации в такую установку не переносится. Для рабочей базы выберите «Чистая система». [Подробнее о демонстрации](docs/DEMO.md).
 
-
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
 
+<a id="install"></a>
 <a id="installation"></a>
+<a id="-установка"></a>
 
 ## 🛠️ Установка
 
@@ -181,12 +198,12 @@
 
 Полные исходники, тесты и документация находятся в **TenderCRM-0.4.0-source.zip**. [Подробная инструкция и CLI-вариант](docs/INSTALL.md) · [Руководство по CRM](https://tendercrm.wdsr.ru/instruction.php) · [Требования безопасности](SECURITY.md).
 
-
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
 
 <a id="screens"></a>
+<a id="-основные-экраны"></a>
 
 ## 💻 Основные экраны
 
@@ -309,8 +326,9 @@
 ---
 
 <a id="architecture"></a>
+<a id="-архитектура-комплекса"></a>
 
-## 🧭 Архитектура комплекса
+## 🧭 Архитектура
 
 <p align="center"><a href="assets/docs/platform.svg"><img src="assets/docs/platform.svg" width="1000" alt="Архитектура TenderCRM: роли, рабочие разделы, данные и документы"></a></p>
 
@@ -365,15 +383,16 @@
 ---
 
 <a id="structure"></a>
+<a id="-структура-проекта"></a>
 
 ## 📂 Структура проекта
 
-Репозиторий TenderCRM 0.4.0 содержит **437 файлов** и **35 каталогов** без корня. Полный состав приведён в [реестре файлов](docs/REPOSITORY_INVENTORY.json). Рабочие настройки, хранилище, журналы, сессии и установленные зависимости хранятся отдельно.
+Репозиторий TenderCRM 0.4.0 содержит **434 файла** и **35 каталогов** без корня. Полный состав приведён в [реестре файлов](docs/REPOSITORY_INVENTORY.json). Рабочие настройки, хранилище, журналы, сессии и установленные зависимости хранятся отдельно.
 
-<p align="center"><a href="assets/docs/structure.svg"><img src="assets/docs/structure.svg" width="1000" alt="Структура TenderCRM: 437 файлов и 35 каталогов"></a></p>
+<p align="center"><a href="assets/docs/structure.svg"><img src="assets/docs/structure.svg" width="1000" alt="Структура TenderCRM: 434 файла и 35 каталогов"></a></p>
 
 <!-- inventory-summary:start -->
-<p><strong>Файлы: 437 · Каталоги: 35.</strong> Корень учтён отдельно. <a href="docs/FILE_CATALOG.md">Назначение каждого файла</a> · <a href="docs/STRUCTURE.md">Все каталоги</a>.</p>
+<p><strong>Файлы: 434 · Каталоги: 35.</strong> Корень учтён отдельно. <a href="docs/FILE_CATALOG.md">Назначение каждого файла</a> · <a href="docs/STRUCTURE.md">Все каталоги</a>.</p>
 <!-- inventory-summary:end -->
 
 В таблице количества **прямые**: файлы и подкаталоги непосредственно внутри указанной папки. В полном реестре также сохранены рекурсивные количества. Корень — отдельная строка, не дополнительный каталог.
@@ -382,9 +401,9 @@
 <summary><strong>📂 35 каталогов и корень</strong></summary>
 
 <table width="100%"><thead><tr><th align="left" width="300">Каталог</th><th align="left" width="560">Назначение</th><th align="left" width="80">Файлы напрямую</th><th align="left" width="80">Папки напрямую</th></tr></thead><tbody>
-<tr><td><code>.</code></td><td>Корневые страницы, общая настройка, установка и документы выпуска.</td><td>45</td><td>21</td></tr>
+<tr><td><code>.</code></td><td>Корневые страницы, общая настройка, установка и документы выпуска.</td><td>44</td><td>21</td></tr>
 <tr><td><code>.github/</code></td><td>Автоматические проверки репозитория на GitHub.</td><td>0</td><td>1</td></tr>
-<tr><td><code>.github/workflows/</code></td><td>Сценарии CI: PHP, базы данных, браузер, документация и сборка.</td><td>4</td><td>0</td></tr>
+<tr><td><code>.github/workflows/</code></td><td>Сценарии CI: PHP, базы данных, браузер, документация и сборка.</td><td>3</td><td>0</td></tr>
 <tr><td><code>app/</code></td><td>Общие компоненты приложения: доступ, данные, история, установка и представление.</td><td>18</td><td>0</td></tr>
 <tr><td><code>assets/</code></td><td>Локальные стили и браузерные сценарии приложения.</td><td>20</td><td>1</td></tr>
 <tr><td><code>assets/docs/</code></td><td>Векторные схемы и фирменный знак для документации.</td><td>6</td><td>1</td></tr>
@@ -416,7 +435,7 @@
 <tr><td><code>themes/</code></td><td>Два варианта оформления рабочих страниц.</td><td>0</td><td>2</td></tr>
 <tr><td><code>themes/default/</code></td><td>Классическая тема: стили общих страниц и отдельных реестров.</td><td>16</td><td>0</td></tr>
 <tr><td><code>themes/minimal/</code></td><td>Минимальная тема: стили общих страниц и отдельных реестров.</td><td>16</td><td>0</td></tr>
-<tr><td><code>tools/</code></td><td>Инструменты контроля оформления и безопасной публикации.</td><td>3</td><td>0</td></tr>
+<tr><td><code>tools/</code></td><td>Инструменты контроля оформления и безопасной публикации.</td><td>2</td><td>0</td></tr>
 <tr><td><code>users/</code></td><td>Формы и операции управления учётными записями.</td><td>4</td><td>0</td></tr>
 </tbody></table>
 
@@ -429,6 +448,7 @@
 ---
 
 <a id="public"></a>
+<a id="-публичная-часть"></a>
 
 ## 🌐 Публичная часть
 
@@ -496,9 +516,11 @@
 
 ---
 
+<a id="accounts"></a>
 <a id="workspaces"></a>
+<a id="-кабинеты-и-рабочие-разделы"></a>
 
-## 👥 Кабинеты и рабочие разделы
+## 👥 Кабинеты пользователей
 
 Администратор и руководитель работают с бизнес-разделами; пользователь видит только назначенные ему права. Ограничение относится к разделу, а не к отдельной «своей» записи. Карточка сотрудника и аккаунт для входа управляются отдельно.
 
@@ -721,9 +743,11 @@
 
 ---
 
+<a id="admin"></a>
 <a id="administration"></a>
+<a id="-административный-раздел"></a>
 
-## 🔐 Административный раздел
+## 🔐 Администрирование
 
 Настройки доступны только администратору. Руководитель и пользователь не получают административный доступ через известный URL. Режим чтения и публичная демонстрация сохраняют возможность изучить формы, но сервер отклоняет изменения.
 
@@ -908,9 +932,11 @@
 
 ---
 
+<a id="components"></a>
 <a id="backend"></a>
+<a id="-серверная-часть"></a>
 
-## 🔧 Серверная часть
+## 🔧 Компоненты
 
 <table width="100%">
 <thead><tr><th align="left" width="250">Компонент</th><th align="left" width="450">Запуск</th><th align="left" width="300">Результат</th></tr></thead>
@@ -1170,9 +1196,11 @@
 
 ---
 
+<a id="stack"></a>
 <a id="technologies"></a>
+<a id="-технологии-разработки"></a>
 
-## 🧰 Технологии разработки
+## 🧰 Технологии
 
 <p align="center"><a href="assets/docs/technologies.svg"><img src="assets/docs/technologies.svg" width="1000" alt="13 локальных логотипов технологий TenderCRM"></a></p>
 
@@ -1226,9 +1254,11 @@
 
 ---
 
+<a id="data"></a>
 <a id="database"></a>
+<a id="-er-диаграмма-проекта"></a>
 
-## 💾 ER-диаграмма проекта
+## 💾 Данные и хранение
 
 <p align="center"><a href="assets/docs/er.svg"><img src="assets/docs/er.svg" width="1000" alt="Основные связи TenderCRM; полный каталог содержит 16 таблиц"></a></p>
 
@@ -1268,6 +1298,7 @@
 ---
 
 <a id="history"></a>
+<a id="-история-изменений"></a>
 
 ## 🕘 История изменений
 
@@ -1316,7 +1347,7 @@
 
 Программа поставляется по [WDSR Attribution License](LICENSE) с обязательным сохранением видимых сведений разработчика. [NOTICE](NOTICE) сохраняет полный первоначальный текст MIT. [Атрибуция](docs/ATTRIBUTION.md) · [Безопасность](SECURITY.md) · [Индекс документации](docs/INDEX.md).
 
-<p align="right"><a href="#sections">↑ К разделам</a></p>
+
 
 ---
 
@@ -1350,3 +1381,15 @@
 <p align="center"><a href="NOTICE">Сведения о правообладателе</a></p>
 
 <!-- wdsr-attribution:end -->
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
+
+---
+
+<a id="docs"></a>
+
+## 📚 Документация
+
+[Оглавление руководств](docs/INDEX.md) · [Руководство по работе с CRM](https://tendercrm.wdsr.ru/instruction.php)
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>

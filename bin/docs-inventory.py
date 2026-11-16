@@ -279,7 +279,7 @@ def number_label(count,one,few,many):
     return str(count)+' '+form
 
 def readme_structure(text,count,directories,table):
-    anchor=re.search(r'<a (?:name|id)="structure"></a>',text)
+    anchor=re.search(r'^## 📂 Структура проекта$',text,re.M)
     if not anchor:raise RuntimeError('Раздел структуры README не найден')
     following=re.search(r'<a (?:name|id)="[^"]+"></a>',text[anchor.end():])
     end=anchor.end()+following.start() if following else len(text)
