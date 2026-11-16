@@ -19,17 +19,17 @@
 <th align="left" width="260">Оригинал</th>
 </tr></thead>
 <tbody>
-<tr><td>Главная</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/dashboard-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Главная на телефоне</td><td>Администратор</td><td>390 px</td><td><a href="../screenshots/0.4.0/application/dashboard-390.png">Оригинал PNG</a></td></tr>
-<tr><td>Тендеры</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/tenders-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Заказчики</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/customers-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Сотрудники</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/employees-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Ответственные</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/contacts-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Договоры</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/contracts-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Банковские гарантии</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/guarantees-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Коммерческие предложения</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/offers-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Создание тендера</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/tender-create-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Справочники</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/dictionaries-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Главная</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/dashboard-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Главная на телефоне</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">390 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/dashboard-390.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Тендеры</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/tenders-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Зака&shy;зчики</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/customers-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Сотру&shy;дники</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/employees-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Отве&shy;тстве&shy;нные</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/contacts-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Договоры</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/contracts-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Банко&shy;вские гарантии</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/guarantees-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Комме&shy;рческие предло&shy;жения</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/offers-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Создание тендера</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/tender-create-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Справо&shy;чники</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/dictionaries-1440.png">Оригинал PNG</a></td></tr>
 </tbody>
 </table>
 
@@ -46,15 +46,15 @@
 <th align="left" width="260">Оригинал</th>
 </tr></thead>
 <tbody>
-<tr><td>Тендеры · Создание</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/catalog/tenders-create-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Тендеры · Создание</td><td>Администратор</td><td>390 px</td><td><a href="../screenshots/0.4.0/application/catalog/tenders-create-390.png">Оригинал PNG</a></td></tr>
-<tr><td>Заказчики · Создание</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/catalog/customers-create-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Заказчики · Создание</td><td>Администратор</td><td>390 px</td><td><a href="../screenshots/0.4.0/application/catalog/customers-create-390.png">Оригинал PNG</a></td></tr>
-<tr><td>Сотрудники · Создание</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/catalog/executors-create-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Ответственные · Создание</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/catalog/responsible_persons-create-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Договоры · Создание</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/catalog/contracts-create-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Банковские гарантии · Создание</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/catalog/bank_guarantees-create-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Коммерческие предложения · Создание</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/catalog/commercial_offers-create-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Тендеры · Создание</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/tenders-create-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Тендеры · Создание</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">390 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/tenders-create-390.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Зака&shy;зчики · Создание</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/customers-create-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Зака&shy;зчики · Создание</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">390 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/customers-create-390.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Сотру&shy;дники · Создание</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/executors-create-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Отве&shy;тстве&shy;нные · Создание</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/responsible_persons-create-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Договоры · Создание</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/contracts-create-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Банко&shy;вские гарантии · Создание</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/bank_guarantees-create-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Комме&shy;рческие предло&shy;жения · Создание</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/commercial_offers-create-1440.png">Оригинал PNG</a></td></tr>
 </tbody>
 </table>
 
@@ -71,15 +71,15 @@
 <th align="left" width="260">Оригинал</th>
 </tr></thead>
 <tbody>
-<tr><td>Тендеры · Карточка</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/catalog/tenders-card-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Тендеры · Карточка</td><td>Администратор</td><td>390 px</td><td><a href="../screenshots/0.4.0/application/catalog/tenders-card-390.png">Оригинал PNG</a></td></tr>
-<tr><td>Заказчики · Карточка</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/catalog/customers-card-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Заказчики · Карточка</td><td>Администратор</td><td>390 px</td><td><a href="../screenshots/0.4.0/application/catalog/customers-card-390.png">Оригинал PNG</a></td></tr>
-<tr><td>Сотрудники · Карточка</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/catalog/executors-card-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Ответственные · Карточка</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/catalog/responsible_persons-card-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Договоры · Карточка</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/catalog/contracts-card-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Банковские гарантии · Карточка</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/catalog/bank_guarantees-card-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Коммерческие предложения · Карточка</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/catalog/commercial_offers-card-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Тендеры · Карточка</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/tenders-card-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Тендеры · Карточка</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">390 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/tenders-card-390.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Зака&shy;зчики · Карточка</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/customers-card-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Зака&shy;зчики · Карточка</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">390 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/customers-card-390.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Сотру&shy;дники · Карточка</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/executors-card-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Отве&shy;тстве&shy;нные · Карточка</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/responsible_persons-card-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Договоры · Карточка</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/contracts-card-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Банко&shy;вские гарантии · Карточка</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/bank_guarantees-card-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Комме&shy;рческие предло&shy;жения · Карточка</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/commercial_offers-card-1440.png">Оригинал PNG</a></td></tr>
 </tbody>
 </table>
 
@@ -96,13 +96,13 @@
 <th align="left" width="260">Оригинал</th>
 </tr></thead>
 <tbody>
-<tr><td>Тендеры · Печать</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/catalog/tenders-print-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Заказчики · Печать</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/catalog/customers-print-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Сотрудники · Печать</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/catalog/executors-print-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Ответственные · Печать</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/catalog/responsible_persons-print-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Договоры · Печать</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/catalog/contracts-print-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Банковские гарантии · Печать</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/catalog/bank_guarantees-print-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Коммерческие предложения · Печать</td><td>Администратор</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/catalog/commercial_offers-print-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Тендеры · Печать</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/tenders-print-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Зака&shy;зчики · Печать</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/customers-print-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Сотру&shy;дники · Печать</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/executors-print-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Отве&shy;тстве&shy;нные · Печать</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/responsible_persons-print-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Договоры · Печать</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/contracts-print-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Банко&shy;вские гарантии · Печать</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/bank_guarantees-print-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Комме&shy;рческие предло&shy;жения · Печать</td><td align="left" valign="top">Админи&shy;стратор</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/commercial_offers-print-1440.png">Оригинал PNG</a></td></tr>
 </tbody>
 </table>
 
@@ -119,10 +119,10 @@
 <th align="left" width="260">Оригинал</th>
 </tr></thead>
 <tbody>
-<tr><td>Вход</td><td>Гость</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/catalog/login-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Вход</td><td>Гость</td><td>390 px</td><td><a href="../screenshots/0.4.0/application/catalog/login-390.png">Оригинал PNG</a></td></tr>
-<tr><td>Главная · руководитель</td><td>Руководитель</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/catalog/dashboard-manager-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Главная · пользователь</td><td>Пользователь</td><td>1440 px</td><td><a href="../screenshots/0.4.0/application/catalog/dashboard-user-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Вход</td><td align="left" valign="top">Гость</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/login-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Вход</td><td align="left" valign="top">Гость</td><td align="left" valign="top">390 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/login-390.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Главная · руково&shy;дитель</td><td align="left" valign="top">Руково&shy;дитель</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/dashboard-manager-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Главная · пользо&shy;ватель</td><td align="left" valign="top">Пользо&shy;ватель</td><td align="left" valign="top">1440 px</td><td align="left" valign="top"><a href="../screenshots/0.4.0/application/catalog/dashboard-user-1440.png">Оригинал PNG</a></td></tr>
 </tbody>
 </table>
 
@@ -147,18 +147,18 @@
 <th align="left" width="260">Оригинал</th>
 </tr></thead>
 <tbody>
-<tr><td>Начало</td><td>1440 px</td><td>Реальный интерфейс мастера</td><td><a href="../screenshots/0.4.0/installer/installer-welcome-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Начало</td><td>390 px</td><td>Реальный интерфейс мастера</td><td><a href="../screenshots/0.4.0/installer/installer-welcome-390.png">Оригинал PNG</a></td></tr>
-<tr><td>Проверка</td><td>1440 px</td><td>Реальный интерфейс мастера</td><td><a href="../screenshots/0.4.0/installer/installer-requirements-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Проверка</td><td>390 px</td><td>Реальный интерфейс мастера</td><td><a href="../screenshots/0.4.0/installer/installer-requirements-390.png">Оригинал PNG</a></td></tr>
-<tr><td>База данных</td><td>1440 px</td><td>Пример видимых параметров</td><td><a href="../screenshots/0.4.0/installer/installer-database-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>База данных</td><td>390 px</td><td>Пример видимых параметров</td><td><a href="../screenshots/0.4.0/installer/installer-database-390.png">Оригинал PNG</a></td></tr>
-<tr><td>Ваш доступ</td><td>1440 px</td><td>Реальный интерфейс мастера</td><td><a href="../screenshots/0.4.0/installer/installer-administrator-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Ваш доступ</td><td>390 px</td><td>Реальный интерфейс мастера</td><td><a href="../screenshots/0.4.0/installer/installer-administrator-390.png">Оригинал PNG</a></td></tr>
-<tr><td>Подтверждение</td><td>1440 px</td><td>Пример видимых параметров</td><td><a href="../screenshots/0.4.0/installer/installer-review-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Подтверждение</td><td>390 px</td><td>Пример видимых параметров</td><td><a href="../screenshots/0.4.0/installer/installer-review-390.png">Оригинал PNG</a></td></tr>
-<tr><td>Готово</td><td>1440 px</td><td>Реальный интерфейс мастера</td><td><a href="../screenshots/0.4.0/installer/installer-success-1440.png">Оригинал PNG</a></td></tr>
-<tr><td>Готово</td><td>390 px</td><td>Реальный интерфейс мастера</td><td><a href="../screenshots/0.4.0/installer/installer-success-390.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Начало</td><td align="left" valign="top">1440 px</td><td align="left" valign="top">Реальный инте&shy;рфейс мастера</td><td align="left" valign="top"><a href="../screenshots/0.4.0/installer/installer-welcome-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Начало</td><td align="left" valign="top">390 px</td><td align="left" valign="top">Реальный инте&shy;рфейс мастера</td><td align="left" valign="top"><a href="../screenshots/0.4.0/installer/installer-welcome-390.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Проверка</td><td align="left" valign="top">1440 px</td><td align="left" valign="top">Реальный инте&shy;рфейс мастера</td><td align="left" valign="top"><a href="../screenshots/0.4.0/installer/installer-requirements-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Проверка</td><td align="left" valign="top">390 px</td><td align="left" valign="top">Реальный инте&shy;рфейс мастера</td><td align="left" valign="top"><a href="../screenshots/0.4.0/installer/installer-requirements-390.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">База данных</td><td align="left" valign="top">1440 px</td><td align="left" valign="top">Пример видимых параме&shy;тров</td><td align="left" valign="top"><a href="../screenshots/0.4.0/installer/installer-database-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">База данных</td><td align="left" valign="top">390 px</td><td align="left" valign="top">Пример видимых параме&shy;тров</td><td align="left" valign="top"><a href="../screenshots/0.4.0/installer/installer-database-390.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Ваш доступ</td><td align="left" valign="top">1440 px</td><td align="left" valign="top">Реальный инте&shy;рфейс мастера</td><td align="left" valign="top"><a href="../screenshots/0.4.0/installer/installer-administrator-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Ваш доступ</td><td align="left" valign="top">390 px</td><td align="left" valign="top">Реальный инте&shy;рфейс мастера</td><td align="left" valign="top"><a href="../screenshots/0.4.0/installer/installer-administrator-390.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Подтве&shy;рждение</td><td align="left" valign="top">1440 px</td><td align="left" valign="top">Пример видимых параме&shy;тров</td><td align="left" valign="top"><a href="../screenshots/0.4.0/installer/installer-review-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Подтве&shy;рждение</td><td align="left" valign="top">390 px</td><td align="left" valign="top">Пример видимых параме&shy;тров</td><td align="left" valign="top"><a href="../screenshots/0.4.0/installer/installer-review-390.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Готово</td><td align="left" valign="top">1440 px</td><td align="left" valign="top">Реальный инте&shy;рфейс мастера</td><td align="left" valign="top"><a href="../screenshots/0.4.0/installer/installer-success-1440.png">Оригинал PNG</a></td></tr>
+<tr><td align="left" valign="top">Готово</td><td align="left" valign="top">390 px</td><td align="left" valign="top">Реальный инте&shy;рфейс мастера</td><td align="left" valign="top"><a href="../screenshots/0.4.0/installer/installer-success-390.png">Оригинал PNG</a></td></tr>
 </tbody>
 </table>
 

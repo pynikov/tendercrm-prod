@@ -199,7 +199,7 @@ FILE_CATALOG.json|Машинная версия полного каталога 
 def component_purposes(root):
     source=(root/'docs/SCRIPTS.md').read_text(encoding='utf-8')
     result={}
-    for path,body in re.findall(r'<tr><td><a href="\.\./([^"]+)">.*?</td><td>(.*?)</td></tr>',source,re.S):
+    for path,body in re.findall(r'<tr><td[^>]*><a href="\.\./([^"]+)">.*?</td><td[^>]*>(.*?)</td></tr>',source,re.S):
         path=unquote(unescape(path))
         purpose=unescape(re.sub('<[^>]+>','',body)).strip().split('. ')[0].rstrip('.')+'.'
         if path.startswith(('app/','assets/','tests/')) and (root/path).is_file():result[path]=purpose
@@ -219,6 +219,7 @@ def directory_purpose(path):
     raise RuntimeError('Не описано назначение каталога: '+path)
 
 def file_purpose(root,name,components):
+    if name in {'docs/assets/technologies.svg','docs/assets/technologies-mobile.svg'}:return 'Локальная панель карточек технологий для соответствующей ширины экрана.'
     if name.startswith('docs/assets/menu/'):return 'Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.'
     additional={'.editorconfig': 'Единые кодировка, окончания строк и пробелы.',  '.github/workflows/publication.yml': 'Проверка всей доступной истории и публикуемых файлов на секреты.', '.github/workflows/repository-style.yml': 'Проверка ширины таблиц, ссылок и языка нового коммита.', 'tools/check_publication.py': 'Проверка Gitleaks с подтверждением публичных хешей вместо исключения каталогов.',  'tools/security_public_values.json': 'Проверенные открытые отпечатки и идентификаторы; данные авторизации отсутствуют.'}
     if name in additional:return additional[name]
@@ -292,6 +293,73 @@ def readme_structure(text,count,directories,table):
     section=re.sub(r'<!-- inventory-summary:start -->.*?<!-- inventory-summary:end -->',summary,section,flags=re.S)
     return text[:anchor.start()]+section+text[end:]
 
+def table_grid(markup):
+    """Сохраняет пропорции справочных таблиц и позволяет переносить длинные пути."""
+    def wrap_cell(content):
+        content = content.replace('<wbr>', '')
+        def plain_words(part):
+            """Дискреционные переносы обычных русских слов; код и атрибуты сохраняются."""
+            def hyphenate(m):
+                word=m[0]
+                vowels='аеёиоуыэюяАЕЁИОУЫЭЮЯ'
+                chunks=[];start=0
+                while len(word)-start>7:
+                    points=[i for i in range(start+3,min(start+7,len(word)-2))
+                            if word[i-1] in vowels and word[i] not in vowels+'йьъЙЬЪ'
+                            and any(c in vowels for c in word[i:])]
+                    if not points:break
+                    i=points[-1];chunks.append(word[start:i]);start=i
+                return '&shy;'.join(chunks+[word[start:]])
+            return re.sub(r'[А-ЯЁа-яё]{9,}',hyphenate,part.replace('&shy;', ''))
+        def readable_link(match):
+            opening, body = match.groups()
+            label = re.sub('<[^>]+>', '', body)
+            if len(label) < 20 or '/' not in label or re.search(r'\s', label):
+                return match[0]
+            parts = label.rstrip('/').split('/')
+            if not parts[-1] or len(parts) < 2:
+                return match[0]
+            # Полный путь доступен по ссылке; в ячейке достаточно имени файла.
+            return opening + '<code>' + parts[-1] + '</code></a>'
+        content=re.sub(r'(<a\b[^>]*href="[^"]+"[^>]*>)(.*?)</a>',readable_link,content,flags=re.S)
+        def request_link(m):
+            opening, method, path = m.groups()
+            return opening+method+' · '+path.rsplit('/',1)[-1]+'</a>'
+        content=re.sub(r'(<a\b[^>]*>)(GET|POST) ([\w./-]+)</a>',request_link,content)
+        content=re.sub(r'(<a href="https://[^"]+">[^<]+</a>)<br><code>(RU|EN) · /[^<]*</code>',r'\1 · \2',content)
+        def short_file(match):
+            label=match[2]
+            if len(label)<19 or not re.fullmatch(r'[\w.-]+',label,re.ASCII) or not re.search('[-_]',label):return match[0]
+            return match[1]+re.sub(r'[_-]+',' ',label)+'</a>'
+        content=re.sub(r'(<a\b[^>]*>)(?:<code>)?([^<>]+?)(?:</code>)?</a>',short_file,content)
+        content=re.sub(r'(\b(?:decimal|numeric)\(\d+,)(?=\d+\))',r'\1 ',content,flags=re.I)
+        parts=re.split(r'(<code\b[^>]*>.*?</code>|<pre\b[^>]*>.*?</pre>|<[^>]+>)',content,flags=re.S)
+        return ''.join(part if i%2 else plain_words(part) for i,part in enumerate(parts))
+
+    def grid(match):
+        table = match.group()
+        header = re.search(r'<thead\b[^>]*>(.*?)</thead>', table, re.S)
+        if not header:
+            return table
+        weights = [int(value) for value in re.findall(r'<th\b[^>]*\bwidth="(\d+)"', header[1])]
+        widths = [str(w // 10)+'%' for w in weights] if len(weights) in (2, 3) and sum(weights) == 1000 else []
+        def row(match_row):
+            cells = list(re.finditer(r'(<td\b[^>]*>)(.*?)</td>', match_row[0], re.S))
+            if not cells:
+                return match_row[0]
+            n = iter(range(len(cells)))
+            def cell(match_cell):
+                i = next(n)
+                tag, content = match_cell.groups()
+                if len(cells) == len(widths):
+                    tag = re.sub(r'\s+width="[^"]*"', '', tag)[:-1]+' width="'+widths[i]+'">'
+                return tag+wrap_cell(content)+'</td>'
+            return re.sub(r'(<td\b[^>]*>)(.*?)</td>', cell, match_row[0], flags=re.S)
+        table=re.sub(r'<tr\b[^>]*>.*?</tr>', row, table, flags=re.S)
+        return re.sub(r'(<th\b[^>]*>)(.*?)</th>',lambda h:h[1]+h[2].replace('<wbr>', '').replace('Файлов напрямую', 'Файлы').replace('Подкаталогов напрямую', 'Подкаталоги')+'</th>',table,flags=re.S)
+    return re.sub(r'<table\b[^>]*>(?:(?!<table\b).)*?</table>', grid, markup, flags=re.S)
+
+
 def inventory(root,update_readme=True):
     self_excluded=['docs/REPOSITORY_INVENTORY.json','RELEASE-MANIFEST.json']
     generated=['docs/REPOSITORY_INVENTORY.json','docs/STRUCTURE.md','docs/FILE_CATALOG.md','docs/FILE_CATALOG.json']
@@ -312,19 +380,19 @@ def inventory(root,update_readme=True):
     catalog_text=['# Полный каталог файлов TenderCRM '+version,'',f'**Файлы: {len(files)}.** Здесь перечислены файлы репозитория, их назначение и тип. Каждый путь приведён один раз; рабочие данные и установленные зависимости в каталог не входят.','','[Все каталоги](STRUCTURE.md) · [Машинная версия](FILE_CATALOG.json)','']
     for group in ['.',*sorted({Path(f['path']).parts[0]for f in files if len(Path(f['path']).parts)>1})]:
         selected=[f for f in files if ('.'if'/'not in f['path']else f['path'].split('/')[0])==group]
-        catalog_text+=['## '+('Корневые файлы'if group=='.'else group+'/'),'','<table width="100%"><thead><tr><th align="left" width="420">Файл</th><th align="left" width="500">Назначение</th><th align="left" width="100">Тип</th></tr></thead><tbody>']
-        for f in selected:catalog_text.append('<tr><td><a href="../'+quote(f['path'],safe='/._-')+'"><code>'+escape(f['path'])+'</code></a></td><td>'+escape(f['purpose'])+'</td><td>'+escape(f['kind'])+'</td></tr>')
+        catalog_text+=['## '+('Корневые файлы'if group=='.'else group+'/'),'','<table width="100%"><thead><tr><th width="250" align="left">Путь</th><th width="250" align="left">Назначение</th><th width="500" align="left">Тип</th></tr></thead><tbody>']
+        for f in selected:catalog_text.append('<tr><td align="left" valign="top"><a href="../'+quote(f['path'],safe='/._-')+'"><code>'+escape(f['path'])+'</code></a></td><td align="left" valign="top">'+escape(f['purpose'])+'</td><td align="left" valign="top">'+escape(f['kind'])+'</td></tr>')
         catalog_text+=['</tbody></table>','']
-    (root/'docs/FILE_CATALOG.md').write_bytes(('\n'.join(catalog_text)+'\n').encode('utf-8'))
+    (root/'docs/FILE_CATALOG.md').write_bytes(table_grid('\n'.join(catalog_text)+'\n').encode('utf-8'))
     source_note=f'Версия {version} · Ветка `{branch}`.'if branch else f'Версия {version}.'
     if commit:source_note+=f' Коммит: `{commit}`.'
     table=['<table width="100%"><thead><tr><th align="left" width="300">Каталог</th><th align="left" width="560">Назначение</th><th align="left" width="80">Файлы напрямую</th><th align="left" width="80">Папки напрямую</th></tr></thead><tbody>']
-    for row in rows:table.append('<tr><td><code>'+escape(row['path']+('/'if row['path']!='.'else''))+'</code></td><td>'+escape(row['purpose'])+'</td><td>'+str(row['files_direct'])+'</td><td>'+str(row['subdirectories_direct'])+'</td></tr>')
+    for row in rows:table.append('<tr><td align="left" valign="top"><code>'+escape(row['path']+('/'if row['path']!='.'else''))+'</code></td><td align="left" valign="top">'+escape(row['purpose'])+'</td><td align="right" valign="top">'+str(row['files_direct'])+'</td><td align="right" valign="top">'+str(row['subdirectories_direct'])+'</td></tr>')
     table+=['</tbody></table>']
     html=['# Структура TenderCRM '+version,'','В таблице перечислены все каталоги репозитория и корень. Прямые количества учитывают только файлы и папки непосредственно в указанном каталоге. На схеме и в машинном реестре приведены рекурсивные количества по всему поддереву.','',f'<p><strong>Файлы: {len(files)} · Каталоги: {len(directories)} · Строки с корнем: {len(rows)}.</strong></p>','',source_note,'','[Назначение каждого файла](FILE_CATALOG.md) · [Полный машинный реестр](REPOSITORY_INVENTORY.json) · [К README](../README.md#structure)','',*table,'','Рабочая БД, конфигурация с паролями, закрытый ключ подписи, пользовательские документы, резервные копии, логи, кеши и установленные зависимости в репозиторий не входят. Архив для хостинга содержит только файлы, необходимые для установки и работы приложения.','','SHA-256 и размер самих REPOSITORY_INVENTORY.json и RELEASE-MANIFEST.json равны null: эти два файла входят в количества, но исключены из самоссылочных контрольных сумм.','']
-    (root/'docs/STRUCTURE.md').write_bytes('\n'.join(html).encode('utf-8'))
+    (root/'docs/STRUCTURE.md').write_bytes(table_grid('\n'.join(html)).encode('utf-8'))
     if update_readme and (root/'README.md').exists():
-        readme=root/'README.md';text=readme_structure(readme.read_text(encoding='utf-8'),len(files),len(directories),'\n'.join(table));readme.write_bytes(text.encode('utf-8'))
+        readme=root/'README.md';text=readme_structure(readme.read_text(encoding='utf-8'),len(files),len(directories),'\n'.join(table));readme.write_bytes(table_grid(text).encode('utf-8'))
     (root/'assets/docs/structure.svg').write_bytes(render_structure_svg(rows,len(files),branch).encode('utf-8'))
     for f in files:
         data=(root/f['path']).read_bytes();f['bytes']=None if f['path']in self_excluded else len(data);f['sha256']=None if f['path']in self_excluded else hashlib.sha256(data).hexdigest()

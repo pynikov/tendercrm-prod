@@ -5,13 +5,13 @@
 <table width="100%">
 <thead><tr><th align="left" width="220">Раздел</th><th align="left" width="156">Список</th><th align="left" width="156">Создание</th><th align="left" width="156">Правка</th><th align="left" width="156">Карточка</th><th align="left" width="156">Печать</th></tr></thead>
 <tbody>
-<tr><td>Тендеры</td><td><a href="../tenders/index.php">Список</a></td><td><a href="../tenders/create.php">Новая запись</a></td><td><a href="../tenders/edit.php">Изменить</a></td><td><a href="../tenders/card.php">Карточка</a></td><td><a href="../tenders/card_print.php">Печать</a></td></tr>
-<tr><td>Заказчики</td><td><a href="../customers/index.php">Список</a></td><td><a href="../customers/create.php">Новая запись</a></td><td><a href="../customers/edit.php">Изменить</a></td><td><a href="../customers/card.php">Карточка</a></td><td><a href="../customers/card_print.php">Печать</a></td></tr>
-<tr><td>Ответственные</td><td><a href="../responsible_persons/index.php">Список</a></td><td><a href="../responsible_persons/create.php">Новая запись</a></td><td><a href="../responsible_persons/edit.php">Изменить</a></td><td><a href="../responsible_persons/card.php">Карточка</a></td><td><a href="../responsible_persons/card_print.php">Печать</a></td></tr>
-<tr><td>Сотрудники</td><td><a href="../executors/index.php">Список</a></td><td><a href="../executors/create.php">Новая запись</a></td><td><a href="../executors/edit.php">Изменить</a></td><td><a href="../executors/card.php">Карточка</a></td><td><a href="../executors/card_print.php">Печать</a></td></tr>
-<tr><td>Договоры</td><td><a href="../contracts/index.php">Список</a></td><td><a href="../contracts/create.php">Новая запись</a></td><td><a href="../contracts/edit.php">Изменить</a></td><td><a href="../contracts/card.php">Карточка</a></td><td><a href="../contracts/card_print.php">Печать</a></td></tr>
-<tr><td>Банковские гарантии</td><td><a href="../bank_guarantees/index.php">Список</a></td><td><a href="../bank_guarantees/create.php">Новая запись</a></td><td><a href="../bank_guarantees/edit.php">Изменить</a></td><td><a href="../bank_guarantees/card.php">Карточка</a></td><td><a href="../bank_guarantees/card_print.php">Печать</a></td></tr>
-<tr><td>Коммерческие предложения</td><td><a href="../commercial_offers/index.php">Список</a></td><td><a href="../commercial_offers/create.php">Новая запись</a></td><td><a href="../commercial_offers/edit.php">Изменить</a></td><td><a href="../commercial_offers/card.php">Карточка</a></td><td><a href="../commercial_offers/card_print.php">Печать</a></td></tr>
+<tr><td align="left" valign="top">Тендеры</td><td align="left" valign="top"><a href="../tenders/index.php">Список</a></td><td align="left" valign="top"><a href="../tenders/create.php">Новая запись</a></td><td align="left" valign="top"><a href="../tenders/edit.php">Изменить</a></td><td align="left" valign="top"><a href="../tenders/card.php">Карточка</a></td><td align="left" valign="top"><a href="../tenders/card_print.php">Печать</a></td></tr>
+<tr><td align="left" valign="top">Зака&shy;зчики</td><td align="left" valign="top"><a href="../customers/index.php">Список</a></td><td align="left" valign="top"><a href="../customers/create.php">Новая запись</a></td><td align="left" valign="top"><a href="../customers/edit.php">Изменить</a></td><td align="left" valign="top"><a href="../customers/card.php">Карточка</a></td><td align="left" valign="top"><a href="../customers/card_print.php">Печать</a></td></tr>
+<tr><td align="left" valign="top">Отве&shy;тстве&shy;нные</td><td align="left" valign="top"><a href="../responsible_persons/index.php">Список</a></td><td align="left" valign="top"><a href="../responsible_persons/create.php">Новая запись</a></td><td align="left" valign="top"><a href="../responsible_persons/edit.php">Изменить</a></td><td align="left" valign="top"><a href="../responsible_persons/card.php">Карточка</a></td><td align="left" valign="top"><a href="../responsible_persons/card_print.php">Печать</a></td></tr>
+<tr><td align="left" valign="top">Сотру&shy;дники</td><td align="left" valign="top"><a href="../executors/index.php">Список</a></td><td align="left" valign="top"><a href="../executors/create.php">Новая запись</a></td><td align="left" valign="top"><a href="../executors/edit.php">Изменить</a></td><td align="left" valign="top"><a href="../executors/card.php">Карточка</a></td><td align="left" valign="top"><a href="../executors/card_print.php">Печать</a></td></tr>
+<tr><td align="left" valign="top">Договоры</td><td align="left" valign="top"><a href="../contracts/index.php">Список</a></td><td align="left" valign="top"><a href="../contracts/create.php">Новая запись</a></td><td align="left" valign="top"><a href="../contracts/edit.php">Изменить</a></td><td align="left" valign="top"><a href="../contracts/card.php">Карточка</a></td><td align="left" valign="top"><a href="../contracts/card_print.php">Печать</a></td></tr>
+<tr><td align="left" valign="top">Банко&shy;вские гарантии</td><td align="left" valign="top"><a href="../bank_guarantees/index.php">Список</a></td><td align="left" valign="top"><a href="../bank_guarantees/create.php">Новая запись</a></td><td align="left" valign="top"><a href="../bank_guarantees/edit.php">Изменить</a></td><td align="left" valign="top"><a href="../bank_guarantees/card.php">Карточка</a></td><td align="left" valign="top"><a href="../bank_guarantees/card_print.php">Печать</a></td></tr>
+<tr><td align="left" valign="top">Комме&shy;рческие предло&shy;жения</td><td align="left" valign="top"><a href="../commercial_offers/index.php">Список</a></td><td align="left" valign="top"><a href="../commercial_offers/create.php">Новая запись</a></td><td align="left" valign="top"><a href="../commercial_offers/edit.php">Изменить</a></td><td align="left" valign="top"><a href="../commercial_offers/card.php">Карточка</a></td><td align="left" valign="top"><a href="../commercial_offers/card_print.php">Печать</a></td></tr>
 </tbody>
 </table>
 
@@ -20,49 +20,49 @@
 ## 💻 Основные сценарии
 
 <table width="100%">
-<thead><tr><th align="left" width="330">Сценарий</th><th align="left" width="670">Что видно и что проверяет сервер</th></tr></thead>
+<thead><tr><th width="330" align="left">Сценарий</th><th width="670" align="left">Что видно и что проверяет сервер</th></tr></thead>
 <tbody>
-<tr><td>Запись → черновик → рабочая</td><td>Минимальное поле идентификации, сохранение неизвестных значений как NULL, строгая полнота при публикации</td></tr>
-<tr><td>Предложение → тендер → договор → гарантия</td><td>Необязательные согласованные связи, общий заказчик; создание из карточки передаёт только разрешённые данные</td></tr>
-<tr><td>Форма → конфликт 409</td><td>Введённый текст сохранён, версия не подменяется; выбранный файл нужно выбрать заново</td></tr>
-<tr><td>Реестр → карточка → возврат</td><td>Безопасный return_to сохраняет фильтры/страницу; несохранённые изменения требуют подтверждения ухода</td></tr>
-<tr><td>Запись → архив → восстановление</td><td>Тот же ID, сохранённые файлы и исторические связи; новые связи на архив запрещены</td></tr>
-<tr><td>История → версия → восстановление</td><td>Сверка полей и актуальных ограничений, новая revision вместо незаметной перезаписи</td></tr>
-<tr><td>Сотрудник → отдельный аккаунт</td><td>Профиль без доступа допустим; выдача аккаунта только явно администратором</td></tr>
-<tr><td>Документ → скачивание</td><td>Точный путь и принадлежность текущей/исторической версии; прямой доступ к storage закрыт</td></tr>
+<tr><td align="left" valign="top" width="33%">Запись → черновик → рабочая</td><td align="left" valign="top" width="67%">Минима&shy;льное поле иденти&shy;фикации, сохра&shy;нение неизве&shy;стных значений как NULL, строгая полнота при публи&shy;кации</td></tr>
+<tr><td align="left" valign="top" width="33%">Предло&shy;жение → тендер → договор → гарантия</td><td align="left" valign="top" width="67%">Необя&shy;зате&shy;льные согла&shy;сова&shy;нные связи, общий заказчик; создание из карточки передаёт только разре&shy;шённые данные</td></tr>
+<tr><td align="left" valign="top" width="33%">Форма → конфликт 409</td><td align="left" valign="top" width="67%">Введё&shy;нный текст сохранён, версия не подме&shy;няется; выбра&shy;нный файл нужно выбрать заново</td></tr>
+<tr><td align="left" valign="top" width="33%">Реестр → карточка → возврат</td><td align="left" valign="top" width="67%">Безопа&shy;сный return_to сохра&shy;няет фильтры/страницу; несо&shy;хранё&shy;нные измене&shy;ния требуют подтве&shy;рждения ухода</td></tr>
+<tr><td align="left" valign="top" width="33%">Запись → архив → восста&shy;новле&shy;ние</td><td align="left" valign="top" width="67%">Тот же ID, сохра&shy;нённые файлы и истори&shy;ческие связи; новые связи на архив запре&shy;щены</td></tr>
+<tr><td align="left" valign="top" width="33%">История → версия → восста&shy;новле&shy;ние</td><td align="left" valign="top" width="67%">Сверка полей и актуа&shy;льных ограни&shy;чений, новая revision вместо незаме&shy;тной переза&shy;писи</td></tr>
+<tr><td align="left" valign="top" width="33%">Сотру&shy;дник → отде&shy;льный аккаунт</td><td align="left" valign="top" width="67%">Профиль без доступа допустим; выдача аккаунта только явно админи&shy;страто&shy;ром</td></tr>
+<tr><td align="left" valign="top" width="33%">Документ → скачи&shy;вание</td><td align="left" valign="top" width="67%">Точный путь и прина&shy;дле&shy;жность текущей/истори&shy;ческой версии; прямой доступ к storage закрыт</td></tr>
 </tbody>
 </table>
 
 ## 💻 Восемь вкладок настроек
 
 <table width="100%">
-<thead><tr><th align="left" width="250">URL</th><th align="left" width="450">Назначение</th><th align="left" width="300">Представление</th></tr></thead>
+<thead><tr><th width="250" align="left">URL</th><th width="250" align="left">Назначение</th><th width="500" align="left">Представление</th></tr></thead>
 <tbody>
-<tr><td><code>/settings.php?tab=users</code></td><td>Учётные записи</td><td><a href="../settings/tab_users.php">settings/tab_users.php</a></td></tr>
-<tr><td><code>/settings.php?tab=permissions</code></td><td>Файлы и хранилище</td><td><a href="../settings/tab_permissions.php">settings/tab_permissions.php</a></td></tr>
-<tr><td><code>/settings.php?tab=dictionaries</code></td><td>Справочники</td><td><a href="../settings/tab_dictionaries.php">settings/tab_dictionaries.php</a></td></tr>
-<tr><td><code>/settings.php?tab=templates</code></td><td>Оформление</td><td><a href="../settings/tab_templates.php">settings/tab_templates.php</a></td></tr>
-<tr><td><code>/settings.php?tab=seo</code></td><td>Метаданные страниц</td><td><a href="../settings/tab_seo.php">settings/tab_seo.php</a></td></tr>
-<tr><td><code>/settings.php?tab=platform</code></td><td>Платформа</td><td><a href="../settings/tab_platform.php">settings/tab_platform.php</a></td></tr>
-<tr><td><code>/settings.php?tab=backup</code></td><td>Резервные копии</td><td><a href="../settings/tab_backup.php">settings/tab_backup.php</a></td></tr>
-<tr><td><code>/settings.php?tab=history</code></td><td>История действий</td><td><a href="../settings/tab_history.php">settings/tab_history.php</a></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/settings.php?tab=users</code></td><td align="left" valign="top" width="25%">Учётные записи</td><td align="left" valign="top" width="50%"><a href="../settings/tab_users.php"><code>tab_users.php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/settings.php?tab=permissions</code></td><td align="left" valign="top" width="25%">Файлы и храни&shy;лище</td><td align="left" valign="top" width="50%"><a href="../settings/tab_permissions.php">tab permissions.php</a></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/settings.php?tab=dictionaries</code></td><td align="left" valign="top" width="25%">Справо&shy;чники</td><td align="left" valign="top" width="50%"><a href="../settings/tab_dictionaries.php">tab dictionaries.php</a></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/settings.php?tab=templates</code></td><td align="left" valign="top" width="25%">Офо&shy;рмление</td><td align="left" valign="top" width="50%"><a href="../settings/tab_templates.php"><code>tab_templates.php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/settings.php?tab=seo</code></td><td align="left" valign="top" width="25%">Метада&shy;нные страниц</td><td align="left" valign="top" width="50%"><a href="../settings/tab_seo.php"><code>tab_seo.php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/settings.php?tab=platform</code></td><td align="left" valign="top" width="25%">Платфо&shy;рма</td><td align="left" valign="top" width="50%"><a href="../settings/tab_platform.php"><code>tab_platform.php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/settings.php?tab=backup</code></td><td align="left" valign="top" width="25%">Резе&shy;рвные копии</td><td align="left" valign="top" width="50%"><a href="../settings/tab_backup.php"><code>tab_backup.php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/settings.php?tab=history</code></td><td align="left" valign="top" width="25%">История действий</td><td align="left" valign="top" width="50%"><a href="../settings/tab_history.php"><code>tab_history.php</code></a></td></tr>
 </tbody>
 </table>
 
 ## 💻 Остальные экраны и состояния
 
 <table width="100%">
-<thead><tr><th align="left" width="330">Экран</th><th align="left" width="670">Состояния / элементы</th></tr></thead>
+<thead><tr><th width="330" align="left">Экран</th><th width="670" align="left">Состояния / элементы</th></tr></thead>
 <tbody>
-<tr><td>Вход /</td><td>Пустая форма, неверные данные, ограничение частоты, баннер публичной демонстрации и роли</td></tr>
-<tr><td>Главная /index.php</td><td>Счётчики, сроки трёх групп, последние изменения, до шести графиков и 72 месячных переходов при полном наборе прав</td></tr>
-<tr><td>Мой профиль /profile.php</td><td>Данные собственного аккаунта и отдельная смена пароля</td></tr>
-<tr><td>История /history.php</td><td>Список событий, сравнение полей, версии файлов, разрешённое восстановление</td></tr>
-<tr><td>Пользователи /users/add.php и edit.php</td><td>Роль, связь с сотрудником, режим только чтения и матрица чтение/изменение/архив</td></tr>
-<tr><td>Инструкция /instruction.php</td><td>Сценарии работы и ограничения</td></tr>
-<tr><td>Установщик /install.php</td><td>Начало → Проверка → База данных → Ваш доступ → Подтверждение → Готово</td></tr>
-<tr><td>Ошибки /app/view_helpers.php</td><td>400/403/404/409/422/503 в зависимости от запроса; HTML и JSON не смешиваются</td></tr>
-<tr><td>Общие подключаемые компоненты</td><td>шапка и подвал страниц, пагинация, связанные поля, карточки, безопасные адреса возврата и ошибки; не самостоятельные страницы</td></tr>
+<tr><td align="left" valign="top" width="33%">Вход /</td><td align="left" valign="top" width="67%">Пустая форма, неверные данные, ограни&shy;чение частоты, баннер публи&shy;чной демо&shy;нстра&shy;ции и роли</td></tr>
+<tr><td align="left" valign="top" width="33%">Главная /index.php</td><td align="left" valign="top" width="67%">Счётчики, сроки трёх групп, после&shy;дние измене&shy;ния, до шести графиков и 72 месячных перехо&shy;дов при полном наборе прав</td></tr>
+<tr><td align="left" valign="top" width="33%">Мой профиль /profile.php</td><td align="left" valign="top" width="67%">Данные собственного аккаунта и отде&shy;льная смена пароля</td></tr>
+<tr><td align="left" valign="top" width="33%">История /history.php</td><td align="left" valign="top" width="67%">Список событий, сравне&shy;ние полей, версии файлов, разре&shy;шённое восста&shy;новле&shy;ние</td></tr>
+<tr><td align="left" valign="top" width="33%">Пользо&shy;ватели /users/add.php и edit.php</td><td align="left" valign="top" width="67%">Роль, связь с сотру&shy;дником, режим только чтения и матрица чтение/измене&shy;ние/архив</td></tr>
+<tr><td align="left" valign="top" width="33%">Инстру&shy;кция /instruction.php</td><td align="left" valign="top" width="67%">Сценарии работы и ограни&shy;чения</td></tr>
+<tr><td align="left" valign="top" width="33%">Устано&shy;вщик /install.php</td><td align="left" valign="top" width="67%">Начало → Проверка → База данных → Ваш доступ → Подтве&shy;рждение → Готово</td></tr>
+<tr><td align="left" valign="top" width="33%">Ошибки /app/view_helpers.php</td><td align="left" valign="top" width="67%">400/403/404/409/422/503 в зависи&shy;мости от запроса; HTML и JSON не смеши&shy;ваются</td></tr>
+<tr><td align="left" valign="top" width="33%">Общие подклю&shy;чаемые компо&shy;ненты</td><td align="left" valign="top" width="67%">шапка и подвал страниц, пагина&shy;ция, связа&shy;нные поля, карточки, безопа&shy;сные адреса возврата и ошибки; не само&shy;стояте&shy;льные страницы</td></tr>
 </tbody>
 </table>
 
@@ -73,50 +73,50 @@
 
 <details><summary><strong>💻 Все 43 физических HTML-точки входа</strong></summary>
 
-<table width="100%"><thead><tr><th align="left" width="250">Исходник</th><th align="left" width="450">Экран</th><th align="left" width="300">URL / состояние</th></tr></thead><tbody>
-<tr><td><a href="../tenders/index.php"><code>tenders/index.php</code></a></td><td>Тендеры · Реестр</td><td><code>/tenders/index.php</code></td></tr>
-<tr><td><a href="../tenders/create.php"><code>tenders/create.php</code></a></td><td>Тендеры · Создание</td><td><code>/tenders/create.php</code></td></tr>
-<tr><td><a href="../tenders/edit.php"><code>tenders/edit.php</code></a></td><td>Тендеры · Редактирование</td><td><code>/tenders/edit.php?id={id}</code></td></tr>
-<tr><td><a href="../tenders/card.php"><code>tenders/card.php</code></a></td><td>Тендеры · Карточка</td><td><code>/tenders/card.php?id={id}</code></td></tr>
-<tr><td><a href="../tenders/card_print.php"><code>tenders/card_print.php</code></a></td><td>Тендеры · Печать</td><td><code>/tenders/card_print.php?id={id}</code></td></tr>
-<tr><td><a href="../customers/index.php"><code>customers/index.php</code></a></td><td>Заказчики · Реестр</td><td><code>/customers/index.php</code></td></tr>
-<tr><td><a href="../customers/create.php"><code>customers/create.php</code></a></td><td>Заказчики · Создание</td><td><code>/customers/create.php</code></td></tr>
-<tr><td><a href="../customers/edit.php"><code>customers/edit.php</code></a></td><td>Заказчики · Редактирование</td><td><code>/customers/edit.php?id={id}</code></td></tr>
-<tr><td><a href="../customers/card.php"><code>customers/card.php</code></a></td><td>Заказчики · Карточка</td><td><code>/customers/card.php?id={id}</code></td></tr>
-<tr><td><a href="../customers/card_print.php"><code>customers/card_print.php</code></a></td><td>Заказчики · Печать</td><td><code>/customers/card_print.php?id={id}</code></td></tr>
-<tr><td><a href="../responsible_persons/index.php"><code>responsible_persons/index.php</code></a></td><td>Ответственные · Реестр</td><td><code>/responsible_persons/index.php</code></td></tr>
-<tr><td><a href="../responsible_persons/create.php"><code>responsible_persons/create.php</code></a></td><td>Ответственные · Создание</td><td><code>/responsible_persons/create.php</code></td></tr>
-<tr><td><a href="../responsible_persons/edit.php"><code>responsible_persons/edit.php</code></a></td><td>Ответственные · Редактирование</td><td><code>/responsible_persons/edit.php?id={id}</code></td></tr>
-<tr><td><a href="../responsible_persons/card.php"><code>responsible_persons/card.php</code></a></td><td>Ответственные · Карточка</td><td><code>/responsible_persons/card.php?id={id}</code></td></tr>
-<tr><td><a href="../responsible_persons/card_print.php"><code>responsible_persons/card_print.php</code></a></td><td>Ответственные · Печать</td><td><code>/responsible_persons/card_print.php?id={id}</code></td></tr>
-<tr><td><a href="../executors/index.php"><code>executors/index.php</code></a></td><td>Сотрудники · Реестр</td><td><code>/executors/index.php</code></td></tr>
-<tr><td><a href="../executors/create.php"><code>executors/create.php</code></a></td><td>Сотрудники · Создание</td><td><code>/executors/create.php</code></td></tr>
-<tr><td><a href="../executors/edit.php"><code>executors/edit.php</code></a></td><td>Сотрудники · Редактирование</td><td><code>/executors/edit.php?id={id}</code></td></tr>
-<tr><td><a href="../executors/card.php"><code>executors/card.php</code></a></td><td>Сотрудники · Карточка</td><td><code>/executors/card.php?id={id}</code></td></tr>
-<tr><td><a href="../executors/card_print.php"><code>executors/card_print.php</code></a></td><td>Сотрудники · Печать</td><td><code>/executors/card_print.php?id={id}</code></td></tr>
-<tr><td><a href="../contracts/index.php"><code>contracts/index.php</code></a></td><td>Договоры · Реестр</td><td><code>/contracts/index.php</code></td></tr>
-<tr><td><a href="../contracts/create.php"><code>contracts/create.php</code></a></td><td>Договоры · Создание</td><td><code>/contracts/create.php</code></td></tr>
-<tr><td><a href="../contracts/edit.php"><code>contracts/edit.php</code></a></td><td>Договоры · Редактирование</td><td><code>/contracts/edit.php?id={id}</code></td></tr>
-<tr><td><a href="../contracts/card.php"><code>contracts/card.php</code></a></td><td>Договоры · Карточка</td><td><code>/contracts/card.php?id={id}</code></td></tr>
-<tr><td><a href="../contracts/card_print.php"><code>contracts/card_print.php</code></a></td><td>Договоры · Печать</td><td><code>/contracts/card_print.php?id={id}</code></td></tr>
-<tr><td><a href="../bank_guarantees/index.php"><code>bank_guarantees/index.php</code></a></td><td>Гарантии · Реестр</td><td><code>/bank_guarantees/index.php</code></td></tr>
-<tr><td><a href="../bank_guarantees/create.php"><code>bank_guarantees/create.php</code></a></td><td>Гарантии · Создание</td><td><code>/bank_guarantees/create.php</code></td></tr>
-<tr><td><a href="../bank_guarantees/edit.php"><code>bank_guarantees/edit.php</code></a></td><td>Гарантии · Редактирование</td><td><code>/bank_guarantees/edit.php?id={id}</code></td></tr>
-<tr><td><a href="../bank_guarantees/card.php"><code>bank_guarantees/card.php</code></a></td><td>Гарантии · Карточка</td><td><code>/bank_guarantees/card.php?id={id}</code></td></tr>
-<tr><td><a href="../bank_guarantees/card_print.php"><code>bank_guarantees/card_print.php</code></a></td><td>Гарантии · Печать</td><td><code>/bank_guarantees/card_print.php?id={id}</code></td></tr>
-<tr><td><a href="../commercial_offers/index.php"><code>commercial_offers/index.php</code></a></td><td>Предложения · Реестр</td><td><code>/commercial_offers/index.php</code></td></tr>
-<tr><td><a href="../commercial_offers/create.php"><code>commercial_offers/create.php</code></a></td><td>Предложения · Создание</td><td><code>/commercial_offers/create.php</code></td></tr>
-<tr><td><a href="../commercial_offers/edit.php"><code>commercial_offers/edit.php</code></a></td><td>Предложения · Редактирование</td><td><code>/commercial_offers/edit.php?id={id}</code></td></tr>
-<tr><td><a href="../commercial_offers/card.php"><code>commercial_offers/card.php</code></a></td><td>Предложения · Карточка</td><td><code>/commercial_offers/card.php?id={id}</code></td></tr>
-<tr><td><a href="../commercial_offers/card_print.php"><code>commercial_offers/card_print.php</code></a></td><td>Предложения · Печать</td><td><code>/commercial_offers/card_print.php?id={id}</code></td></tr>
-<tr><td><a href="../index.php"><code>index.php</code></a></td><td>Главная</td><td><code>/index.php</code></td></tr>
-<tr><td><a href="../login.php"><code>login.php</code></a></td><td>Вход</td><td><code>/login.php</code></td></tr>
-<tr><td><a href="../profile.php"><code>profile.php</code></a></td><td>Мой профиль</td><td><code>/profile.php</code></td></tr>
-<tr><td><a href="../instruction.php"><code>instruction.php</code></a></td><td>Инструкция</td><td><code>/instruction.php</code></td></tr>
-<tr><td><a href="../settings.php"><code>settings.php</code></a></td><td>Настройки</td><td><code>/settings.php</code></td></tr>
-<tr><td><a href="../history.php"><code>history.php</code></a></td><td>История записи</td><td><code>/history.php?section={section}&amp;id={id}</code></td></tr>
-<tr><td><a href="../users/add.php"><code>users/add.php</code></a></td><td>Новый аккаунт</td><td><code>/users/add.php</code></td></tr>
-<tr><td><a href="../users/edit.php"><code>users/edit.php</code></a></td><td>Изменение аккаунта</td><td><code>/users/edit.php?id={id}</code></td></tr>
+<table width="100%"><thead><tr><th width="250" align="left">Исходник</th><th width="250" align="left">Экран</th><th width="500" align="left">URL / состояние</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="25%"><a href="../tenders/index.php"><code>tenders/index.php</code></a></td><td align="left" valign="top" width="25%">Тендеры · Реестр</td><td align="left" valign="top" width="50%"><code>/tenders/index.php</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../tenders/create.php"><code>tenders/create.php</code></a></td><td align="left" valign="top" width="25%">Тендеры · Создание</td><td align="left" valign="top" width="50%"><code>/tenders/create.php</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../tenders/edit.php"><code>tenders/edit.php</code></a></td><td align="left" valign="top" width="25%">Тендеры · Реда&shy;ктиро&shy;вание</td><td align="left" valign="top" width="50%"><code>/tenders/edit.php?id={id}</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../tenders/card.php"><code>tenders/card.php</code></a></td><td align="left" valign="top" width="25%">Тендеры · Карточка</td><td align="left" valign="top" width="50%"><code>/tenders/card.php?id={id}</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../tenders/card_print.php"><code>card_print.php</code></a></td><td align="left" valign="top" width="25%">Тендеры · Печать</td><td align="left" valign="top" width="50%"><code>/tenders/card_print.php?id={id}</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../customers/index.php"><code>customers/index.php</code></a></td><td align="left" valign="top" width="25%">Зака&shy;зчики · Реестр</td><td align="left" valign="top" width="50%"><code>/customers/index.php</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../customers/create.php"><code>create.php</code></a></td><td align="left" valign="top" width="25%">Зака&shy;зчики · Создание</td><td align="left" valign="top" width="50%"><code>/customers/create.php</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../customers/edit.php"><code>customers/edit.php</code></a></td><td align="left" valign="top" width="25%">Зака&shy;зчики · Реда&shy;ктиро&shy;вание</td><td align="left" valign="top" width="50%"><code>/customers/edit.php?id={id}</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../customers/card.php"><code>customers/card.php</code></a></td><td align="left" valign="top" width="25%">Зака&shy;зчики · Карточка</td><td align="left" valign="top" width="50%"><code>/customers/card.php?id={id}</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../customers/card_print.php"><code>card_print.php</code></a></td><td align="left" valign="top" width="25%">Зака&shy;зчики · Печать</td><td align="left" valign="top" width="50%"><code>/customers/card_print.php?id={id}</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../responsible_persons/index.php"><code>index.php</code></a></td><td align="left" valign="top" width="25%">Отве&shy;тстве&shy;нные · Реестр</td><td align="left" valign="top" width="50%"><code>/responsible_persons/index.php</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../responsible_persons/create.php"><code>create.php</code></a></td><td align="left" valign="top" width="25%">Отве&shy;тстве&shy;нные · Создание</td><td align="left" valign="top" width="50%"><code>/responsible_persons/create.php</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../responsible_persons/edit.php"><code>edit.php</code></a></td><td align="left" valign="top" width="25%">Отве&shy;тстве&shy;нные · Реда&shy;ктиро&shy;вание</td><td align="left" valign="top" width="50%"><code>/responsible_persons/edit.php?id={id}</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../responsible_persons/card.php"><code>card.php</code></a></td><td align="left" valign="top" width="25%">Отве&shy;тстве&shy;нные · Карточка</td><td align="left" valign="top" width="50%"><code>/responsible_persons/card.php?id={id}</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../responsible_persons/card_print.php"><code>card_print.php</code></a></td><td align="left" valign="top" width="25%">Отве&shy;тстве&shy;нные · Печать</td><td align="left" valign="top" width="50%"><code>/responsible_persons/card_print.php?id={id}</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../executors/index.php"><code>executors/index.php</code></a></td><td align="left" valign="top" width="25%">Сотру&shy;дники · Реестр</td><td align="left" valign="top" width="50%"><code>/executors/index.php</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../executors/create.php"><code>create.php</code></a></td><td align="left" valign="top" width="25%">Сотру&shy;дники · Создание</td><td align="left" valign="top" width="50%"><code>/executors/create.php</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../executors/edit.php"><code>executors/edit.php</code></a></td><td align="left" valign="top" width="25%">Сотру&shy;дники · Реда&shy;ктиро&shy;вание</td><td align="left" valign="top" width="50%"><code>/executors/edit.php?id={id}</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../executors/card.php"><code>executors/card.php</code></a></td><td align="left" valign="top" width="25%">Сотру&shy;дники · Карточка</td><td align="left" valign="top" width="50%"><code>/executors/card.php?id={id}</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../executors/card_print.php"><code>card_print.php</code></a></td><td align="left" valign="top" width="25%">Сотру&shy;дники · Печать</td><td align="left" valign="top" width="50%"><code>/executors/card_print.php?id={id}</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../contracts/index.php"><code>contracts/index.php</code></a></td><td align="left" valign="top" width="25%">Договоры · Реестр</td><td align="left" valign="top" width="50%"><code>/contracts/index.php</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../contracts/create.php"><code>create.php</code></a></td><td align="left" valign="top" width="25%">Договоры · Создание</td><td align="left" valign="top" width="50%"><code>/contracts/create.php</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../contracts/edit.php"><code>contracts/edit.php</code></a></td><td align="left" valign="top" width="25%">Договоры · Реда&shy;ктиро&shy;вание</td><td align="left" valign="top" width="50%"><code>/contracts/edit.php?id={id}</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../contracts/card.php"><code>contracts/card.php</code></a></td><td align="left" valign="top" width="25%">Договоры · Карточка</td><td align="left" valign="top" width="50%"><code>/contracts/card.php?id={id}</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../contracts/card_print.php"><code>card_print.php</code></a></td><td align="left" valign="top" width="25%">Договоры · Печать</td><td align="left" valign="top" width="50%"><code>/contracts/card_print.php?id={id}</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../bank_guarantees/index.php"><code>index.php</code></a></td><td align="left" valign="top" width="25%">Гарантии · Реестр</td><td align="left" valign="top" width="50%"><code>/bank_guarantees/index.php</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../bank_guarantees/create.php"><code>create.php</code></a></td><td align="left" valign="top" width="25%">Гарантии · Создание</td><td align="left" valign="top" width="50%"><code>/bank_guarantees/create.php</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../bank_guarantees/edit.php"><code>edit.php</code></a></td><td align="left" valign="top" width="25%">Гарантии · Реда&shy;ктиро&shy;вание</td><td align="left" valign="top" width="50%"><code>/bank_guarantees/edit.php?id={id}</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../bank_guarantees/card.php"><code>card.php</code></a></td><td align="left" valign="top" width="25%">Гарантии · Карточка</td><td align="left" valign="top" width="50%"><code>/bank_guarantees/card.php?id={id}</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../bank_guarantees/card_print.php"><code>card_print.php</code></a></td><td align="left" valign="top" width="25%">Гарантии · Печать</td><td align="left" valign="top" width="50%"><code>/bank_guarantees/card_print.php?id={id}</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../commercial_offers/index.php"><code>index.php</code></a></td><td align="left" valign="top" width="25%">Предло&shy;жения · Реестр</td><td align="left" valign="top" width="50%"><code>/commercial_offers/index.php</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../commercial_offers/create.php"><code>create.php</code></a></td><td align="left" valign="top" width="25%">Предло&shy;жения · Создание</td><td align="left" valign="top" width="50%"><code>/commercial_offers/create.php</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../commercial_offers/edit.php"><code>edit.php</code></a></td><td align="left" valign="top" width="25%">Предло&shy;жения · Реда&shy;ктиро&shy;вание</td><td align="left" valign="top" width="50%"><code>/commercial_offers/edit.php?id={id}</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../commercial_offers/card.php"><code>card.php</code></a></td><td align="left" valign="top" width="25%">Предло&shy;жения · Карточка</td><td align="left" valign="top" width="50%"><code>/commercial_offers/card.php?id={id}</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../commercial_offers/card_print.php"><code>card_print.php</code></a></td><td align="left" valign="top" width="25%">Предло&shy;жения · Печать</td><td align="left" valign="top" width="50%"><code>/commercial_offers/card_print.php?id={id}</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../index.php"><code>index.php</code></a></td><td align="left" valign="top" width="25%">Главная</td><td align="left" valign="top" width="50%"><code>/index.php</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../login.php"><code>login.php</code></a></td><td align="left" valign="top" width="25%">Вход</td><td align="left" valign="top" width="50%"><code>/login.php</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../profile.php"><code>profile.php</code></a></td><td align="left" valign="top" width="25%">Мой профиль</td><td align="left" valign="top" width="50%"><code>/profile.php</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../instruction.php"><code>instruction.php</code></a></td><td align="left" valign="top" width="25%">Инстру&shy;кция</td><td align="left" valign="top" width="50%"><code>/instruction.php</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../settings.php"><code>settings.php</code></a></td><td align="left" valign="top" width="25%">Настройки</td><td align="left" valign="top" width="50%"><code>/settings.php</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../history.php"><code>history.php</code></a></td><td align="left" valign="top" width="25%">История записи</td><td align="left" valign="top" width="50%"><code>/history.php?section={section}&amp;id={id}</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../users/add.php"><code>users/add.php</code></a></td><td align="left" valign="top" width="25%">Новый аккаунт</td><td align="left" valign="top" width="50%"><code>/users/add.php</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../users/edit.php"><code>users/edit.php</code></a></td><td align="left" valign="top" width="25%">Измене&shy;ние аккаунта</td><td align="left" valign="top" width="50%"><code>/users/edit.php?id={id}</code></td></tr>
 </tbody></table>
 
 </details>
