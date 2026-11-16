@@ -5,21 +5,21 @@
 <table width="100%">
 <thead><tr><th width="250" align="left">Таблица</th><th width="250" align="left">Столбцов</th><th width="500" align="left">Назначение</th></tr></thead>
 <tbody>
-<tr><td align="left" valign="top" width="25%"><code>app_settings</code></td><td align="right" valign="top" width="25%">4</td><td align="left" valign="top" width="50%">Название, офо&shy;рмление и служе&shy;бные настройки устано&shy;вки</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>app_settings</code></td><td align="right" valign="top" width="25%">4</td><td align="left" valign="top" width="50%">Название, оформ&shy;ление и служеб&shy;ные настройки уста&shy;новки</td></tr>
 <tr><td align="left" valign="top" width="25%"><code>audit_events</code></td><td align="right" valign="top" width="25%">11</td><td align="left" valign="top" width="50%">История версий и действий; снимки до и после, автор и измене&shy;ния</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>bank_guarantees</code></td><td align="right" valign="top" width="25%">21</td><td align="left" valign="top" width="50%">Гарантии, вид обеспе&shy;чения, сроки, суммы, заказчик и связа&shy;нные сделки</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>commercial_offers</code></td><td align="right" valign="top" width="25%">18</td><td align="left" valign="top" width="50%">Предло&shy;жения, сроки, резу&shy;льтат, докуме&shy;нты и необя&shy;зате&shy;льный тендер</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>bank_guarantees</code></td><td align="right" valign="top" width="25%">21</td><td align="left" valign="top" width="50%">Гарантии, вид обеспе&shy;чения, сроки, суммы, заказчик и связан&shy;ные сделки</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>commercial_offers</code></td><td align="right" valign="top" width="25%">18</td><td align="left" valign="top" width="50%">Предло&shy;жения, сроки, резуль&shy;тат, доку&shy;менты и необя&shy;затель&shy;ный тендер</td></tr>
 <tr><td align="left" valign="top" width="25%"><code>contracts</code></td><td align="right" valign="top" width="25%">20</td><td align="left" valign="top" width="50%">Договоры, период действия, стои&shy;мость, заказчик, предло&shy;жение и тендер</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>customers</code></td><td align="right" valign="top" width="25%">21</td><td align="left" valign="top" width="50%">Органи&shy;зации и российские/ино&shy;стра&shy;нные/неизве&shy;стные рекви&shy;зиты</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>dict_rezultat</code></td><td align="right" valign="top" width="25%">7</td><td align="left" valign="top" width="50%">Резу&shy;льтаты, устойчивые коды и признак заве&shy;ршения</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>customers</code></td><td align="right" valign="top" width="25%">21</td><td align="left" valign="top" width="50%">Органи&shy;зации и россий&shy;ские/ино&shy;стран&shy;ные/неиз&shy;вестные рекви&shy;зиты</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>dict_rezultat</code></td><td align="right" valign="top" width="25%">7</td><td align="left" valign="top" width="50%">Резуль&shy;таты, устой&shy;чивые коды и признак завер&shy;шения</td></tr>
 <tr><td align="left" valign="top" width="25%"><code>dict_sposob_opredeleniya</code></td><td align="right" valign="top" width="25%">5</td><td align="left" valign="top" width="50%">Способы опреде&shy;ления победи&shy;теля</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>dict_status_zayavki</code></td><td align="right" valign="top" width="25%">7</td><td align="left" valign="top" width="50%">Статусы заявки, устойчивые коды и признак заве&shy;ршения</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>dict_status_zayavki</code></td><td align="right" valign="top" width="25%">7</td><td align="left" valign="top" width="50%">Статусы заявки, устой&shy;чивые коды и признак завер&shy;шения</td></tr>
 <tr><td align="left" valign="top" width="25%"><code>dict_tip_zakupki</code></td><td align="right" valign="top" width="25%">5</td><td align="left" valign="top" width="50%">Виды закупок</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>executors</code></td><td align="right" valign="top" width="25%">17</td><td align="left" valign="top" width="50%">Профили сотру&shy;дников; отдельны от учётных записей</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>responsible_persons</code></td><td align="right" valign="top" width="25%">15</td><td align="left" valign="top" width="50%">Конта&shy;ктные лица и связь с органи&shy;зацией</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>seo_settings</code></td><td align="right" valign="top" width="25%">8</td><td align="left" valign="top" width="50%">Заголо&shy;вки и метада&shy;нные страниц</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>tenders</code></td><td align="right" valign="top" width="25%">32</td><td align="left" valign="top" width="50%">Проце&shy;дуры закупок, сроки, резу&shy;льтаты и три группы докуме&shy;нтов</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>trade_platforms</code></td><td align="right" valign="top" width="25%">5</td><td align="left" valign="top" width="50%">Справо&shy;чник торговых площадок</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>executors</code></td><td align="right" valign="top" width="25%">17</td><td align="left" valign="top" width="50%">Профили сотруд&shy;ников; отдельны от учётных записей</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>responsible_persons</code></td><td align="right" valign="top" width="25%">15</td><td align="left" valign="top" width="50%">Кон&shy;тактные лица и связь с органи&shy;зацией</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>seo_settings</code></td><td align="right" valign="top" width="25%">8</td><td align="left" valign="top" width="50%">Заго&shy;ловки и мета&shy;данные страниц</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>tenders</code></td><td align="right" valign="top" width="25%">32</td><td align="left" valign="top" width="50%">Проце&shy;дуры закупок, сроки, резуль&shy;таты и три группы доку&shy;ментов</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>trade_platforms</code></td><td align="right" valign="top" width="25%">5</td><td align="left" valign="top" width="50%">Спра&shy;вочник торговых площадок</td></tr>
 <tr><td align="left" valign="top" width="25%"><code>users</code></td><td align="right" valign="top" width="25%">28</td><td align="left" valign="top" width="50%">Учётные записи, хеши паролей, роли и права действий</td></tr>
 </tbody>
 </table>
@@ -110,14 +110,14 @@
 <tr><td align="left" valign="top" width="33%"><code>primechanie</code></td><td align="left" valign="top" width="67%"><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT &#x27;ПРИМЕЧАНИЕ&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>created_at</code></td><td align="left" valign="top" width="67%"><code>datetime NOT NULL DEFAULT CURRENT_TIMESTAMP</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>revision</code></td><td align="left" valign="top" width="67%"><code>bigint unsigned NOT NULL DEFAULT &#x27;1&#x27;</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>record_state</code></td><td align="left" valign="top" width="67%"><code>enum(&#x27;draft&#x27;,&#x27;active&#x27;) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT &#x27;active&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>record_state</code></td><td align="left" valign="top" width="67%"><code>enum(&#x27;draft&#x27;, &#x27;active&#x27;) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT &#x27;active&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>archived_at</code></td><td align="left" valign="top" width="67%"><code>datetime DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>archived_by</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>created_by</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>updated_by</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>updated_at</code></td><td align="left" valign="top" width="67%"><code>datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>contract_id</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>guarantee_type</code></td><td align="left" valign="top" width="67%"><code>enum(&#x27;application&#x27;,&#x27;performance&#x27;,&#x27;warranty&#x27;,&#x27;other&#x27;) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT &#x27;other&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>guarantee_type</code></td><td align="left" valign="top" width="67%"><code>enum(&#x27;application&#x27;, &#x27;performance&#x27;, &#x27;warranty&#x27;, &#x27;other&#x27;) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT &#x27;other&#x27;</code></td></tr>
 </tbody>
 </table>
 
@@ -169,7 +169,7 @@
 <tr><td align="left" valign="top" width="33%"><code>customer_id</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL COMMENT &#x27;ID ЗАКАЗЧИКА&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>created_at</code></td><td align="left" valign="top" width="67%"><code>datetime NOT NULL DEFAULT CURRENT_TIMESTAMP</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>revision</code></td><td align="left" valign="top" width="67%"><code>bigint unsigned NOT NULL DEFAULT &#x27;1&#x27;</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>record_state</code></td><td align="left" valign="top" width="67%"><code>enum(&#x27;draft&#x27;,&#x27;active&#x27;) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT &#x27;active&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>record_state</code></td><td align="left" valign="top" width="67%"><code>enum(&#x27;draft&#x27;, &#x27;active&#x27;) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT &#x27;active&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>archived_at</code></td><td align="left" valign="top" width="67%"><code>datetime DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>archived_by</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>created_by</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td></tr>
@@ -216,14 +216,14 @@
 <tr><td align="left" valign="top" width="33%"><code>nomer_dogovora</code></td><td align="left" valign="top" width="67%"><code>varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT &#x27;НОМЕР ДОГОВОРА&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>data_nachala</code></td><td align="left" valign="top" width="67%"><code>date DEFAULT NULL COMMENT &#x27;ДАТА НАЧАЛА ДОГОВОРА&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>data_okonchaniya</code></td><td align="left" valign="top" width="67%"><code>date DEFAULT NULL COMMENT &#x27;ДАТА ОКОНЧАНИЯ ДОГОВОРА&#x27;</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>avtoprodlenie_dogovora</code></td><td align="left" valign="top" width="67%"><code>enum(&#x27;ДА&#x27;,&#x27;НЕТ&#x27;) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>avtoprodlenie_dogovora</code></td><td align="left" valign="top" width="67%"><code>enum(&#x27;ДА&#x27;, &#x27;НЕТ&#x27;) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>stoimost_dogovora</code></td><td align="left" valign="top" width="67%"><code>decimal(20, 2) DEFAULT NULL COMMENT &#x27;СТОИМОСТЬ ДОГОВОРА&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>dokumenty</code></td><td align="left" valign="top" width="67%"><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>primechanie</code></td><td align="left" valign="top" width="67%"><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT &#x27;ПРИМЕЧАНИЕ&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>customer_id</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL COMMENT &#x27;ID ЗАКАЗЧИКА&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>created_at</code></td><td align="left" valign="top" width="67%"><code>datetime NOT NULL DEFAULT CURRENT_TIMESTAMP</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>revision</code></td><td align="left" valign="top" width="67%"><code>bigint unsigned NOT NULL DEFAULT &#x27;1&#x27;</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>record_state</code></td><td align="left" valign="top" width="67%"><code>enum(&#x27;draft&#x27;,&#x27;active&#x27;) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT &#x27;active&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>record_state</code></td><td align="left" valign="top" width="67%"><code>enum(&#x27;draft&#x27;, &#x27;active&#x27;) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT &#x27;active&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>archived_at</code></td><td align="left" valign="top" width="67%"><code>datetime DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>archived_by</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>created_by</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td></tr>
@@ -282,13 +282,13 @@
 <tr><td align="left" valign="top" width="33%"><code>primechanie</code></td><td align="left" valign="top" width="67%"><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT &#x27;Примечание&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>created_at</code></td><td align="left" valign="top" width="67%"><code>datetime NOT NULL DEFAULT CURRENT_TIMESTAMP</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>revision</code></td><td align="left" valign="top" width="67%"><code>bigint unsigned NOT NULL DEFAULT &#x27;1&#x27;</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>record_state</code></td><td align="left" valign="top" width="67%"><code>enum(&#x27;draft&#x27;,&#x27;active&#x27;) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT &#x27;active&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>record_state</code></td><td align="left" valign="top" width="67%"><code>enum(&#x27;draft&#x27;, &#x27;active&#x27;) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT &#x27;active&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>archived_at</code></td><td align="left" valign="top" width="67%"><code>datetime DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>archived_by</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>created_by</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>updated_by</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>updated_at</code></td><td align="left" valign="top" width="67%"><code>datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>identifier_mode</code></td><td align="left" valign="top" width="67%"><code>enum(&#x27;ru&#x27;,&#x27;unknown&#x27;,&#x27;foreign&#x27;) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT &#x27;ru&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>identifier_mode</code></td><td align="left" valign="top" width="67%"><code>enum(&#x27;ru&#x27;, &#x27;unknown&#x27;, &#x27;foreign&#x27;) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT &#x27;ru&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>country_code</code></td><td align="left" valign="top" width="67%"><code>char(2) COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>foreign_registration_number</code></td><td align="left" valign="top" width="67%"><code>varchar(100) COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td></tr>
 </tbody>
@@ -438,11 +438,11 @@
 <tr><td align="left" valign="top" width="33%"><code>dolzhnost_ispolnitelya</code></td><td align="left" valign="top" width="67%"><code>varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT &#x27;ДОЛЖНОСТЬ ИСПОЛНИТЕЛЯ&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>telefon</code></td><td align="left" valign="top" width="67%"><code>varchar(20) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT &#x27;ТЕЛЕФОН ИСПОЛНИТЕЛЯ&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>email</code></td><td align="left" valign="top" width="67%"><code>varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT &#x27;EMAIL ИСПОЛНИТЕЛЯ&#x27;</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>status</code></td><td align="left" valign="top" width="67%"><code>enum(&#x27;Работает&#x27;,&#x27;Не работает&#x27;) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>status</code></td><td align="left" valign="top" width="67%"><code>enum(&#x27;Работает&#x27;, &#x27;Не работает&#x27;) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>primechanie</code></td><td align="left" valign="top" width="67%"><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT &#x27;ПРИМЕЧАНИЕ&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>created_at</code></td><td align="left" valign="top" width="67%"><code>datetime NOT NULL DEFAULT CURRENT_TIMESTAMP</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>revision</code></td><td align="left" valign="top" width="67%"><code>bigint unsigned NOT NULL DEFAULT &#x27;1&#x27;</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>record_state</code></td><td align="left" valign="top" width="67%"><code>enum(&#x27;draft&#x27;,&#x27;active&#x27;) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT &#x27;active&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>record_state</code></td><td align="left" valign="top" width="67%"><code>enum(&#x27;draft&#x27;, &#x27;active&#x27;) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT &#x27;active&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>archived_at</code></td><td align="left" valign="top" width="67%"><code>datetime DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>archived_by</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>created_by</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td></tr>
@@ -488,7 +488,7 @@
 <tr><td align="left" valign="top" width="33%"><code>customer_id</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL COMMENT &#x27;ID ЗАКАЗЧИКА&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>created_at</code></td><td align="left" valign="top" width="67%"><code>datetime NOT NULL DEFAULT CURRENT_TIMESTAMP</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>revision</code></td><td align="left" valign="top" width="67%"><code>bigint unsigned NOT NULL DEFAULT &#x27;1&#x27;</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>record_state</code></td><td align="left" valign="top" width="67%"><code>enum(&#x27;draft&#x27;,&#x27;active&#x27;) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT &#x27;active&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>record_state</code></td><td align="left" valign="top" width="67%"><code>enum(&#x27;draft&#x27;, &#x27;active&#x27;) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT &#x27;active&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>archived_at</code></td><td align="left" valign="top" width="67%"><code>datetime DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>archived_by</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>created_by</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td></tr>
@@ -554,28 +554,28 @@
 <tbody>
 <tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT COMMENT &#x27;ID ТЕНДЕРА&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>executors_id</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL COMMENT &#x27;ID ИСПОЛНИТЕЛЯ&#x27;</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>tekhnicheskaya_dokumentatsiya</code></td><td align="left" valign="top" width="67%"><code>longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT &#x27;ТЕХНИЧЕСКАЯ ДОКУМЕНТАЦИЯ&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%">tekhnicheskaya dokumentatsiya</td><td align="left" valign="top" width="67%"><code>tekhnicheskaya_dokumentatsiya</code><br><code>longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT &#x27;ТЕХНИЧЕСКАЯ ДОКУМЕНТАЦИЯ&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>nomer_procedury</code></td><td align="left" valign="top" width="67%"><code>varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT &#x27;НОМЕР ПРОЦЕДУРЫ&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>obekt_zakupki</code></td><td align="left" valign="top" width="67%"><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT &#x27;ОБЪЕКТ ЗАКУПКИ&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>nachalnaya_cena_kontrakta</code></td><td align="left" valign="top" width="67%"><code>decimal(12, 2) DEFAULT NULL COMMENT &#x27;НАЧАЛЬНАЯ ЦЕНА КОНТРАКТА&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>tip_zakupki</code></td><td align="left" valign="top" width="67%"><code>varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>status_zayavki</code></td><td align="left" valign="top" width="67%"><code>varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>rezultat</code></td><td align="left" valign="top" width="67%"><code>varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>sposob_opredeleniya_pobeditelya</code></td><td align="left" valign="top" width="67%"><code>varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>data_okonchaniya_podachi_zayavok</code></td><td align="left" valign="top" width="67%"><code>datetime DEFAULT NULL COMMENT &#x27;ДАТА ОКОНЧАНИЯ ПОДАЧИ ЗАЯВКИ&#x27;</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>data_provedeniya_procedury_predlozheniy</code></td><td align="left" valign="top" width="67%"><code>datetime DEFAULT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%">sposob opredeleniya pobeditelya</td><td align="left" valign="top" width="67%"><code>sposob_opredeleniya_pobeditelya</code><br><code>varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%">data okonchaniya podachi zayavok</td><td align="left" valign="top" width="67%"><code>data_okonchaniya_podachi_zayavok</code><br><code>datetime DEFAULT NULL COMMENT &#x27;ДАТА ОКОНЧАНИЯ ПОДАЧИ ЗАЯВКИ&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%">data provedeniya procedury predlozheniy</td><td align="left" valign="top" width="67%"><code>data_provedeniya_procedury_predlozheniy</code><br><code>datetime DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>data_podvedeniya_itogov</code></td><td align="left" valign="top" width="67%"><code>date DEFAULT NULL COMMENT &#x27;ДАТА ПОДВЕДЕНИЯ ИТОГОВ&#x27;</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>razmer_obespecheniya_zayavki</code></td><td align="left" valign="top" width="67%"><code>decimal(12, 2) DEFAULT NULL COMMENT &#x27;РАЗМЕР ОБЕСПЕЧЕНИЯ ЗАЯВКИ&#x27;</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>razmer_obespecheniya_kontrakta</code></td><td align="left" valign="top" width="67%"><code>decimal(12, 2) DEFAULT NULL COMMENT &#x27;РАЗМЕР ОБЕСПЕЧЕНИЯ КОНТРАКТА&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%">razmer obespecheniya zayavki</td><td align="left" valign="top" width="67%"><code>razmer_obespecheniya_zayavki</code><br><code>decimal(12, 2) DEFAULT NULL COMMENT &#x27;РАЗМЕР ОБЕСПЕЧЕНИЯ ЗАЯВКИ&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%">razmer obespecheniya kontrakta</td><td align="left" valign="top" width="67%"><code>razmer_obespecheniya_kontrakta</code><br><code>decimal(12, 2) DEFAULT NULL COMMENT &#x27;РАЗМЕР ОБЕСПЕЧЕНИЯ КОНТРАКТА&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>torgovaya_ploshchadka_id</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>ssylka_na_istochnik</code></td><td align="left" valign="top" width="67%"><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT &#x27;ССЫЛКА НА ИСТОЧНИК&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>dokumenty_podachi</code></td><td align="left" valign="top" width="67%"><code>longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT &#x27;ДОКУМЕНТЫ ДЛЯ ПОДАЧИ&#x27;</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>protokoly_podvedeniya_itogov</code></td><td align="left" valign="top" width="67%"><code>longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci</code></td></tr>
+<tr><td align="left" valign="top" width="33%">protokoly podvedeniya itogov</td><td align="left" valign="top" width="67%"><code>protokoly_podvedeniya_itogov</code><br><code>longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>customers_id</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL COMMENT &#x27;ID ЗАКАЗЧИКА&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>primechanie</code></td><td align="left" valign="top" width="67%"><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT &#x27;ПРИМЕЧАНИЕ&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>created_at</code></td><td align="left" valign="top" width="67%"><code>datetime NOT NULL DEFAULT CURRENT_TIMESTAMP</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>revision</code></td><td align="left" valign="top" width="67%"><code>bigint unsigned NOT NULL DEFAULT &#x27;1&#x27;</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>record_state</code></td><td align="left" valign="top" width="67%"><code>enum(&#x27;draft&#x27;,&#x27;active&#x27;) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT &#x27;active&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>record_state</code></td><td align="left" valign="top" width="67%"><code>enum(&#x27;draft&#x27;, &#x27;active&#x27;) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT &#x27;active&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>archived_at</code></td><td align="left" valign="top" width="67%"><code>datetime DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>archived_by</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>created_by</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td></tr>
@@ -651,7 +651,7 @@
 <tr><td align="left" valign="top" width="33%"><code>executor_id</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>username</code></td><td align="left" valign="top" width="67%"><code>varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>password</code></td><td align="left" valign="top" width="67%"><code>varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>role</code></td><td align="left" valign="top" width="67%"><code>enum(&#x27;Администратор&#x27;,&#x27;Руководитель&#x27;,&#x27;Пользователь&#x27;) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT &#x27;Пользователь&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>role</code></td><td align="left" valign="top" width="67%"><code>enum(&#x27;Администратор&#x27;, &#x27;Руководитель&#x27;, &#x27;Пользователь&#x27;) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT &#x27;Пользователь&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>access_tenders</code></td><td align="left" valign="top" width="67%"><code>tinyint(1) DEFAULT &#x27;0&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>access_customers</code></td><td align="left" valign="top" width="67%"><code>tinyint(1) DEFAULT &#x27;0&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>access_executors</code></td><td align="left" valign="top" width="67%"><code>tinyint(1) DEFAULT &#x27;0&#x27;</code></td></tr>
@@ -669,10 +669,10 @@
 <tr><td align="left" valign="top" width="33%"><code>access_executors_delete</code></td><td align="left" valign="top" width="67%"><code>tinyint(1) NOT NULL DEFAULT &#x27;0&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>access_contracts_write</code></td><td align="left" valign="top" width="67%"><code>tinyint(1) NOT NULL DEFAULT &#x27;0&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>access_contracts_delete</code></td><td align="left" valign="top" width="67%"><code>tinyint(1) NOT NULL DEFAULT &#x27;0&#x27;</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>access_bank_guarantees_write</code></td><td align="left" valign="top" width="67%"><code>tinyint(1) NOT NULL DEFAULT &#x27;0&#x27;</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>access_bank_guarantees_delete</code></td><td align="left" valign="top" width="67%"><code>tinyint(1) NOT NULL DEFAULT &#x27;0&#x27;</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>access_commercial_offers_write</code></td><td align="left" valign="top" width="67%"><code>tinyint(1) NOT NULL DEFAULT &#x27;0&#x27;</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>access_commercial_offers_delete</code></td><td align="left" valign="top" width="67%"><code>tinyint(1) NOT NULL DEFAULT &#x27;0&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%">access bank guarantees write</td><td align="left" valign="top" width="67%"><code>access_bank_guarantees_write</code><br><code>tinyint(1) NOT NULL DEFAULT &#x27;0&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%">access bank guarantees delete</td><td align="left" valign="top" width="67%"><code>access_bank_guarantees_delete</code><br><code>tinyint(1) NOT NULL DEFAULT &#x27;0&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%">access commercial offers write</td><td align="left" valign="top" width="67%"><code>access_commercial_offers_write</code><br><code>tinyint(1) NOT NULL DEFAULT &#x27;0&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%">access commercial offers delete</td><td align="left" valign="top" width="67%"><code>access_commercial_offers_delete</code><br><code>tinyint(1) NOT NULL DEFAULT &#x27;0&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>is_read_only</code></td><td align="left" valign="top" width="67%"><code>tinyint(1) NOT NULL DEFAULT &#x27;0&#x27;</code></td></tr>
 <tr><td align="left" valign="top" width="33%"><code>revision</code></td><td align="left" valign="top" width="67%"><code>bigint unsigned NOT NULL DEFAULT &#x27;1&#x27;</code></td></tr>
 </tbody>

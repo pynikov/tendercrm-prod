@@ -297,20 +297,6 @@ def table_grid(markup):
     """Сохраняет пропорции справочных таблиц и позволяет переносить длинные пути."""
     def wrap_cell(content):
         content = content.replace('<wbr>', '')
-        def plain_words(part):
-            """Дискреционные переносы обычных русских слов; код и атрибуты сохраняются."""
-            def hyphenate(m):
-                word=m[0]
-                vowels='аеёиоуыэюяАЕЁИОУЫЭЮЯ'
-                chunks=[];start=0
-                while len(word)-start>7:
-                    points=[i for i in range(start+3,min(start+7,len(word)-2))
-                            if word[i-1] in vowels and word[i] not in vowels+'йьъЙЬЪ'
-                            and any(c in vowels for c in word[i:])]
-                    if not points:break
-                    i=points[-1];chunks.append(word[start:i]);start=i
-                return '&shy;'.join(chunks+[word[start:]])
-            return re.sub(r'[А-ЯЁа-яё]{9,}',hyphenate,part.replace('&shy;', ''))
         def readable_link(match):
             opening, body = match.groups()
             label = re.sub('<[^>]+>', '', body)
@@ -329,12 +315,14 @@ def table_grid(markup):
         content=re.sub(r'(<a href="https://[^"]+">[^<]+</a>)<br><code>(RU|EN) · /[^<]*</code>',r'\1 · \2',content)
         def short_file(match):
             label=match[2]
+            if re.search(r'(?<![0-9a-fA-F])[0-9a-fA-F]{24,}(?![0-9a-fA-F])',label):
+                short=re.sub(r'(?<![0-9a-fA-F])[0-9a-fA-F]{24,}(?![0-9a-fA-F])',lambda h:h[0][:8]+'…'+h[0][-4:],label)
+                return match[1]+'<code>'+short+'</code></a>'
             if len(label)<19 or not re.fullmatch(r'[\w.-]+',label,re.ASCII) or not re.search('[-_]',label):return match[0]
             return match[1]+re.sub(r'[_-]+',' ',label)+'</a>'
         content=re.sub(r'(<a\b[^>]*>)(?:<code>)?([^<>]+?)(?:</code>)?</a>',short_file,content)
         content=re.sub(r'(\b(?:decimal|numeric)\(\d+,)(?=\d+\))',r'\1 ',content,flags=re.I)
-        parts=re.split(r'(<code\b[^>]*>.*?</code>|<pre\b[^>]*>.*?</pre>|<[^>]+>)',content,flags=re.S)
-        return ''.join(part if i%2 else plain_words(part) for i,part in enumerate(parts))
+        return re.sub(r'(?<=&#x27;),(?=&#x27;)|(?<=&quot;),(?=&quot;)|(?<=&#39;),(?=&#39;)', ', ', content)
 
     def grid(match):
         table = match.group()
