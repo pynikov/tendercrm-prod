@@ -1,6 +1,6 @@
 # Полный каталог файлов TenderCRM 0.4.0
 
-**Файлы: 437.** Здесь перечислены файлы репозитория, их назначение и тип. Каждый путь приведён один раз; рабочие данные и установленные зависимости в каталог не входят.
+**Файлы: 434.** Здесь перечислены файлы репозитория, их назначение и тип. Каждый путь приведён один раз; рабочие данные и установленные зависимости в каталог не входят.
 
 [Все каталоги](STRUCTURE.md) · [Машинная версия](FILE_CATALOG.json)
 
@@ -13,7 +13,6 @@
 <tr><td><a href="../.gitignore"><code>.gitignore</code></a></td><td>Исключает секреты, рабочие данные, зависимости и результаты проверок из Git.</td><td>Настройка / документ</td></tr>
 <tr><td><a href="../.htaccess"><code>.htaccess</code></a></td><td>Правила Apache: маршруты и запрет прямого доступа к служебным файлам.</td><td>Настройка / документ</td></tr>
 <tr><td><a href="../.user.ini"><code>.user.ini</code></a></td><td>Локальные параметры PHP для каталогов приложения на совместимом хостинге.</td><td>Настройка / документ</td></tr>
-
 <tr><td><a href="../CHANGELOG.md"><code>CHANGELOG.md</code></a></td><td>Изменения продукта по выпускам.</td><td>Документ</td></tr>
 <tr><td><a href="../INSTALL.html"><code>INSTALL.html</code></a></td><td>Самостоятельная пошаговая инструкция для готового архива хостинга.</td><td>HTML</td></tr>
 <tr><td><a href="../LICENSE"><code>LICENSE</code></a></td><td>Полный текст лицензии на использование и распространение исходников.</td><td>Настройка / документ</td></tr>
@@ -60,7 +59,6 @@
 <tr><td><a href="../.github/workflows/ci.yml"><code>.github/workflows/ci.yml</code></a></td><td>Пять сочетаний PHP и MySQL/MariaDB: чистая установка, проверки и браузерные сценарии.</td><td>CI / YAML</td></tr>
 <tr><td><a href="../.github/workflows/documentation.yml"><code>.github/workflows/documentation.yml</code></a></td><td>Проверка ссылок, каталогов, Nginx, подписи и воспроизводимости архивов.</td><td>CI / YAML</td></tr>
 <tr><td><a href="../.github/workflows/publication.yml"><code>.github/workflows/publication.yml</code></a></td><td>Проверка всей доступной истории и публикуемых файлов на секреты.</td><td>CI / YAML</td></tr>
-
 </tbody></table>
 
 ## app/
@@ -538,7 +536,6 @@
 
 <table width="100%"><thead><tr><th align="left" width="420">Файл</th><th align="left" width="500">Назначение</th><th align="left" width="100">Тип</th></tr></thead><tbody>
 <tr><td><a href="../tools/check_publication.py"><code>tools/check_publication.py</code></a></td><td>Проверка Gitleaks с подтверждением публичных хешей вместо исключения каталогов.</td><td>Python</td></tr>
-
 <tr><td><a href="../tools/security_public_values.json"><code>tools/security_public_values.json</code></a></td><td>Проверенные открытые отпечатки и идентификаторы; данные авторизации отсутствуют.</td><td>JSON</td></tr>
 </tbody></table>
 
