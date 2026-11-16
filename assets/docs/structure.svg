@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1210" viewBox="0 0 1200 1210" role="img" aria-labelledby="title desc">
-<title id="title">TenderCRM · структура репозитория</title><desc id="desc">Файлы: 437 · Каталоги: 35 без корня · Ветка: main</desc>
+<title id="title">TenderCRM · структура репозитория</title><desc id="desc">Файлы: 437 · Каталоги: 35 без корня</desc>
 <rect width="1200" height="1210" rx="22" fill="#F4F8FC"/>
 <g font-family="Segoe UI,Arial,sans-serif" fill="#073365">
 <text x="40" y="53" font-size="32" font-weight="700">TenderCRM · структура репозитория</text>
-<text id="inventory-counts" x="40" y="86" font-size="17" fill="#456277">Файлы: 437 · Каталоги: 35 без корня · Ветка: main</text>
+<text id="inventory-counts" x="40" y="86" font-size="17" fill="#456277">Файлы: 437 · Каталоги: 35 без корня</text>
 <rect x="40" y="125" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
 <text x="58" y="158" font-size="21" font-weight="700">Корень /</text>
 <text x="58" y="186" font-size="17" fill="#385B70">Файлы в поддереве: 437</text>

@@ -1,6 +1,6 @@
 {
   "version": "0.4.0",
-  "source_branch": "main",
+  "source_branch": null,
   "source_commit": null,
   "count_scope": "Файлы репозитория, включаемые в архив исходников по правилам bin/build-release.py, включая RELEASE-MANIFEST.json. Тесты, документация и снимки включены; рабочие данные, установленные зависимости и секреты исключены. Корень указан отдельной строкой и не увеличивает количество каталогов.",
   "excluded_directories": [
@@ -65,15 +65,15 @@
       "path": ".github/workflows/ci.yml",
       "kind": "CI / YAML",
       "purpose": "Пять сочетаний PHP и MySQL/MariaDB: чистая установка, проверки и браузерные сценарии.",
-      "bytes": 6150,
-      "sha256": "3afc5f97582c67c0079a583ef854b7cd866b22c7e5ec96d9d8e7f9ace06dea4f"
+      "bytes": 6175,
+      "sha256": "cd44e28e3a1b9ed32d932215b8bc6d5575ce9dc544b5a23882d1119f69eeed47"
     },
     {
       "path": ".github/workflows/documentation.yml",
       "kind": "CI / YAML",
       "purpose": "Проверка ссылок, каталогов, Nginx, подписи и воспроизводимости архивов.",
-      "bytes": 2281,
-      "sha256": "4dc373b50a621b0c6293c6b9ebac5aabe2cab7a8c8b79b39c9f9e05774c03600"
+      "bytes": 2306,
+      "sha256": "d5d3ca6f9372d5ec296a19e38860a254b55110309edc7b9a065e127806f94a3d"
     },
     {
       "path": ".github/workflows/publication.yml",
@@ -380,8 +380,8 @@
       "path": "assets/docs/structure.svg",
       "kind": "SVG",
       "purpose": "Графическая карта всех корневых каталогов с рекурсивными количествами.",
-      "bytes": 8865,
-      "sha256": "5f364885dbb46e64b7e1d4deac92bdafced4b510de40dde4ba4c288575613e61"
+      "bytes": 8825,
+      "sha256": "68e7f64ad652148daf99280d25fde8c0d38f8a546675cf9cbb34faaa237ce828"
     },
     {
       "path": "assets/docs/technologies.svg",
@@ -954,8 +954,8 @@
       "path": "docs/FILE_CATALOG.json",
       "kind": "JSON",
       "purpose": "Машинная версия полного каталога путей и русских описаний файлов.",
-      "bytes": 107355,
-      "sha256": "ca8acb203ea5d9f5f8df53c5b140d840a9c9f5e56216977efd6c20e6cd35200c"
+      "bytes": 107353,
+      "sha256": "fabf7241fdefadbaa306b4ead1f49fe482945e8ab706ab2bee2c16ad4e5f73c7"
     },
     {
       "path": "docs/FILE_CATALOG.md",
@@ -1066,8 +1066,8 @@
       "path": "docs/STRUCTURE.md",
       "kind": "Документ",
       "purpose": "Все каталоги, их назначение и прямые количества файлов и подкаталогов.",
-      "bytes": 8422,
-      "sha256": "0348abedf5278832163b5350876916aba21661cc8421a020d95afc05a8152751"
+      "bytes": 8401,
+      "sha256": "472ef3c259d4cd9cd2327030c08fbdd9759e44a4c61fd028a00b78d8359447d5"
     },
     {
       "path": "docs/TECHNOLOGIES.md",
